@@ -38,7 +38,8 @@ NBS_STATIONS = {"s1": 6.1, "s2": 24.4, "s3": 43.0, "s4": 60.35}
 
 
 def _csv(path: Path) -> pd.DataFrame:
-    return pd.read_csv(io.StringIO("".join(l for l in path.open() if not l.startswith("#"))))
+    text = path.read_text(encoding="utf-8")
+    return pd.read_csv(io.StringIO("".join(l for l in text.splitlines(True) if not l.startswith("#"))))
 
 
 def tsat(P, fluid="Nitrogen"):
