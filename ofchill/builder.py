@@ -262,7 +262,8 @@ def build_uf_case(
         # precision xls times/values) with the TS boxcar (tol = 0).
         import json as _json
 
-        dj = _json.loads(open(data_json).read())
+        with open(data_json, encoding="utf-8") as _fh:
+            dj = _json.loads(_fh.read())
         t = np.asarray(dj["t"], float)
         cols = {"G": np.asarray(dj["G"]), "P1": np.asarray(dj["P1"]), "P2": np.asarray(dj["P2"])}
         T0u, T0d = float(dj["T0up"]), float(dj["T0dn"])

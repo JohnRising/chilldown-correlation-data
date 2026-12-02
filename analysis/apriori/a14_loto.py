@@ -163,7 +163,8 @@ def main():
     mg = pd.DataFrame(mg)
     h4E, h4p = mg[mg.case == 4].h_E.values[0], mg[mg.case == 4].h_pub.values[0]
     mg["h_E/h_E(4)"] = mg.h_E / h4E; mg["h_pub/h_pub(4)"] = mg.h_pub / h4p
-    ho = open(f"{OUT}/t07_consistent_q.md").read().split("## hold-out arbiter")[1]
+    with open(f"{OUT}/t07_consistent_q.md", encoding="utf-8") as fh:
+        ho = fh.read().split("## hold-out arbiter")[1]
     pd.set_option("display.width", 250)
     print(tab.round(3).to_string())
     for f in ("E", "pub"):
