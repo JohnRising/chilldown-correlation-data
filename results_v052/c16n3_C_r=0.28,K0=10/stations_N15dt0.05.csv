@@ -1,0 +1,7 @@
+dataset,tier,case,station,z,scored,local,tcd_scored,rms_K,bias_K,tcd_d,tcd_m,tcd_err_s,tcd_err_rel,outcome,w_q,tq_d,tq_m,tq_err_s,Tknee_d,Tknee_m,knee_err_K,t_end_data,t_end_model
+GRC-CH4O2,1,T10_LCH4_in,st2_top,2.79,False,False,False,21.92,11.939,26.286,43.212,16.926,0.64392,hit,1,24.337,37.587,13.25,187.26,195.55,8.2946,149.75,150
+GRC-CH4O2,1,T10_LCH4_in,st2_bottom,2.79,False,False,False,21.78,11.982,26.452,43.212,16.76,0.63361,hit,1,24.337,37.587,13.25,186.97,195.55,8.5772,149.75,150
+GRC-CH4O2,1,T10_LCH4_in,st2,2.79,True,True,True,21.533,11.759,26.704,43.212,16.508,0.61818,hit,1,24.337,37.587,13.25,187.67,195.55,7.8853,150,150
+GRC-CH4O2,1,T10_LCH4_in,st4_top,4.11,False,False,False,11.114,6.2636,36.396,45.961,9.5653,0.26281,hit,1,34.868,37.368,2.5,167.3,195.77,28.472,150,150
+GRC-CH4O2,1,T10_LCH4_in,st4_bottom,4.11,False,False,False,13.738,8.2066,34.952,45.961,11.009,0.31496,hit,1,34.368,37.368,3,157.12,195.77,38.651,150,150
+GRC-CH4O2,1,T10_LCH4_in,st4,4.11,True,True,True,11.923,6.6832,35.862,45.961,10.099,0.28161,hit,1,34.569,37.319,2.75,162.23,195.9,33.668,149.75,150

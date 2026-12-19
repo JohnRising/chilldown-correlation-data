@@ -1,0 +1,16 @@
+run,status,converged,stalled,solve_s,notes
+GRC-H2__1b__primary,ok,True,[],1665.2121829986572,constant mdot from Re (D2)
+GRC-H2__1b__sens_3bshape,ok,True,[],2231.3232877254486,"3b flow shape scaled to Re-derived final flow (sensitivity, D2)"
+GRC-H2__3b__primary,ok,True,[],322.31093311309814,"measured mdot, PT3, PT4"
+GRC-H2__6b__primary,ok,True,[],1165.4274501800537,constant mdot from Re (D2)
+GRC-H2__6b__sens_3bshape,ok,True,[],443.5769703388214,"3b flow shape scaled to Re-derived final flow (sensitivity, D2)"
+GRC-H2__7b__primary,ok,True,[],723.4983637332916,constant mdot from Re (D2)
+GRC-H2__7b__sens_3bshape,ok,True,[],417.71713280677795,"3b flow shape scaled to Re-derived final flow (sensitivity, D2)"
+GRC-H2__8b__primary,ok,True,[],713.6606991291046,constant mdot from Re (D2)
+GRC-H2__8b__sens_3bshape,ok,True,[],477.6300461292267,"3b flow shape scaled to Re-derived final flow (sensitivity, D2)"
+GRC-H2__12b__primary,ok,True,[],1592.8661060333252,constant mdot from Re (D2)
+GRC-H2__12b__sens_3bshape,ok,True,[],856.3954138755798,"3b flow shape scaled to Re-derived final flow (sensitivity, D2)"
+GRC-H2__15b__primary,ok,True,[],1301.423497915268,constant mdot from Re (D2)
+GRC-H2__15b__sens_3bshape,ok,True,[],926.35098695755,"3b flow shape scaled to Re-derived final flow (sensitivity, D2)"
+GRC-H2__16b__primary,ok,True,[],2462.560478925705,constant mdot from Re (D2)
+GRC-H2__16b__sens_3bshape,ok,True,[],952.1400058269501,"3b flow shape scaled to Re-derived final flow (sensitivity, D2)"

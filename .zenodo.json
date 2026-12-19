@@ -1,34 +1,85 @@
 {
   "upload_type": "dataset",
-  "title": "Data and code for: A film-boiling and rewetting correlation for one-dimensional simulation of cryogenic line chilldown",
+  "title": "Data and code for: A boiling correlation for one-dimensional simulation of cryogenic transfer line chilldown",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "Rising, John",
-      "affiliation": "Independent researcher, Culver City, CA, United States"
+      "affiliation": "Helogen Corporation, 9610 S La Cienega Blvd, Inglewood, CA 90301, United States"
     }
   ],
-  "description": "<p>Simulation and analysis code, measured wall-temperature time series (third-party data, as distributed or digitized; see README), and simulation results supporting the paper \"A film-boiling and rewetting correlation for one-dimensional simulation of cryogenic line chilldown\" (submitted to the International Journal of Heat and Mass Transfer). All simulations used OpenFLUME 0.3.1 unmodified. See README.md for contents, software versions and how to reproduce the figures and tables.</p>",
+  "description": "<p>Replication archive of the paper \"A boiling correlation for one-dimensional simulation of cryogenic transfer line chilldown\" (J. Rising, submitted to the International Journal of Heat and Mass Transfer): the simulation and analysis code, the measured data of the data sets used (third-party data, as distributed or digitized; see README), and the stored OpenFLUME 0.5.2 runs from which every number, table and figure of the paper and its supplement are computed, including the prediction set 2 report and the low gravity window rule. All simulations used OpenFLUME 0.5.2 unmodified. The measured data with the scoring rules are also published as the chilldown database (doi:10.5281/zenodo.25409340). See README.md for contents, software versions and how to reproduce the results.</p>",
   "license": "cc-by-4.0",
   "access_right": "open",
   "keywords": [
     "cryogenic chilldown",
     "film boiling",
+    "surface renewal",
     "rewetting temperature",
     "reduced gravity",
-    "quench front",
     "network model",
     "OpenFLUME"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://pypi.org/project/openflume/0.3.1/",
-      "relation": "requires",
-      "scheme": "url"
+      "identifier": "10.5281/zenodo.25409340",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
     },
     {
-      "identifier": "https://github.com/OpenFLUME/OpenFLUME",
+      "identifier": "10.5281/zenodo.25405833",
+      "relation": "requires",
+      "resource_type": "software",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/npjmgrav.2016.33",
       "relation": "references",
-      "scheme": "url"
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41526-022-00220-9",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41526-021-00149-5",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.ijheatmasstransfer.2016.05.019",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.ijheatmasstransfer.2024.126385",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10203/283367",
+      "relation": "references",
+      "resource_type": "publication-thesis",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "10.2514/6.2018-4884",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.applthermaleng.2022.118042",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
     }
   ],
   "notes": "Code is MIT licensed (LICENSE); results, tables and figures are CC BY 4.0; the measured data in data/ are the work of the original authors (see LICENSE-DATA.md). After the paper is published, add it as a related identifier with relation 'isSupplementTo'."

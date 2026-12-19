@@ -1,0 +1,20 @@
+| run               | sensor         |   rms |   rms_late |   kw_m |   kw_d |
+|:------------------|:---------------|------:|-----------:|-------:|-------:|
+| ref               | const_off      |  46   |       6.65 |  1.24  |   1.82 |
+| ref               | leak_n0.5      |  46.6 |       6.55 |  1.3   |   1.82 |
+| ref               | leak_n0.5_tau1 |  43.2 |       7.29 |  2.21  |   1.82 |
+| ref               | leak_n0.5_tau3 |  37.2 |       8.78 |  5.2   |   1.82 |
+| ref               | leak_n1        |  46.9 |       6.49 |  1.35  |   1.82 |
+| ref               | raw            |  48.4 |       9.3  |  1.24  |   1.82 |
+| rig_orifice_first | const_off      |  36.7 |      18    |  0.852 |   1.82 |
+| rig_orifice_first | leak_n0.5      |  36.8 |      17.4  |  0.935 |   1.82 |
+| rig_orifice_first | leak_n0.5_tau1 |  34.4 |      18.5  |  1.93  |   1.82 |
+| rig_orifice_first | leak_n0.5_tau3 |  31.7 |      20.4  |  4.87  |   1.82 |
+| rig_orifice_first | leak_n1        |  36.9 |      17.2  |  0.995 |   1.82 |
+| rig_orifice_first | raw            |  49.2 |      45.7  |  0.852 |   1.82 |
+| shape             | const_off      |  21.7 |      17.6  |  0.999 |   1.92 |
+| shape             | leak_n0.5      |  21.1 |      17    |  1.09  |   1.92 |
+| shape             | leak_n0.5_tau1 |  23.4 |      19.4  |  2.03  |   1.92 |
+| shape             | leak_n0.5_tau3 |  28.6 |      24.8  |  5.09  |   1.92 |
+| shape             | leak_n1        |  20.8 |      16.7  |  1.17  |   1.92 |
+| shape             | raw            |  21   |      17.6  |  0.999 |   1.92 |

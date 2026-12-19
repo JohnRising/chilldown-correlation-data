@@ -2,14 +2,18 @@
 from __future__ import annotations
 
 import functools
+import sys
 
 import numpy as np
 import pandas as pd
 
-from common import CASES, D, STATIONS, Z, load, sat, vap
+from common import CASES, D, ROOT, STATIONS, Z, load, sat, vap
 from prep import film_mask, station_data
 
-TAU_G = 2.5   # s, global flow-meter delay (a02_lag.py pooled optimum; paper: ~3 s for case 10)
+sys.path.insert(0, ROOT)
+from ofchill.constants import UF_G_DELAY_S  # noqa: E402
+
+TAU_G = UF_G_DELAY_S   # s, global flow-meter delay (a02_lag.py pooled optimum; paper: ~3 s for case 10)
 X_IN = 0.0    # inlet equilibrium quality assumed (saturated liquid; inlet state not measured except case 7)
 
 

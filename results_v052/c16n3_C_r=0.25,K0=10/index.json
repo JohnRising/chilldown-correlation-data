@@ -1,0 +1,288 @@
+{
+ "KAIST__LN2_case6__coarseH": {
+  "hash": "5252e252bb6d3b98",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case6",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case12__coarseH": {
+  "hash": "5288a4d5cd88f2d5",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case12",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case1__coarseH": {
+  "hash": "1f5656ae290ba7af",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case1",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LN2_case4__coarseH": {
+  "hash": "522f33ff135204ef",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case4",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LN2_case13__coarseH": {
+  "hash": "692f67ffe31f0b82",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case13",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case4__coarseH": {
+  "hash": "70bc6d02f6a21182",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case4",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case10__coarseH": {
+  "hash": "f048279c19ea0796",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case10",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case5__coarseH": {
+  "hash": "4325bd9638bcf271",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case5",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case12__coarseH": {
+  "hash": "d8aea32cfd9b7670",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case12",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 14,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "UF__c1__coarseH": {
+  "hash": "7cec480aacbb1ad8",
+  "spec": {
+   "dataset": "UF",
+   "case": "c1",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c2__coarseH": {
+  "hash": "1dbf8407659cc084",
+  "spec": {
+   "dataset": "UF",
+   "case": "c2",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c3__coarseH": {
+  "hash": "a2eb9386c259a594",
+  "spec": {
+   "dataset": "UF",
+   "case": "c3",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c4__coarseH": {
+  "hash": "d2c2888890345c50",
+  "spec": {
+   "dataset": "UF",
+   "case": "c4",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c5__coarseH": {
+  "hash": "1d9c70ad68e4bad3",
+  "spec": {
+   "dataset": "UF",
+   "case": "c5",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c6__coarseH": {
+  "hash": "3feb58830aea7928",
+  "spec": {
+   "dataset": "UF",
+   "case": "c6",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c7__coarseH": {
+  "hash": "b24d82b53b1433cf",
+  "spec": {
+   "dataset": "UF",
+   "case": "c7",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c8__coarseH": {
+  "hash": "d57f34712e2931bf",
+  "spec": {
+   "dataset": "UF",
+   "case": "c8",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c9__coarseH": {
+  "hash": "d0e41118293dc673",
+  "spec": {
+   "dataset": "UF",
+   "case": "c9",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c10__coarseH": {
+  "hash": "4640d091de42d499",
+  "spec": {
+   "dataset": "UF",
+   "case": "c10",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "F2__F2__coarseH": {
+  "hash": "7b6078cfc8b1285e",
+  "spec": {
+   "dataset": "F2",
+   "case": "F2",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 val: L 0.676 m, 0.05 g"
+  }
+ },
+ "Darr__t31__coarseH": {
+  "hash": "e14e92220caed597",
+  "spec": {
+   "dataset": "Darr",
+   "case": "t31",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 val, 1 g upflow"
+  }
+ },
+ "Darr__t40__coarseH": {
+  "hash": "81990a410e61ba2f",
+  "spec": {
+   "dataset": "Darr",
+   "case": "t40",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.25,K0=10",
+   "res": "coarseH",
+   "N": 20,
+   "dt": 0.1,
+   "notes": "final11 val, 1 g upflow"
+  }
+ }
+}

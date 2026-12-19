@@ -1,0 +1,135 @@
+== Axis calibration (per panel) ==
+Fig 6a: t = -84.5044 + 0.806556*x  (max resid 2.90e-02 s, 4 ticks; 0.0968 s/quantum);  T = +616.3235 + -1.225490*y  (max resid 2.27e-13 K, 9 ticks; 0.1471 K/quantum)
+Fig 6c: t = -87.1321 + 0.822964*x  (max resid 3.95e-02 s, 4 ticks; 0.0988 s/quantum);  T = +824.6286 + -1.250625*y  (max resid 6.34e-02 K, 9 ticks; 0.1501 K/quantum)
+Fig 7a: t = -354.6752 + 3.462003*x  (max resid 1.80e-01 s, 9 ticks; 0.4154 s/quantum);  T = +669.2316 + -1.897388*y  (max resid 1.06e-01 K, 6 ticks; 0.2277 K/quantum)
+Fig 7b: t = -1137.4775 + 3.441451*x  (max resid 2.04e-01 s, 9 ticks; 0.4130 s/quantum);  T = +666.0446 + -1.888052*y  (max resid 1.53e-01 K, 6 ticks; 0.2266 K/quantum)
+Fig 7c: t = -365.4096 + 3.475238*x  (max resid 1.85e-01 s, 9 ticks; 0.4170 s/quantum);  T = +972.7656 + -1.906068*y  (max resid 1.07e-01 K, 6 ticks; 0.2287 K/quantum)
+Fig 7d: t = -1153.2387 + 3.483712*x  (max resid 2.00e-01 s, 9 ticks; 0.4180 s/quantum);  T = +974.0381 + -1.908561*y  (max resid 1.59e-01 K, 6 ticks; 0.2290 K/quantum)
+Fig 8a: t = -562.0915 + 5.446623*x  (max resid 6.82e-13 s, 6 ticks; 0.6536 s/quantum);  T = +574.8466 + -1.942889*y  (max resid 7.32e-02 K, 6 ticks; 0.2331 K/quantum)
+Fig 8b: t = -1787.4728 + 5.420809*x  (max resid 2.04e-01 s, 6 ticks; 0.6505 s/quantum);  T = +570.7862 + -1.933872*y  (max resid 7.29e-02 K, 6 ticks; 0.2321 K/quantum)
+Fig 9a: t = -85.9740 + 0.819081*x  (max resid 3.93e-02 s, 4 ticks; 0.0983 s/quantum);  T = +1075.9328 + -1.554726*y  (max resid 4.55e-13 K, 5 ticks; 0.1866 K/quantum)
+Fig 9b: t = -265.6225 + 0.808120*x  (max resid 2.91e-02 s, 4 ticks; 0.0970 s/quantum);  T = +1063.8671 + -1.534683*y  (max resid 5.53e-02 K, 5 ticks; 0.1842 K/quantum)
+
+== Series identification (legend glyph -> label) and marker counts ==
+20170310_LCH4_in_st2         Fig6a  top    n= 2645 legend=['Top'] excluded_in_legend_box=1
+20170310_LCH4_in_st2         Fig6a  side   n= 2665 legend=['Side'] excluded_in_legend_box=1
+20170310_LCH4_in_st2         Fig6a  bottom n= 2685 legend=['Bottom'] excluded_in_legend_box=1
+20170310_LCH4_in_st2         Fig6a  Tsat   n= 1823 legend=None excluded_in_legend_box=0
+   20170310_LCH4_in_st2: {'plus_unpaired': 0}
+20170310_LCH4_in_st4         Fig6c  top    n= 2663 legend=['Top'] excluded_in_legend_box=1
+20170310_LCH4_in_st4         Fig6c  side   n= 2660 legend=['Side'] excluded_in_legend_box=1
+20170310_LCH4_in_st4         Fig6c  bottom n= 2634 legend=['Bottom'] excluded_in_legend_box=1
+20170310_LCH4_in_st4         Fig6c  Tsat   n= 1823 legend=None excluded_in_legend_box=0
+   20170310_LCH4_in_st4: {'plus_unpaired': 0}
+20170302_LOX_out_st1         Fig7a  top    n=  139 legend=['Top'] excluded_in_legend_box=1
+20170302_LOX_out_st1         Fig7a  side   n=  139 legend=['Side'] excluded_in_legend_box=1
+20170302_LOX_out_st1         Fig7a  bottom n=  139 legend=['Bottom'] excluded_in_legend_box=1
+20170302_LOX_out_st1         Fig7a  Tsat   n=  138 legend=None excluded_in_legend_box=0
+   20170302_LOX_out_st1: {'plus_unpaired': 0}
+20170302_LOX_out_st2         Fig7b  top    n=  139 legend=['Top'] excluded_in_legend_box=1
+20170302_LOX_out_st2         Fig7b  side   n=  139 legend=['Side'] excluded_in_legend_box=1
+20170302_LOX_out_st2         Fig7b  bottom n=  139 legend=['Bottom'] excluded_in_legend_box=1
+20170302_LOX_out_st2         Fig7b  Tsat   n=  138 legend=None excluded_in_legend_box=0
+   20170302_LOX_out_st2: {'plus_unpaired': 0}
+20170302_LOX_out_st3         Fig7c  top    n=  139 legend=['Top'] excluded_in_legend_box=1
+20170302_LOX_out_st3         Fig7c  side   n=  139 legend=['Side'] excluded_in_legend_box=1
+20170302_LOX_out_st3         Fig7c  bottom n=  139 legend=['Bottom'] excluded_in_legend_box=1
+20170302_LOX_out_st3         Fig7c  Tsat   n=  138 legend=None excluded_in_legend_box=0
+   20170302_LOX_out_st3: {'plus_unpaired': 0}
+20170302_LOX_out_st4         Fig7d  top    n=  139 legend=['Top'] excluded_in_legend_box=1
+20170302_LOX_out_st4         Fig7d  side   n=  139 legend=['Side'] excluded_in_legend_box=1
+20170302_LOX_out_st4         Fig7d  bottom n=  139 legend=['Bottom'] excluded_in_legend_box=1
+20170302_LOX_out_st4         Fig7d  Tsat   n=  138 legend=None excluded_in_legend_box=0
+   20170302_LOX_out_st4: {'plus_unpaired': 0}
+20170202_LOX_out_st2         Fig8a  top    n=  173 legend=['Outside top'] excluded_in_legend_box=1
+20170202_LOX_out_st2         Fig8a  side   n=  173 legend=['Outside side'] excluded_in_legend_box=1
+20170202_LOX_out_st2         Fig8a  bottom n=  173 legend=['Outside bottom'] excluded_in_legend_box=1
+20170202_LOX_out_st2         Fig8a  Tsat   n=   97 legend=None excluded_in_legend_box=2
+   20170202_LOX_out_st2: {'plus_unpaired': 0}
+20170202_LOX_in_st2          Fig8a  top    n=  111 legend=['Inside top'] excluded_in_legend_box=1
+20170202_LOX_in_st2          Fig8a  side   n=  111 legend=['Inside side'] excluded_in_legend_box=1
+20170202_LOX_in_st2          Fig8a  bottom n=  111 legend=['Inside bottom'] excluded_in_legend_box=1
+20170202_LOX_in_st2          Fig8a  Tsat   n=  227 legend=['Inside saturation'] excluded_in_legend_box=4
+20170214_LOX_out_st1         Fig8b  top    n=  187 legend=['Outside top'] excluded_in_legend_box=2
+20170214_LOX_out_st1         Fig8b  side   n=  188 legend=['Outside side'] excluded_in_legend_box=1
+20170214_LOX_out_st1         Fig8b  bottom n=  188 legend=['Outside bottom'] excluded_in_legend_box=1
+20170214_LOX_out_st1         Fig8b  Tsat   n=  108 legend=None excluded_in_legend_box=2
+   20170214_LOX_out_st1: {'plus_unpaired': 0}
+20170214_LOX_in_st1          Fig8b  top    n=   55 legend=['Inside top'] excluded_in_legend_box=1
+20170214_LOX_in_st1          Fig8b  side   n=   55 legend=['Inside side'] excluded_in_legend_box=1
+20170214_LOX_in_st1          Fig8b  bottom n=   55 legend=['Inside bottom'] excluded_in_legend_box=1
+20170214_LOX_in_st1          Fig8b  Tsat   n=  114 legend=['Inside saturation'] excluded_in_legend_box=4
+20170131_LOX_in_st1_avg      Fig9a  avg    n=   55 legend=['32 psia'] excluded_in_legend_box=1
+20170228_LOX_in_st1_avg      Fig9a  avg    n=   47 legend=['35 psia'] excluded_in_legend_box=1
+   20170228_LOX_in_st1_avg: {'plus_unpaired': 0}
+20170214_LOX_in_st1_avg      Fig9a  avg    n=   46 legend=['50 psia'] excluded_in_legend_box=1
+20170203_LCH4_in_st2_avg     Fig9b  avg    n=   48 legend=['27 psia'] excluded_in_legend_box=1
+20170302_LCH4_in_st2_avg     Fig9b  avg    n=   34 legend=['40 psia'] excluded_in_legend_box=1
+   20170302_LCH4_in_st2_avg: {'plus_unpaired': 0}
+20170310_LCH4_in_st2_avg     Fig9b  avg    n= 2534 legend=['65 psia'] excluded_in_legend_box=1
+
+== Cross-check A: Fig 9b "65 psia" (avg) vs mean(top,side,bottom) of Fig 6a, LCH4 test 10 station 2 ==
+  n=1810 points: mean diff -0.00 K, rms 0.09 K, median |diff| 0.05 K, max |diff| 1.00 K
+  film boiling part (t<20 s): mean +0.01 K, rms 0.09 K;  after quench (t>40 s): mean -0.01 K, rms 0.07 K
+  best time shift +0.00 s gives rms 0.09 K  -> identifies Fig 9b as LCH4 (test 10) data and bounds digitization+plotting error
+
+== Cross-check B: Fig 9a "50 psia" (avg, LOX test 3 inside st1) vs mean(inside top,side,bottom) of Fig 8b (outdoor clock) ==
+  best clock offset t(Fig8) = t(Fig9) + 794.50 s: rms 0.62 K over 46 Fig-9 points (Fig 8b inside markers are sparse: n=55 per TC)
+
+== Cross-check C: statements in the text ==
+  Fig 7d 'top sensor still 100 K above local saturation at end': top 206.9 K at t=646 s, Tsat 101.9 K -> 105 K
+  Fig 7 st1: final T - Tsat: top +21.0, side +2.2, bottom +0.0 K (text: only st1 fully quenched)
+  Fig 7 st2: final T - Tsat: top +92.0, side +12.1, bottom +0.5 K (text: only st1 fully quenched)
+  Fig 7 st3: final T - Tsat: top +82.1, side +8.8, bottom +1.6 K (text: only st1 fully quenched)
+  Fig 7 st4: final T - Tsat: top +105.0, side +3.9, bottom +3.1 K (text: only st1 fully quenched)
+  Fig 6a regime-divider dashed-line levels (K): [177.0, 190.0]
+  Fig 6a top: t(T<190 K, end of film boiling)=22.8 s; t_cd(Tsat+10 K)=26.4 s -> film fraction 86%; t(Tsat+2 K)=28.9 s -> 79% (text: ~70%)
+  Fig 6a side: t(T<190 K, end of film boiling)=22.8 s; t_cd(Tsat+10 K)=26.8 s -> film fraction 85%; t(Tsat+2 K)=29.3 s -> 78% (text: ~70%)
+  Fig 6a bottom: t(T<190 K, end of film boiling)=22.6 s; t_cd(Tsat+10 K)=26.5 s -> film fraction 85%; t(Tsat+2 K)=29.2 s -> 77% (text: ~70%)
+
+== Cross-check D: plotted saturation line vs Table 6 P_inlet ==
+  20170310_LCH4_in_st2    : plotted Tsat mean 133.67 K (range 133.5-133.8) -> Psat  455.1 kPa; Table 6 P_inlet 448.2 kPa -> Tsat 133.40 K
+  20170310_LCH4_in_st4    : plotted Tsat mean 133.61 K (range 133.5-133.7) -> Psat  453.4 kPa; Table 6 P_inlet 448.2 kPa -> Tsat 133.40 K
+  20170302_LOX_out_st1    : plotted Tsat mean  99.57 K (range 97.4-102.0) -> Psat  245.0 kPa; Table 6 P_inlet 262.0 kPa -> Tsat 100.37 K
+  20170302_LOX_out_st2    : plotted Tsat mean  99.57 K (range 97.5-102.0) -> Psat  245.0 kPa; Table 6 P_inlet 262.0 kPa -> Tsat 100.37 K
+  20170302_LOX_out_st3    : plotted Tsat mean  99.56 K (range 97.3-101.9) -> Psat  244.7 kPa; Table 6 P_inlet 262.0 kPa -> Tsat 100.37 K
+  20170302_LOX_out_st4    : plotted Tsat mean  99.57 K (range 97.4-101.9) -> Psat  244.9 kPa; Table 6 P_inlet 262.0 kPa -> Tsat 100.37 K
+  20170202_LOX_out_st2    : plotted Tsat mean  95.93 K (range 93.5-99.8) -> Psat  177.8 kPa; Table 6 P_inlet 172.4 kPa -> Tsat 95.60 K
+  20170202_LOX_in_st2     : plotted Tsat mean  98.21 K (range 93.4-100.4) -> Psat  217.9 kPa; Table 6 P_inlet 255.1 kPa -> Tsat 100.05 K
+  20170214_LOX_out_st1    : plotted Tsat mean  95.91 K (range 94.1-99.3) -> Psat  177.3 kPa; Table 6 P_inlet 206.8 kPa -> Tsat 97.61 K
+  20170214_LOX_in_st1     : plotted Tsat mean 101.42 K (range 94.0-104.6) -> Psat  285.7 kPa; Table 6 P_inlet 344.7 kPa -> Tsat 103.78 K
+
+== Cross-check E: Table 6 mass flow, outdoor vs inside LOX legs (same flow path in series) ==
+  test 1: G_in 2900, G_out 277; mdot_out/mdot_in with stated IDs (10.23/2.21 cm): 2.05; with D_in=3.5 cm and D_out=10.23 / 11.43 cm: 0.816 / 1.019
+  test 2: G_in 5800, G_out 550; mdot_out/mdot_in with stated IDs (10.23/2.21 cm): 2.03; with D_in=3.5 cm and D_out=10.23 / 11.43 cm: 0.810 / 1.011
+  test 3: G_in 1400, G_out 170; mdot_out/mdot_in with stated IDs (10.23/2.21 cm): 2.60; with D_in=3.5 cm and D_out=10.23 / 11.43 cm: 1.037 / 1.295
+  test 4: G_in 2900, G_out 340; mdot_out/mdot_in with stated IDs (10.23/2.21 cm): 2.51; with D_in=3.5 cm and D_out=10.23 / 11.43 cm: 1.002 / 1.250
+  test 5: G_in 1790, G_out 210; mdot_out/mdot_in with stated IDs (10.23/2.21 cm): 2.51; with D_in=3.5 cm and D_out=10.23 / 11.43 cm: 1.002 / 1.251
+  Re-implied flow diameter D = Re*mu_l,sat(P_inlet)/G (CoolProp):
+    test  1 LOX  In :  3.50 cm  (stated ID 2.21 cm; inferred D used 3.50 cm)
+    test  1 LOX  Out: 11.69 cm  (stated ID 10.23 cm; inferred D used 11.43 cm)
+    test  2 LOX  In :  3.47 cm  (stated ID 2.21 cm; inferred D used 3.50 cm)
+    test  2 LOX  Out: 11.41 cm  (stated ID 10.23 cm; inferred D used 11.43 cm)
+    test  3 LOX  In :  3.49 cm  (stated ID 2.21 cm; inferred D used 3.50 cm)
+    test  3 LOX  Out: 10.45 cm  (stated ID 10.23 cm; inferred D used 10.20 cm)
+    test  4 LOX  In :  3.47 cm  (stated ID 2.21 cm; inferred D used 3.50 cm)
+    test  4 LOX  Out: 10.47 cm  (stated ID 10.23 cm; inferred D used 10.20 cm)
+    test  5 LOX  In :  3.46 cm  (stated ID 2.21 cm; inferred D used 3.50 cm)
+    test  5 LOX  Out: 10.08 cm  (stated ID 10.23 cm; inferred D used 10.20 cm)
+    test  6 LCH4 In :  2.84 cm  (stated ID 2.21 cm; inferred D used 2.21 cm)
+    test  7 LCH4 In :  2.40 cm  (stated ID 2.21 cm; inferred D used 2.21 cm)
+    test  8 LCH4 In :  2.60 cm  (stated ID 2.21 cm; inferred D used 2.21 cm)
+    test  9 LCH4 In :  2.27 cm  (stated ID 2.21 cm; inferred D used 2.21 cm)
+    test 10 LCH4 In :  1.99 cm  (stated ID 2.21 cm; inferred D used 2.21 cm)
+
+== Stratification (top - bottom outer-wall T on the resampled grid, K) and per-TC t_cd (first T < Tsat_plotted + 10 K) ==
+  20170310_LCH4_in_st2    : max    1.5, mean    0.0, final    0.2; t_cd top/side/bottom = 26.4 / 26.8 / 26.5 s
+  20170310_LCH4_in_st4    : max   13.7, mean    1.9, final    1.0; t_cd top/side/bottom = 36.5 / 35.9 / 34.9 s
+  20170302_LOX_out_st1    : max  101.5, mean   34.6, final   21.0; t_cd top/side/bottom = 333.9 / 229.8 / 146.1 s
+  20170302_LOX_out_st2    : max  122.1, mean   89.0, final   91.6; t_cd top/side/bottom = nan / nan / 209.9 s
+  20170302_LOX_out_st3    : max  118.7, mean   82.8, final   80.5; t_cd top/side/bottom = nan / 625.9 / 262.0 s
+  20170302_LOX_out_st4    : max  125.0, mean   89.0, final  102.0; t_cd top/side/bottom = nan / 610.1 / 292.6 s
+  20170202_LOX_out_st2    : max  126.0, mean   79.1, final   67.5; t_cd top/side/bottom = nan / nan / 312.1 s
+  20170202_LOX_in_st2     : max   18.3, mean    2.2, final   10.1; t_cd top/side/bottom = 693.5 / 686.3 / 686.3 s
+  20170214_LOX_out_st1    : max  101.2, mean   38.1, final    7.1; t_cd top/side/bottom = 719.2 / 407.3 / 281.8 s
+  20170214_LOX_in_st1     : max   40.0, mean    3.8, final    1.4; t_cd top/side/bottom = 833.4 / 830.8 / 830.8 s

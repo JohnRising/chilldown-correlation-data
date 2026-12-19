@@ -1,0 +1,36 @@
+{
+ "run_id": "6b__shape__ramp",
+ "hash": "51a5f885107b4367",
+ "spec": {
+  "test": "6b",
+  "bc": "shape_ramp"
+ },
+ "openflume": "0.5.2",
+ "pid": 27365,
+ "solve_s": 27.856219053268433,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 642,
+ "t_end": 32.1,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 3.7129818377942204e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 56452.106427605235,
+  "wallEnergyRemovedJ": 56159.1755668568,
+  "fluidEnthalpyGainJ": 56452.5801718571,
+  "massInKg": 0.13223181425503155,
+  "massOutKg": 0.12279572840401426,
+  "fluidInventoryChangeKg": 0.009436081121046271,
+  "wallHeat_over_wallEnergy_m1": 0.005216081927693184,
+  "fluidGain_over_wallEnergy_m1": 0.005224517668551032,
+  "mass_imbalance_kg": 4.72997102422823e-09
+ },
+ "h_at_floor_frac": 0.0036288232244686366,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 41,
+ "last_sim_t": 31.200000000000003,
+ "wall_s": 28.09635901451111
+}

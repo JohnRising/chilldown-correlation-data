@@ -3,7 +3,7 @@
   .venv/bin/python -m ofchill.phase2 --variants a b c_rl c_rv d --cases 1 2 ... 10 --tag p2 [--N 20 --dt 0.05]
   .venv/bin/python -m ofchill.run --tag p2 --report-only      # tables / figures
 
-Inlet G = meter G(t + 2.5 s) (held at the end of the record), sat. liquid at P1(t), exit P2(t).
+Inlet G = meter G(t + UF_G_DELAY_S), 2.75 s (held at the end of the record), sat. liquid at P1(t), exit P2(t).
 Variant 'b' (contact_Tc) gets beta = e_l/e_w per case (sat. liquid at mean P1, 304SS at 130 K).
 """
 
@@ -15,10 +15,11 @@ import numpy as np
 
 from .builder import build_uf_case
 from .closures import boiling_variant, contact_beta
+from .constants import UF_G_DELAY_S
 from .data import load_uf_case
 from .runner import make_job, run_jobs
 
-G_LAG = 2.5
+G_LAG = UF_G_DELAY_S
 
 
 SPEC_PARASITIC = (98.6, 2.2, 293.0)

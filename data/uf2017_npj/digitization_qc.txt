@@ -1,0 +1,80 @@
+Embedded images (file, w, h, ext, sha256[:16]): {'fig2': ('p3_img0.jpeg', 1300, 2196, 'jpeg', '97a94e2b02917527'), 'fig3': ('p4_img0.png', 950, 1004, 'png', 'b5b56d6ef1484523'), 'fig5': ('p5_img0.jpeg', 1900, 1485, 'jpeg', '242d1d76a0de60f2')}
+
+fig3a: frame x 77-850 y 26-409 px; x: 0.03232 units/px, 6 ticks, fit max resid 0.00631 units (0.20 px); y: 0.6536 units/px, 6 ticks, fit max resid 2.27e-13 units (0.00 px); r: 0.003659 units/px, 8 ticks, fit max resid 0.000718 units (0.20 px); 
+fig3b: frame x 77-852 y 550-932 px; x: 0.03223 units/px, 6 ticks, fit max resid 0.00721 units (0.22 px); y: 0.6525 units/px, 6 ticks, fit max resid 0.121 units (0.19 px); 
+fig5a: frame x 78-867 y 26-416 px; x: 0.03165 units/px, 6 ticks, fit max resid 0.0112 units (0.35 px); y: 0.6413 units/px, 6 ticks, fit max resid 0.223 units (0.35 px); 
+fig5b: frame x 1096-1886 y 26-416 px; x: 0.03168 units/px, 6 ticks, fit max resid 0.00618 units (0.20 px); y: 0.6413 units/px, 6 ticks, fit max resid 0.223 units (0.35 px); 
+fig5c: frame x 78-867 y 525-915 px; x: 0.02532 units/px, 5 ticks, fit max resid 1.42e-14 units (0.00 px); y: 0.6414 units/px, 6 ticks, fit max resid 0.226 units (0.35 px); 
+fig5d: frame x 1096-1886 y 525-915 px; x: 0.03168 units/px, 6 ticks, fit max resid 0.00618 units (0.20 px); y: 0.6414 units/px, 6 ticks, fit max resid 0.226 units (0.35 px); 
+fig5e: frame x 78-867 y 1023-1413 px; x: 0.03165 units/px, 6 ticks, fit max resid 7.11e-15 units (0.00 px); y: 0.6416 units/px, 6 ticks, fit max resid 0.153 units (0.24 px); 
+fig2a: frame x 99-601 y 38-619 px; x: 0.04977 units/px, 6 ticks, fit max resid 0.0156 units (0.31 px); y: 0.4308 units/px, 6 ticks, fit max resid 0.103 units (0.24 px); 
+fig2c: frame x 99-601 y 778-1359 px; x: 0.04977 units/px, 6 ticks, fit max resid 0.0156 units (0.31 px); y: 0.4308 units/px, 6 ticks, fit max resid 0.103 units (0.24 px); 
+fig2e: frame x 108-610 y 1515-2096 px; x: 0.04981 units/px, 6 ticks, fit max resid 0.0195 units (0.39 px); y: 0.4305 units/px, 6 ticks, fit max resid 0.221 units (0.51 px); 
+
+Repeatability (same curve digitized from two panels):
+  Fig5a vs Fig5d 0L 100 psig TC1, all: n=327, mean +0.06 K, rms 0.17 K, max |d| 0.50 K
+  Fig5a vs Fig5d 0L 100 psig TC1, t<17 s: n=247, mean +0.07 K, rms 0.16 K, max |d| 0.50 K
+  Fig5a vs Fig5d 1L 100 psig: n=204, mean +0.13 K, rms 0.32 K, max |d| 3.17 K
+  Fig5a vs Fig5d 4L 100 psig: n=138, mean +0.18 K, rms 0.25 K, max |d| 0.71 K
+Consistency between figures that the text says show the same test:
+  Fig3a vs Fig3b mu-g TC1 (visible pixels): n=53, mean +4.25 K, rms 5.05 K, max |d| 11.18 K
+  Fig3a vs Fig3b mu-g TC2 (visible pixels): n=261, mean +4.21 K, rms 4.73 K, max |d| 14.48 K
+  Fig3a vs Fig3b mu-g TC3 (visible pixels): n=349, mean +3.74 K, rms 4.49 K, max |d| 12.22 K
+  Fig3a vs Fig3b mu-g TC3, t>10 s: n=160, mean +1.67 K, rms 2.29 K, max |d| 12.22 K
+  Fig3a TC1(filled) vs Fig5a 0L 100 psig TC1: n=187, mean +12.36 K, rms 14.54 K, max |d| 25.56 K
+  Fig5d vs Fig5e 1L 60 psig: n=118, mean -16.62 K, rms 20.23 K, max |d| 63.31 K
+  Fig5d vs Fig5e 4L 60 psig: n=223, mean -21.99 K, rms 24.78 K, max |d| 52.98 K
+Time-shift search, a(t) ~ b(t + dt), dt in [-3, 3] s:
+  Fig3b mu-g TC3 vs Fig3a TC3: best dt = +0.40 s, rms 0.61 K (n=397)
+  Fig3b mu-g TC2 vs Fig3a TC2 (filled): best dt = +0.40 s, rms 0.32 K (n=358)
+  Fig5a 0L 100 psig TC1 vs Fig3a TC1 (filled): best dt = +1.45 s, rms 3.90 K (n=331)
+  Fig5a 0L 100 psig TC1 vs Fig3a TC3: best dt = +1.20 s, rms 4.23 K (n=335)
+  Fig5b 0L 80 psig TC1 vs Fig2c case 2 inner TC3: best dt = +0.05 s, rms 1.64 K (n=386)
+  Fig5d 0L 60 psig TC1 vs Fig2e case 3 inner TC3: best dt = -0.50 s, rms 3.58 K (n=445)
+  Fig5a 0L 100 psig TC1 vs Fig2e case 3 inner TC3: best dt = +0.10 s, rms 5.85 K (n=357)
+  Fig2a inner TC3 minus Fig3a outer TC3 (expected <= 0 in film boiling): n=320, mean -0.29 K, rms 0.33 K, max |d| 0.72 K
+
+Initial value, final value (last 1 s), time of first T < 110 K, last plotted time:
+  case01_bare_100psig_lowg_fig3a.csv:Tw_TC1_top_z0149_K: T0 186.5 K at t=6.20; Tend 111.7 K; t(T<110) 18.75 s; t_last 19.00 s; n 87
+  case01_bare_100psig_lowg_fig3a.csv:Tw_TC2_side_z0149_K: T0 278.7 K at t=0.60; Tend 109.2 K; t(T<110) 17.70 s; t_last 17.95 s; n 293
+  case01_bare_100psig_lowg_fig3a.csv:Tw_TC3_bottom_z0149_K: T0 281.8 K at t=0.50; Tend 97.7 K; t(T<110) 17.50 s; t_last 21.30 s; n 363
+  case01_bare_100psig_lowg_fig3a.csv:Tw_TC4_top_z0401_K: T0 280.3 K at t=0.75; Tend 100.3 K; t(T<110) 18.10 s; t_last 21.05 s; n 378
+  case01_bare_100psig_lowg_fig3a.csv:Tw_TC5_side_z0401_K: T0 293.1 K at t=0.15; Tend 99.7 K; t(T<110) 17.95 s; t_last 21.35 s; n 425
+  case01_bare_100psig_lowg_fig3a.csv:Tw_TC6_bottom_z0401_K: T0 291.8 K at t=0.15; Tend 98.6 K; t(T<110) 17.85 s; t_last 21.35 s; n 420
+  case01_bare_100psig_lowg_fig3a.csv:Tw_TC1_filled_K: T0 281.8 K at t=0.50; Tend 98.6 K; t(T<110) 18.75 s; t_last 21.35 s; n 248
+  case01_bare_100psig_lowg_fig3a.csv:Tw_TC2_filled_K: T0 291.8 K at t=0.15; Tend 98.6 K; t(T<110) 17.70 s; t_last 21.35 s; n 389
+  case01_bare_100psig_lowg_fig3b.csv:Tw_TC1_top_z0149_K: T0 186.6 K at t=5.80; Tend 110.2 K; t(T<110) 18.35 s; t_last 18.70 s; n 75
+  case01_bare_100psig_lowg_fig3b.csv:Tw_TC2_side_z0149_K: T0 276.2 K at t=0.30; Tend 99.3 K; t(T<110) 17.30 s; t_last 19.00 s; n 290
+  case01_bare_100psig_lowg_fig3b.csv:Tw_TC3_bottom_z0149_K: T0 280.6 K at t=0.15; Tend 98.1 K; t(T<110) 17.45 s; t_last 22.10 s; n 421
+  case01_bare_100psig_lowg_fig3b.csv:Tw_TC1_filled_K: T0 280.6 K at t=0.15; Tend 98.1 K; t(T<110) 18.35 s; t_last 22.10 s; n 277
+  case01_bare_100psig_lowg_fig3b.csv:Tw_TC2_filled_K: T0 276.2 K at t=0.30; Tend 98.1 K; t(T<110) 17.30 s; t_last 22.10 s; n 381
+  case01_bare_100psig_lowg_fig5_TC1.csv:Tw_TC1_top_z0149_fig5a_K: T0 239.0 K at t=1.25; Tend 98.0 K; t(T<110) 17.45 s; t_last 21.20 s; n 357
+  case01_bare_100psig_lowg_fig5_TC1.csv:Tw_TC1_top_z0149_fig5d_K: T0 240.6 K at t=1.15; Tend 98.0 K; t(T<110) 17.45 s; t_last 21.20 s; n 341
+  case01_bare_100psig_lowg_fig5_TC1.csv:Tw_TC1_fig5a_filled_K: T0 258.4 K at t=0.15; Tend 98.0 K; t(T<110) 17.45 s; t_last 21.20 s; n 393
+  case02_bare_80psig_lowg_fig5b_TC1.csv:Tw_TC1_top_z0149_K: T0 234.1 K at t=2.65; Tend 97.9 K; t(T<110) 18.30 s; t_last 22.65 s; n 386
+  case02_bare_80psig_lowg_fig5b_TC1.csv:Tw_TC1_filled_K: T0 278.6 K at t=0.15; Tend 97.9 K; t(T<110) 18.30 s; t_last 22.65 s; n 439
+  case03_bare_60psig_lowg_fig5d_TC1.csv:Tw_TC1_top_z0149_K: T0 249.8 K at t=0.65; Tend 93.6 K; t(T<110) 17.55 s; t_last 24.70 s; n 447
+  case03_bare_60psig_lowg_fig5d_TC1.csv:Tw_TC1_filled_K: T0 259.2 K at t=0.15; Tend 93.6 K; t(T<110) 17.55 s; t_last 24.70 s; n 489
+  cases01-03_bare_lowg_fig2_inner_TC3_derived.csv:Tw_inner_TC3_case1_fig2a_K: T0 288.3 K at t=0.25; Tend 97.9 K; t(T<110) 17.50 s; t_last 22.50 s; n 446
+  cases01-03_bare_lowg_fig2_inner_TC3_derived.csv:Tw_inner_TC3_case2_fig2c_K: T0 286.5 K at t=0.25; Tend 97.8 K; t(T<110) 18.25 s; t_last 23.15 s; n 459
+  cases01-03_bare_lowg_fig2_inner_TC3_derived.csv:Tw_inner_TC3_case3_fig2e_K: T0 257.2 K at t=0.20; Tend 93.7 K; t(T<110) 16.45 s; t_last 24.50 s; n 487
+  coated_TC1_fig5_database_only.csv:case04_1L_100psig_TC1_fig5a_K: T0 254.0 K at t=0.40; Tend 101.8 K; t(T<110) 7.65 s; t_last 11.90 s; n 221
+  coated_TC1_fig5_database_only.csv:case04_1L_100psig_TC1_fig5d_K: T0 253.9 K at t=0.40; Tend 101.7 K; t(T<110) 7.65 s; t_last 11.90 s; n 209
+  coated_TC1_fig5_database_only.csv:case05_1L_80psig_TC1_fig5b_K: T0 269.9 K at t=0.50; Tend 103.0 K; t(T<110) 9.10 s; t_last 12.10 s; n 233
+  coated_TC1_fig5_database_only.csv:case06_1L_60psig_TC1_fig5d_K: T0 225.3 K at t=2.40; Tend 99.6 K; t(T<110) 9.15 s; t_last 12.50 s; n 162
+  coated_TC1_fig5_database_only.csv:case06_1L_60psig_TC1_fig5e_K: T0 278.8 K at t=0.30; Tend 141.4 K; t(T<110) 10.40 s; t_last 10.55 s; n 199
+  coated_TC1_fig5_database_only.csv:case07_1L_40psig_TC1_fig5c_K: T0 281.9 K at t=0.15; Tend 95.5 K; t(T<110) 12.75 s; t_last 15.75 s; n 223
+  coated_TC1_fig5_database_only.csv:case08_1L_30psig_TC1_fig5e_K: T0 254.7 K at t=2.40; Tend 92.5 K; t(T<110) 16.35 s; t_last 20.80 s; n 365
+  coated_TC1_fig5_database_only.csv:case09_3L_100psig_TC1_fig5a_K: T0 259.6 K at t=0.15; Tend 101.4 K; t(T<110) 5.35 s; t_last 9.50 s; n 161
+  coated_TC1_fig5_database_only.csv:case10_3L_80psig_TC1_fig5b_K: T0 277.6 K at t=0.15; Tend 101.3 K; t(T<110) 7.60 s; t_last 11.20 s; n 222
+  coated_TC1_fig5_database_only.csv:case12_3L_40psig_TC1_fig5c_K: T0 286.2 K at t=0.15; Tend 95.1 K; t(T<110) 9.20 s; t_last 13.80 s; n 254
+  coated_TC1_fig5_database_only.csv:case14_4L_100psig_TC1_fig5a_K: T0 258.4 K at t=0.15; Tend 105.5 K; t(T<110) 5.25 s; t_last 7.00 s; n 138
+  coated_TC1_fig5_database_only.csv:case14_4L_100psig_TC1_fig5d_K: T0 257.9 K at t=0.15; Tend 105.4 K; t(T<110) 5.25 s; t_last 7.00 s; n 138
+  coated_TC1_fig5_database_only.csv:case15_4L_80psig_TC1_fig5b_K: T0 278.6 K at t=0.15; Tend 104.0 K; t(T<110) 5.90 s; t_last 8.35 s; n 165
+  coated_TC1_fig5_database_only.csv:case16_4L_60psig_TC1_fig5d_K: T0 259.2 K at t=0.15; Tend 99.3 K; t(T<110) 8.40 s; t_last 11.25 s; n 223
+  coated_TC1_fig5_database_only.csv:case16_4L_60psig_TC1_fig5e_K: T0 286.1 K at t=0.15; Tend 99.4 K; t(T<110) 9.80 s; t_last 12.65 s; n 251
+  coated_TC1_fig5_database_only.csv:case17_4L_40psig_TC1_fig5c_K: T0 283.7 K at t=0.15; Tend 97.6 K; t(T<110) 8.85 s; t_last 11.60 s; n 230
+  coated_TC1_fig5_database_only.csv:case18_4L_30psig_TC1_fig5e_K: T0 282.0 K at t=0.15; Tend 94.4 K; t(T<110) 12.65 s; t_last 14.90 s; n 296
+  ref28_bare_100psig_1g_horizontal_fig3b.csv:Tw_TC1_top_z0149_K: T0 272.4 K at t=0.65; Tend 102.7 K; t(T<110) 15.45 s; t_last 16.85 s; n 310
+  ref28_bare_100psig_1g_horizontal_fig3b.csv:Tw_TC2_side_z0149_K: T0 275.4 K at t=0.45; Tend 103.0 K; t(T<110) 14.10 s; t_last 18.45 s; n 361
+  ref28_bare_100psig_1g_horizontal_fig3b.csv:Tw_TC3_bottom_z0149_K: T0 273.5 K at t=0.50; Tend 101.5 K; t(T<110) 13.50 s; t_last 18.70 s; n 274

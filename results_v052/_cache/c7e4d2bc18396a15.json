@@ -1,0 +1,42 @@
+{
+ "run_id": "Darr__t40__coarseH",
+ "hash": "c7e4d2bc18396a15",
+ "spec": {
+  "dataset": "Darr",
+  "case": "t40",
+  "tier": 2,
+  "variant": "c15:C_r=0.27",
+  "res": "coarseH",
+  "N": 20,
+  "dt": 0.1,
+  "notes": "final11 val, 1 g upflow"
+ },
+ "openflume": "0.5.2",
+ "pid": 27531,
+ "solve_s": 3.7758851051330566,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 204,
+ "t_end": 20.400000000000002,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 9.918376419872179e-10,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 7044.6715358311485,
+  "wallEnergyRemovedJ": 7042.360345850084,
+  "fluidEnthalpyGainJ": 7037.561863584444,
+  "massInKg": 0.70584,
+  "massOutKg": 0.6599805247095132,
+  "fluidInventoryChangeKg": 0.04585947528512844,
+  "wallHeat_over_wallEnergy_m1": 0.00032818399905187867,
+  "fluidGain_over_wallEnergy_m1": -0.0006813741458809863,
+  "mass_imbalance_kg": 5.358401222732567e-12
+ },
+ "h_at_floor_frac": 0.0,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 14,
+ "last_sim_t": 19.3,
+ "wall_s": 3.801086902618408
+}

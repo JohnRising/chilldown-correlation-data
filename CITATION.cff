@@ -1,18 +1,32 @@
 cff-version: 1.2.0
 message: "If you use this archive, please cite it and the paper it supports."
-title: "Data and code for: A film-boiling and rewetting correlation for one-dimensional simulation of cryogenic line chilldown"
 type: dataset
+title: "Data and code for: A boiling correlation for one-dimensional simulation of cryogenic transfer line chilldown"
+version: "1.1.0"
 authors:
   - family-names: Rising
     given-names: John
     email: johnrising@alum.mit.edu
-    affiliation: "Independent researcher, Culver City, CA, United States"
+    affiliation: "Helogen Corporation, 9610 S La Cienega Blvd, Inglewood, CA 90301, United States"
 license: CC-BY-4.0
 keywords:
   - cryogenic chilldown
   - film boiling
+  - surface renewal
   - rewetting temperature
   - reduced gravity
-  - quench front
   - network model
   - OpenFLUME
+references:
+  - type: article
+    authors:
+      - family-names: Rising
+        given-names: John
+    title: "A boiling correlation for one-dimensional simulation of cryogenic transfer line chilldown"
+    notes: "Manuscript submitted to International Journal of Heat and Mass Transfer"
+  - type: dataset
+    authors:
+      - family-names: Rising
+        given-names: John
+    title: "Cryogenic transfer line chilldown database: measured wall temperatures and boundary conditions"
+    doi: "10.5281/zenodo.25409340"

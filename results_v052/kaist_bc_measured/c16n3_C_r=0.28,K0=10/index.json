@@ -1,0 +1,41 @@
+{
+ "KAIST__LN2_case6__devH": {
+  "hash": "a72801fcf0ff5fa0",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case6",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "full measured histories (vector extraction); model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case12__devH": {
+  "hash": "3aaf7ace71e9c4f7",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case12",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "full measured histories (vector extraction); model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case1__devH": {
+  "hash": "d80272eb2a1e7df1",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case1",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "full measured histories (vector extraction); model horizon 1.3 x record"
+  }
+ }
+}

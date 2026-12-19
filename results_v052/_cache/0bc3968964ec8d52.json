@@ -1,0 +1,41 @@
+{
+ "run_id": "NBS9__fig09__halfN",
+ "hash": "0bc3968964ec8d52",
+ "spec": {
+  "dataset": "NBS9",
+  "case": "fig09",
+  "variant": "c16f",
+  "res": "halfN",
+  "N": 15,
+  "dt": 0.5,
+  "notes": "build_nbs network, K 2, P_out 83.08 kPa, sat. LH2 7.6 atm, T0 linear s1/s3/s4, horizon 1.6 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 28322,
+ "solve_s": 8.172526836395264,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 131,
+ "t_end": 65.5,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 9.942331485031637e-10,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 3056503.8671763376,
+  "wallEnergyRemovedJ": 3053420.92237017,
+  "fluidEnthalpyGainJ": 3049209.3346989313,
+  "massInKg": 5.6063186784163435,
+  "massOutKg": 5.205020570669402,
+  "fluidInventoryChangeKg": 0.40129810770935337,
+  "wallHeat_over_wallEnergy_m1": 0.001009669116885048,
+  "fluidGain_over_wallEnergy_m1": -0.001379301373218289,
+  "mass_imbalance_kg": 3.7588376855524075e-11
+ },
+ "h_at_floor_frac": 0.09753787878787878,
+ "outer_cap_steps": 4,
+ "max_outer_iterations": 1000,
+ "last_sim_t": 62.5,
+ "wall_s": 8.250189065933228
+}

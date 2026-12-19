@@ -1,0 +1,398 @@
+{
+ "3b__ref": {
+  "hash": "fcf9f4fc661c2b64",
+  "spec": {
+   "test": "3b",
+   "bc": "ref"
+  }
+ },
+ "3b__rig_u0.5_d0.5": {
+  "hash": "0b23ef60b73143ac",
+  "spec": {
+   "test": "3b",
+   "bc": "rig_u0.5_d0.5",
+   "m_up": 0.5,
+   "m_dn": 0.5,
+   "law": "valve",
+   "iso_ratio": 3.0,
+   "ke": true
+  }
+ },
+ "3b__rig_u0.25_d0.25": {
+  "hash": "5b86ecde0b2be545",
+  "spec": {
+   "test": "3b",
+   "bc": "rig_u0.25_d0.25",
+   "m_up": 0.25,
+   "m_dn": 0.25,
+   "law": "valve",
+   "iso_ratio": 3.0,
+   "ke": true
+  }
+ },
+ "3b__rig_u0_d0": {
+  "hash": "08f720b5613403d0",
+  "spec": {
+   "test": "3b",
+   "bc": "rig_u0_d0",
+   "m_up": 0.0,
+   "m_dn": 0.0,
+   "law": "valve",
+   "iso_ratio": 3.0,
+   "ke": true
+  }
+ },
+ "3b__rig_orifice_first": {
+  "hash": "1552153dceb0f33b",
+  "spec": {
+   "test": "3b",
+   "bc": "rig_orifice_first",
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "1b__ref": {
+  "hash": "cb43c34ad0166309",
+  "spec": {
+   "test": "1b",
+   "bc": "ref"
+  }
+ },
+ "1b__shape": {
+  "hash": "0b6c19a27149970c",
+  "spec": {
+   "test": "1b",
+   "bc": "shape"
+  }
+ },
+ "6b__ref": {
+  "hash": "5b73379f63db4ef7",
+  "spec": {
+   "test": "6b",
+   "bc": "ref"
+  }
+ },
+ "6b__shape": {
+  "hash": "abf076b9b3e97dec",
+  "spec": {
+   "test": "6b",
+   "bc": "shape"
+  }
+ },
+ "12b__ref": {
+  "hash": "ccd77e2c0c207e46",
+  "spec": {
+   "test": "12b",
+   "bc": "ref"
+  }
+ },
+ "12b__shape": {
+  "hash": "946c62d557971c44",
+  "spec": {
+   "test": "12b",
+   "bc": "shape"
+  }
+ },
+ "16b__ref": {
+  "hash": "7c6a25546e8cd15e",
+  "spec": {
+   "test": "16b",
+   "bc": "ref"
+  }
+ },
+ "16b__shape": {
+  "hash": "1ccdab32e2ca609a",
+  "spec": {
+   "test": "16b",
+   "bc": "shape"
+  }
+ },
+ "7b__ref": {
+  "hash": "1f820af7e43876d4",
+  "spec": {
+   "test": "7b",
+   "bc": "ref"
+  }
+ },
+ "7b__shape": {
+  "hash": "29c5561399afcf6d",
+  "spec": {
+   "test": "7b",
+   "bc": "shape"
+  }
+ },
+ "8b__ref": {
+  "hash": "8a151a7e00395f94",
+  "spec": {
+   "test": "8b",
+   "bc": "ref"
+  }
+ },
+ "8b__shape": {
+  "hash": "3b9728ffe9923dfa",
+  "spec": {
+   "test": "8b",
+   "bc": "shape"
+  }
+ },
+ "15b__ref": {
+  "hash": "14f1fb9cbad3c55c",
+  "spec": {
+   "test": "15b",
+   "bc": "ref"
+  }
+ },
+ "15b__shape": {
+  "hash": "a52948974ad89790",
+  "spec": {
+   "test": "15b",
+   "bc": "shape"
+  }
+ },
+ "1b__rig_orifice_first": {
+  "hash": "4b206eb8ceb8878c",
+  "spec": {
+   "test": "1b",
+   "bc": "rig_orifice_first",
+   "cda_scale": 1.0,
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "6b__rig_orifice_first": {
+  "hash": "bb951c6f8ef247d0",
+  "spec": {
+   "test": "6b",
+   "bc": "rig_orifice_first",
+   "cda_scale": 1.0,
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "12b__rig_orifice_first": {
+  "hash": "f0ae6fec2388477f",
+  "spec": {
+   "test": "12b",
+   "bc": "rig_orifice_first",
+   "cda_scale": 1.0,
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "16b__rig_orifice_first": {
+  "hash": "58702131b96bcbef",
+  "spec": {
+   "test": "16b",
+   "bc": "rig_orifice_first",
+   "cda_scale": 1.0,
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "7b__rig_orifice_first": {
+  "hash": "1f0b782e79c6ec71",
+  "spec": {
+   "test": "7b",
+   "bc": "rig_orifice_first",
+   "cda_scale": 1.0,
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "8b__rig_orifice_first": {
+  "hash": "a12cd2397acb74c0",
+  "spec": {
+   "test": "8b",
+   "bc": "rig_orifice_first",
+   "cda_scale": 1.0,
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "15b__rig_orifice_first": {
+  "hash": "1822bd097560d835",
+  "spec": {
+   "test": "15b",
+   "bc": "rig_orifice_first",
+   "cda_scale": 1.0,
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "1b__rig_orifice_first__ramp": {
+  "hash": "f3e8c072e016faf5",
+  "spec": {
+   "test": "1b",
+   "bc": "rig_orifice_first_ramp",
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "1b__ref__ramp": {
+  "hash": "50ff270ca2e08213",
+  "spec": {
+   "test": "1b",
+   "bc": "ref_ramp"
+  }
+ },
+ "1b__shape__ramp": {
+  "hash": "301e8ed2008024c4",
+  "spec": {
+   "test": "1b",
+   "bc": "shape_ramp"
+  }
+ },
+ "6b__rig_orifice_first__ramp": {
+  "hash": "0bc40f14e8116d3a",
+  "spec": {
+   "test": "6b",
+   "bc": "rig_orifice_first_ramp",
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "6b__ref__ramp": {
+  "hash": "837c4213f19c0626",
+  "spec": {
+   "test": "6b",
+   "bc": "ref_ramp"
+  }
+ },
+ "6b__shape__ramp": {
+  "hash": "51a5f885107b4367",
+  "spec": {
+   "test": "6b",
+   "bc": "shape_ramp"
+  }
+ },
+ "12b__rig_orifice_first__ramp": {
+  "hash": "3935620e67731247",
+  "spec": {
+   "test": "12b",
+   "bc": "rig_orifice_first_ramp",
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "12b__ref__ramp": {
+  "hash": "fb874caeec703c33",
+  "spec": {
+   "test": "12b",
+   "bc": "ref_ramp"
+  }
+ },
+ "12b__shape__ramp": {
+  "hash": "1004711f835d4073",
+  "spec": {
+   "test": "12b",
+   "bc": "shape_ramp"
+  }
+ },
+ "16b__rig_orifice_first__ramp": {
+  "hash": "ba75bfcdb347a74e",
+  "spec": {
+   "test": "16b",
+   "bc": "rig_orifice_first_ramp",
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "16b__ref__ramp": {
+  "hash": "b28fca391b231148",
+  "spec": {
+   "test": "16b",
+   "bc": "ref_ramp"
+  }
+ },
+ "16b__shape__ramp": {
+  "hash": "ef23319e4ff75ebc",
+  "spec": {
+   "test": "16b",
+   "bc": "shape_ramp"
+  }
+ },
+ "7b__rig_orifice_first__ramp": {
+  "hash": "5118e2042c5f3fad",
+  "spec": {
+   "test": "7b",
+   "bc": "rig_orifice_first_ramp",
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "7b__ref__ramp": {
+  "hash": "1bca270f6795838b",
+  "spec": {
+   "test": "7b",
+   "bc": "ref_ramp"
+  }
+ },
+ "7b__shape__ramp": {
+  "hash": "5d84fb0eee050532",
+  "spec": {
+   "test": "7b",
+   "bc": "shape_ramp"
+  }
+ },
+ "8b__rig_orifice_first__ramp": {
+  "hash": "bc40a26eb2e84516",
+  "spec": {
+   "test": "8b",
+   "bc": "rig_orifice_first_ramp",
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "8b__ref__ramp": {
+  "hash": "ac288f484e2037c1",
+  "spec": {
+   "test": "8b",
+   "bc": "ref_ramp"
+  }
+ },
+ "8b__shape__ramp": {
+  "hash": "480b4aec23b93ccc",
+  "spec": {
+   "test": "8b",
+   "bc": "shape_ramp"
+  }
+ },
+ "15b__rig_orifice_first__ramp": {
+  "hash": "1425192f6719486e",
+  "spec": {
+   "test": "15b",
+   "bc": "rig_orifice_first_ramp",
+   "orifice_first": true,
+   "law": "valve",
+   "ke": true
+  }
+ },
+ "15b__ref__ramp": {
+  "hash": "42c3673bd2492502",
+  "spec": {
+   "test": "15b",
+   "bc": "ref_ramp"
+  }
+ },
+ "15b__shape__ramp": {
+  "hash": "8e40a89f7f769b7f",
+  "spec": {
+   "test": "15b",
+   "bc": "shape_ramp"
+  }
+ }
+}

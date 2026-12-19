@@ -1,0 +1,3 @@
+tier,dataset,n_cases,n_local,n_tcd,rms_mean,bias_mean,n_whole,tcd_whole_MARE,tcd_whole_bias,tcd_st_MARE,n_q,tq_MAE_s,tq_MAE_rel,n_q_data,n_q_model,knee_MAE_K,misses,false,J_rms,J_tcd,J
+1,NBS-LH2,1,4,4,32.158,-3.7437,1,0.021241,-0.021241,0.050204,2,0.875,0.013287,3,2,33.812,0,0,1.6079,0.1416,0.87476
+1,TIER 1,1,4,4,32.158,,,0.021241,,0.050204,,0.875,0.013287,,,33.812,0,0,1.6079,0.1416,0.87476

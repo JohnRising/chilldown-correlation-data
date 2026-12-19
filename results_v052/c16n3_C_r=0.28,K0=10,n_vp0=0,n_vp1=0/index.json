@@ -1,0 +1,626 @@
+{
+ "KAIST__LN2_case6__devH": {
+  "hash": "52f6840d9827d429",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case6",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case12__devH": {
+  "hash": "fe77362d0764ef7e",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case12",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case1__devH": {
+  "hash": "38776c3d1dcefebd",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case1",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LN2_case4__devH": {
+  "hash": "9e3fc80c9ac23b7e",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case4",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LN2_case13__devH": {
+  "hash": "0c36c78bcf09060d",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case13",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case4__devH": {
+  "hash": "2d08be1f34403d17",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case4",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case10__devH": {
+  "hash": "7b51afa2b85f8e41",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case10",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case5__devH": {
+  "hash": "61efe673fda2385a",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case5",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case12__devH": {
+  "hash": "13bfa33b88ba596e",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case12",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "NBS-LN2__fig10__devH": {
+  "hash": "d975d01be46b1620",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig10",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 400.0; saturated LN2"
+  }
+ },
+ "NBS-LN2__fig11__devH": {
+  "hash": "66c49f66f99db0ec",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig11",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 384.0; saturated LN2"
+  }
+ },
+ "NBS-LN2__fig12__devH": {
+  "hash": "38a68ba7fb3e5771",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig12",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 208.0; saturated LN2"
+  }
+ },
+ "NBS-LH2__fig02__devH": {
+  "hash": "30d783fba19caa3a",
+  "spec": {
+   "dataset": "NBS-LH2",
+   "case": "fig02",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 128.0; saturated LH2"
+  }
+ },
+ "NBS-LH2sub__fig03__devH": {
+  "hash": "e14e1a882879fd09",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig03",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end None; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig04__devH": {
+  "hash": "1deac340d1360fd7",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig04",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 120.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig05__devH": {
+  "hash": "fd1037efab584894",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig05",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 104.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig06__devH": {
+  "hash": "1b14e6ba8bf486e7",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig06",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 70.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__devH": {
+  "hash": "64dc31abc2532751",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "GRC-CH4O2__T10_LCH4_in__devH": {
+  "hash": "17be7b41043aa9d6",
+  "spec": {
+   "dataset": "GRC-CH4O2",
+   "case": "T10_LCH4_in",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "Table 6 G, P_inlet; files 20170310_LCH4_in_st2.csv;20170310_LCH4_in_st4.csv; outlet 455.4 kPa = median plotted-Tsat line pressure"
+  }
+ },
+ "UF__c1__devH": {
+  "hash": "57e785ca8c3cdf74",
+  "spec": {
+   "dataset": "UF",
+   "case": "c1",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c2__devH": {
+  "hash": "d015c3b6c819c0ef",
+  "spec": {
+   "dataset": "UF",
+   "case": "c2",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c3__devH": {
+  "hash": "b418ef2184c89798",
+  "spec": {
+   "dataset": "UF",
+   "case": "c3",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c4__devH": {
+  "hash": "85dc35a014fbb7cf",
+  "spec": {
+   "dataset": "UF",
+   "case": "c4",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c5__devH": {
+  "hash": "778edb9ba8fac969",
+  "spec": {
+   "dataset": "UF",
+   "case": "c5",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c6__devH": {
+  "hash": "d3b9adcaea7ca8fd",
+  "spec": {
+   "dataset": "UF",
+   "case": "c6",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c7__devH": {
+  "hash": "27d72743383792a3",
+  "spec": {
+   "dataset": "UF",
+   "case": "c7",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c8__devH": {
+  "hash": "2c180e3a5fe232a7",
+  "spec": {
+   "dataset": "UF",
+   "case": "c8",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c9__devH": {
+  "hash": "3a32fc89beecd4f3",
+  "spec": {
+   "dataset": "UF",
+   "case": "c9",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c10__devH": {
+  "hash": "fded0ea8e836f00e",
+  "spec": {
+   "dataset": "UF",
+   "case": "c10",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "F2__F2__devH": {
+  "hash": "3d084b61b3fbb985",
+  "spec": {
+   "dataset": "F2",
+   "case": "F2",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": null,
+   "dt": 0.05,
+   "notes": "final11 val: L 0.676 m, 0.05 g"
+  }
+ },
+ "Darr__t31__devH": {
+  "hash": "87f0a86428102cbb",
+  "spec": {
+   "dataset": "Darr",
+   "case": "t31",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 val, 1 g upflow"
+  }
+ },
+ "Darr__t40__devH": {
+  "hash": "cb5bb62da0e699ac",
+  "spec": {
+   "dataset": "Darr",
+   "case": "t40",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 val, 1 g upflow"
+  }
+ },
+ "GRC-H2sm__1b__devH": {
+  "hash": "16b4095a31fab833",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "1b",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__3b__devH": {
+  "hash": "d48677f5c2d2f2f2",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "3b",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed measured 3b flow (isotonic + Gaussian 0.5 s), measured PT3, PT4; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__6b__devH": {
+  "hash": "991891b91dc003de",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "6b",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__7b__devH": {
+  "hash": "6c19ea49608538f1",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "7b",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__8b__devH": {
+  "hash": "b743a478fb93f036",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "8b",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__12b__devH": {
+  "hash": "83c6db1c58b0b52f",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "12b",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__15b__devH": {
+  "hash": "f64dc33e53aa3e6b",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "15b",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__16b__devH": {
+  "hash": "8bdd3b4b6db6d817",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "16b",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "NBS-LH2sub__fig07__N28dt0.5": {
+  "hash": "eeeaf218f6b2ee0d",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "N28dt0.5",
+   "N": 28,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__N29dt0.5": {
+  "hash": "b88b1deb3481eb9e",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "N29dt0.5",
+   "N": 29,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__N31dt0.5": {
+  "hash": "2ed9338facb2b8e5",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "N31dt0.5",
+   "N": 31,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__N32dt0.5": {
+  "hash": "79724b2fdf39a460",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "N32dt0.5",
+   "N": 32,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__N30dt0.45": {
+  "hash": "0e09e266759fc25e",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "N30dt0.45",
+   "N": 30,
+   "dt": 0.45,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__N30dt0.48": {
+  "hash": "2f9f7cb45463679a",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "N30dt0.48",
+   "N": 30,
+   "dt": 0.48,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__N30dt0.52": {
+  "hash": "18f20c02f09c0d1b",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "N30dt0.52",
+   "N": 30,
+   "dt": 0.52,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__N30dt0.55": {
+  "hash": "f47ce33918591755",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+   "res": "N30dt0.55",
+   "N": 30,
+   "dt": 0.55,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "run_id": "UF-2017__case1__dev",
+ "hash": "2fbe5631fe967cf4",
+ "spec": {
+  "dataset": "UF-2017",
+  "case": "case1",
+  "variant": "c16f",
+  "res": "dev",
+  "N": 20,
+  "dt": 0.05,
+  "notes": "G 455 kg/m2s, T_in 95.95 K, P_in 790.80 kPa, P2 742.78 kPa, beta 0.0761, horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 28262,
+ "solve_s": 4.49022102355957,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 556,
+ "t_end": 27.8,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 1.0324274121381984e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 7051.087276528776,
+  "wallEnergyRemovedJ": 7032.049226980977,
+  "fluidEnthalpyGainJ": 7028.676930672093,
+  "massInKg": 1.3552885195369349,
+  "massOutKg": 1.312086779962415,
+  "fluidInventoryChangeKg": 0.043201738681843384,
+  "wallHeat_over_wallEnergy_m1": 0.0027073259775758363,
+  "fluidGain_over_wallEnergy_m1": -0.0004795609643837295,
+  "mass_imbalance_kg": 8.926765091010758e-10
+ },
+ "h_at_floor_frac": 0.0,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 11,
+ "last_sim_t": 27.3,
+ "wall_s": 4.569825887680054
+}

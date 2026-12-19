@@ -1,0 +1,3 @@
+tier,dataset,n_cases,n_local,n_tcd,rms_mean,bias_mean,n_whole,tcd_whole_MARE,tcd_whole_bias,tcd_st_MARE,n_q,tq_MAE_s,tq_MAE_rel,n_q_data,n_q_model,knee_MAE_K,misses,false,J_rms,J_tcd,J
+1,GRC-CH4O2,1,2,2,17.57,9.892,1,0.33155,0.33155,0.49069,2,8.375,0.23353,2,2,20.471,0,0,0.87851,2.2104,1.5444
+1,TIER 1,1,2,2,17.57,,,0.33155,,0.49069,,8.375,0.23353,,,20.471,0,0,0.87851,2.2104,1.5444

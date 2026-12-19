@@ -1,0 +1,31 @@
+# SOURCE: Hartwig, J., Chung, J.N., Dong, J., Han, B., Wang, H., Darr, S., Taliaferro, M., Jain, S., Doherty, M., npj Microgravity 8, 33 (2022),
+#   doi:10.1038/s41526-022-00220-9 (CC BY 4.0). Fig 1c 'Chilldown curve of all TCs' (page 4; raster lit/raw/hartwig2022_figs/p4_img0.png).
+# DATABASE ONLY: station-wise F2 data are outside the blind protocol (notes/preregistration_blind2.md). Test F2 = Flight_Day1_2: bare SS304 tube,
+#   continuous flow, 0.05 g, horizontal, inlet pressure 550 kPa (time-avg), Re 67324, chilldown time 14.6 s (Table 1). See README_fig1c.md.
+# SENSORS: T-type TCs soldered on the OUTER wall; 3 per station: bottom TC1-5, side TC6-10, top TC11-15; stations 1-5 at 4, 6, 8, 16, 24 in
+#   (0.1016, 0.1524, 0.2032, 0.4064, 0.6096 m) from flange A (Fig 5d,e). TCn, TCn+5, TCn+10 share station n.
+# DIGITIZATION: analysis/digitize_hartwig2022_fig1c.py; CIELAB nearest-legend-colour classification + continuity tracking (see README_fig1c.md).
+# One row per published TC and per station mean. t_cd_Tsat_plus10K_s = database/paper chilldown time: first time T_wall < T_sat + 10 K
+#   (chilldown-db-package/scoring/score.py rule, linear interpolation; TC rows on the tracked image columns, station means on the 0.1 s grid);
+#   T_sat = LN2 saturation T (CoolProp 'Nitrogen') at the MEASURED F2 EXIT PRESSURE P_exit_kPa(t) from F2_bare_continuous_0p05g.csv (Fig 2b).
+#   secondary_t_cross_125K_s = first crossing of 125 K (secondary metric only). frac_columns_contested = share of tracked columns with another
+#   colour within +/-2 px; frac_grid_interpolated = share of 0.1 s grid points in gaps > 0.1 s; colour_confusable_with = TC2/TC12 pair.
+#   TC5, TC10, TC15 rows omitted (only station5_mean published). Timing uncertainty ~ +/-0.1 s where uncontested.
+series,station,z_from_flange_A_m,position,t_cd_Tsat_plus10K_s,secondary_t_cross_125K_s,t_first_s,t_last_s,T_first_K,n_columns,frac_columns_contested,frac_grid_interpolated,colour_confusable_with
+TC1,1,0.1016,bottom,7.212,6.634,0.974,14.062,244.28,191.0,0.681,0.321,
+TC2,2,0.1524,bottom,8.739,8.136,0.54,18.169,265.45,250.0,0.368,0.369,TC12
+TC3,3,0.2032,bottom,10.206,9.056,0.339,18.503,273.97,394.0,0.264,0.143,
+TC4,4,0.4064,bottom,12.11,11.569,0.74,19.939,260.1,245.0,0.551,0.281,
+TC6,1,0.1016,side,,6.817,0.273,19.805,275.91,394.0,0.409,0.122,
+TC7,2,0.1524,side,8.352,7.763,0.74,16.733,248.17,176.0,0.574,0.438,
+TC8,3,0.2032,side,12.27,9.134,0.239,19.805,275.67,474.0,0.34,0.087,
+TC9,4,0.4064,side,12.167,11.678,0.106,18.336,285.4,135.0,0.533,0.445,
+TC11,1,0.1016,top,7.327,6.45,0.173,18.169,281.02,278.0,0.676,0.244,
+TC12,2,0.1524,top,8.318,7.718,0.206,18.169,274.7,257.0,0.603,0.235,TC2
+TC13,3,0.2032,top,9.28,8.78,0.106,18.102,281.02,371.0,0.315,0.111,
+TC14,4,0.4064,top,12.018,11.634,0.106,18.837,284.91,325.0,0.548,0.214,
+station1_mean,1,0.1016,mean of bottom/side/top,8.122,6.652,1.0,14.0,244.86,,,,
+station2_mean,2,0.1524,mean of bottom/side/top,8.586,7.874,0.8,16.7,252.88,,,,
+station3_mean,3,0.2032,mean of bottom/side/top,10.132,8.99,0.4,18.1,269.09,,,,
+station4_mean,4,0.4064,mean of bottom/side/top,12.119,11.625,0.8,18.3,256.37,,,,
+station5_mean,5,0.6096,mean of bottom/side/top,13.979,13.392,0.2,18.7,284.7,,,,

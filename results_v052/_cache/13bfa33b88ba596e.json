@@ -1,0 +1,40 @@
+{
+ "run_id": "KAIST__LOX_case12__devH",
+ "hash": "13bfa33b88ba596e",
+ "spec": {
+  "dataset": "KAIST",
+  "case": "LOX_case12",
+  "tier": 2,
+  "variant": "c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",
+  "res": "devH",
+  "N": 28,
+  "dt": 0.25,
+  "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 26750,
+ "solve_s": 64.45670223236084,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 2361,
+ "t_end": 590.25,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 1.397701722728987e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 248440.66074775727,
+  "wallEnergyRemovedJ": null,
+  "fluidEnthalpyGainJ": 248431.16925137353,
+  "massInKg": 1.1816593752693625,
+  "massOutKg": 1.1077675209932005,
+  "fluidInventoryChangeKg": 0.07389179627552284,
+  "mass_imbalance_kg": 5.800063912486664e-08
+ },
+ "h_at_floor_frac": 0.0009197348827702999,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 20,
+ "last_sim_t": 590.25,
+ "wall_s": 64.7745988368988
+}

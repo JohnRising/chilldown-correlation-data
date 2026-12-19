@@ -1,0 +1,42 @@
+{
+ "run_id": "KAIST__LAr_case10__devH",
+ "hash": "25bae57874bc3a96",
+ "spec": {
+  "dataset": "KAIST",
+  "case": "LAr_case10",
+  "tier": 2,
+  "variant": "c16n3:C_r=0.28,K0=10,m=1",
+  "res": "devH",
+  "N": 28,
+  "dt": 0.25,
+  "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 27210,
+ "solve_s": 45.58951187133789,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 1362,
+ "t_end": 340.5,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 1.3809264663924527e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 195190.439248848,
+  "wallEnergyRemovedJ": 183731.7384824254,
+  "fluidEnthalpyGainJ": 195164.22598136673,
+  "massInKg": 1.5831410407687856,
+  "massOutKg": 1.3302608880518416,
+  "fluidInventoryChangeKg": 0.2528801471966787,
+  "wallHeat_over_wallEnergy_m1": 0.06236647441029186,
+  "fluidGain_over_wallEnergy_m1": 0.06222380299326935,
+  "mass_imbalance_kg": 5.520265300429372e-09
+ },
+ "h_at_floor_frac": 0.0054899182837048095,
+ "outer_cap_steps": 1,
+ "max_outer_iterations": 1000,
+ "last_sim_t": 340.5,
+ "wall_s": 45.76544785499573
+}

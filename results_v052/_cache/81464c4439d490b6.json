@@ -1,0 +1,40 @@
+{
+ "run_id": "KAIST__LOX_case1__devH",
+ "hash": "81464c4439d490b6",
+ "spec": {
+  "dataset": "KAIST",
+  "case": "LOX_case1",
+  "tier": 1,
+  "variant": "jin2019",
+  "res": "devH",
+  "N": 28,
+  "dt": 0.25,
+  "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 26617,
+ "solve_s": 18.28891110420227,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 837,
+ "t_end": 209.25,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 9.972364616312756e-10,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 125505.43019580051,
+  "wallEnergyRemovedJ": null,
+  "fluidEnthalpyGainJ": 125500.00406281571,
+  "massInKg": 1.297769213839253,
+  "massOutKg": 1.1385966351318602,
+  "fluidInventoryChangeKg": 0.15917257870687232,
+  "mass_imbalance_kg": 5.204447983686578e-13
+ },
+ "h_at_floor_frac": 0.0,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 13,
+ "last_sim_t": 209.0,
+ "wall_s": 18.41402792930603
+}

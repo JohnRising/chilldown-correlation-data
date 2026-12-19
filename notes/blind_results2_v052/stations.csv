@@ -1,0 +1,21 @@
+set,test,station,z,t_end_model,local,tcd_scored,rms_K,bias_K,tcd_d,tcd_m,tsat_ref,tsat_K_at_tcd,t_end_data,outcome,tcd_err_s,tcd_err_rel,note
+UF-2017,case1,up,0.149,27.8,True,True,8.679,0.25202,17.657,15.17,100.231 K + 10 K,100.23,21.3,hit,-2.4869,-0.14085,data t_cd at/after end of low-g (17.5 s)
+UF-2017,case1,dn,0.401,27.8,True,True,9.1761,1.5275,17.981,15.783,99.331 K + 10 K,99.331,21.35,hit,-2.1978,-0.12223,data t_cd at/after end of low-g (17.5 s)
+UF-2017,case2,up,0.149,29.45,True,True,12.148,-2.4811,18.301,15.123,97.528 K + 10 K,97.528,22.65,hit,-3.1781,-0.17366,data t_cd at/after end of low-g (17.5 s)
+UF-2017,case3,up,0.149,32.1,True,True,10.101,6.1022,17.739,17.016,94.374 K + 10 K,94.374,24.7,hit,-0.72288,-0.040751,data t_cd at/after end of low-g (17.5 s)
+NBS-LEN,LN2_150ft_sub_01,dis,45.12,262,False,True,,,163.46,181.86,model local P + 10 K,80.93,163.46,hit,18.396,0.11254,
+NBS-LEN,LN2_150ft_sub_02,dis,45.12,266,False,True,,,166.41,179.96,model local P + 10 K,78.998,166.41,hit,13.551,0.081432,
+NBS-LEN,LN2_150ft_sub_03,dis,45.12,146,False,True,,,90.91,101.78,model local P + 10 K,84.28,90.91,hit,10.874,0.11962,
+NBS-LEN,LN2_150ft_sub_04,dis,45.12,162,False,True,,,100.97,111.5,model local P + 10 K,82.17,100.97,hit,10.528,0.10426,
+NBS-LEN,LN2_150ft_sub_05,dis,45.12,106,False,True,,,66.85,76.759,model local P + 10 K,85.123,66.85,hit,9.9094,0.14823,
+NBS-LEN,LN2_150ft_sub_06,dis,45.12,106,False,True,,,66.82,79.929,model local P + 10 K,85.589,66.82,hit,13.109,0.19618,
+NBS-LEN,LN2_82ft_sub_01,dis,24.394,120,False,True,,,75.26,73.829,model local P + 10 K,80.777,75.26,hit,-1.4314,-0.019019,
+NBS-LEN,LN2_82ft_sub_02,dis,24.394,76,False,True,,,47.31,41.672,model local P + 10 K,83.144,47.31,hit,-5.6383,-0.11918,
+NBS-LEN,LN2_82ft_sub_03,dis,24.394,48,False,True,,,29.94,25.725,model local P + 10 K,88.446,29.94,hit,-4.215,-0.14078,
+NBS-LEN,LN2_25ft_sub_01,dis,7.02,38,False,True,,,24.14,21.768,model local P + 10 K,82.764,24.14,hit,-2.3715,-0.09824,
+NBS-LEN,LN2_25ft_sub_02,dis,7.02,32,False,True,,,19.78,15.833,model local P + 10 K,81.645,19.78,hit,-3.9471,-0.19955,
+NBS-LEN,LN2_25ft_sub_03,dis,7.02,20,False,True,,,13,15.035,model local P + 10 K,81.5,13,hit,2.0348,0.15652,
+NBS9,fig09,s1,6.1,65.5,True,True,23.573,9.2404,22.517,14.224,29.731 K + 10 K,29.731,29,hit,-8.2931,-0.36831,
+NBS9,fig09,s2,24.4,65.5,True,False,34.908,22.963,26.944,28.786,29.731 K + 10 K,29.731,29,hit,1.8424,0.068379,t_cd not scored (deviation 2026-12-17)
+NBS9,fig09,s3,43,65.5,True,True,20.187,-12.489,,38.224,29.731 K + 10 K,29.731,38,none,,,
+NBS9,fig09,s4,60.35,65.5,True,True,31.43,-19.733,40.169,41.93,29.731 K + 10 K,29.731,41,hit,1.7604,0.043823,

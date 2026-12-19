@@ -1,0 +1,41 @@
+{
+ "run_id": "NBS-LEN__LN2_25ft_sub_01__dev",
+ "hash": "ce2122f3e79e237a",
+ "spec": {
+  "dataset": "NBS-LEN",
+  "case": "LN2_25ft_sub_01",
+  "variant": "c16f",
+  "res": "dev",
+  "N": 30,
+  "dt": 2.0,
+  "notes": "L 7.62 m, P 2.51 atm, T_in 75.7 K, run 1.6 x t_cd"
+ },
+ "openflume": "0.5.2",
+ "pid": 28257,
+ "solve_s": 4.096458911895752,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 19,
+ "t_end": 38.0,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 9.171368771581835e-10,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 527399.0315130183,
+  "wallEnergyRemovedJ": 429300.58456081344,
+  "fluidEnthalpyGainJ": 446538.43756671104,
+  "massInKg": 24.15138231602834,
+  "massOutKg": 22.927463695913016,
+  "fluidInventoryChangeKg": 1.2239186201153294,
+  "wallHeat_over_wallEnergy_m1": 0.228507601620348,
+  "fluidGain_over_wallEnergy_m1": 0.04015334156493733,
+  "mass_imbalance_kg": -5.551115123125783e-15
+ },
+ "h_at_floor_frac": 0.0,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 25,
+ "last_sim_t": 28.0,
+ "wall_s": 4.140627145767212
+}

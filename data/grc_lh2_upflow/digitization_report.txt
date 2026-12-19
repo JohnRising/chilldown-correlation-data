@@ -1,0 +1,81 @@
+== Axis calibration (lattice fit to detected grid lines) ==
+fig     file          test sensor  x: n  s/px    res_max[s]  |  y: n  K/px   res_max[K]  lattice_res_px(x,y)  legend boxes
+fig29a  p26_0.png     3b   SD17    22 0.0179 0.0327     |   23 0.417  0.233       (1.83,0.56)   [(np.int64(756), np.int64(1248), 80, 186)]
+fig29b  p26_1.jpeg    3b   SD18    22 0.0181 0.0287     |   23 0.421  0.221       (1.59,0.53)   [(np.int64(739), np.int64(1234), 47, 152)]
+fig29c  p27_0.jpeg    3b   SD19    22 0.0179 0.0093     |   22 0.405  0.265       (0.52,0.66)   [(np.int64(875), np.int64(1186), 76, 149)]
+fig33a  p30_0.jpeg    1b   SD17    20 0.0301 0.0180     |   24 0.399  0.283       (0.60,0.71)   [(np.int64(567), np.int64(1103), 49, 162)]
+fig33b  p30_1.jpeg    1b   SD18    39 0.0296 0.0172     |   23 0.386  0.219       (0.58,0.57)   [(np.int64(826), np.int64(1382), 55, 170)]
+fig35a  p32_0.jpeg    7b   SD17    17 0.0271 0.0126     |   24 0.428  0.281       (0.46,0.65)   [(np.int64(530), np.int64(820), 51, 127)]
+fig35b  p32_1.jpeg    7b   SD18    33 0.0268 0.0168     |   24 0.451  0.212       (0.63,0.47)   [(np.int64(769), np.int64(1069), 52, 128)]
+fig37a  p34_0.jpeg    12b  SD17    17 0.0269 0.0117     |   22 0.417  0.362       (0.43,0.87)   [(np.int64(529), np.int64(818), 52, 125)]
+fig37b  p34_1.jpeg    12b  SD18    33 0.0269 0.0173     |   23 0.421  0.748       (0.64,1.77)   [(np.int64(766), np.int64(1061), 59, 133)]
+fig39a  p36_0.jpeg    15b  SD17    17 0.0269 0.0190     |   22 0.419  0.427       (0.71,1.02)   [(np.int64(527), np.int64(814), 52, 128)]
+fig39b  p36_1.jpeg    15b  SD18    33 0.0267 0.0297     |   22 0.420  0.413       (1.11,0.98)   [(np.int64(769), np.int64(1068), 60, 135)]
+fig41a  p38_0.jpeg    6b   SD17    17 0.0268 0.0178     |   23 0.422  0.212       (0.66,0.50)   [(np.int64(530), np.int64(819), 51, 126)]
+fig41b  p38_1.jpeg    6b   SD18    32 0.0270 0.0111     |   23 0.422  0.234       (0.41,0.55)   [(np.int64(765), np.int64(1060), 56, 131)]
+fig43a  p40_0.jpeg    8b   SD17    27 0.0216 0.0329     |   24 0.430  0.321       (1.52,0.75)   [(np.int64(533), np.int64(824), 53, 130)]
+fig43b  p40_1.jpeg    8b   SD18    27 0.0216 0.0286     |   22 0.417  0.682       (1.32,1.64)   [(np.int64(766), np.int64(1066), 54, 130)]
+fig45a  p42_0.jpeg    16b  SD17    23 0.0376 0.0173     |   21 0.470  0.309       (0.46,0.66)   [(np.int64(535), np.int64(825), 53, 128)]
+fig45b  p42_1.jpeg    16b  SD18    23 0.0376 0.0137     |   22 0.420  0.445       (0.36,1.06)   [(np.int64(767), np.int64(1063), 57, 133)]
+fig30 slide28    flow mdot  x: n=22 0.0127 s/px res 0.0109 | y: n=11 6.354e-05/px res 4.89e-05 | tracked 1610 cols t 0.05-21.39
+fig30 slide28    pres PT3   x: n=21 0.0126 s/px res 0.0060 | y: n=10 0.5705/px res 0.373 | tracked 1610 cols t 0.05-21.42
+fig30 slide28    pres PT5   x: n=21 0.0126 s/px res 0.0060 | y: n=10 0.5705/px res 0.373 | tracked 1692 cols t 0.06-21.42
+fig30 slide28    pres PT4   x: n=21 0.0126 s/px res 0.0060 | y: n=10 0.5705/px res 0.373 | tracked 1690 cols t 0.08-21.42
+fig30 paper p27  flow mdot  x: n=22 0.0182 s/px res 0.0185 | y: n=11 9.107e-05/px res 7.1e-05 | tracked 1100 cols t 0.05-21.38
+fig30 paper p27  pres PT3   x: n=21 0.0181 s/px res 0.0124 | y: n=10 0.8186/px res 0.247 | tracked 1043 cols t 0.04-19.85
+fig30 paper p27  pres PT5   x: n=21 0.0181 s/px res 0.0124 | y: n=10 0.8186/px res 0.247 | tracked 1178 cols t 0.10-21.41
+fig30 paper p27  pres PT4   x: n=21 0.0181 s/px res 0.0124 | y: n=10 0.8186/px res 0.247 | tracked 1008 cols t 0.10-21.41
+
+== Gaps > 0.75 s between isolated plotted samples (marker centroids) during the transient (T > 35 K); sparse-marker panels only ==
+   (inside a gap the plotted line - and hence the CSV - is a straight-line join, not data. Dense-band panels: samples <~0.1 s apart.)
+  fig33a (1b SD17): 0.54-2.21 s (257->254 K); 2.40-3.28 s (253->249 K); 3.28-4.18 s (249->243 K); 4.18-5.33 s (243->234 K); 8.71-10.24 s (201->184 K); 23.25-24.81 s (55->43 K)
+  fig35a (7b SD17): 1.99-3.52 s (210->163 K); 3.52-5.36 s (163->114 K)
+  fig35b (7b SD18): 0.67-1.58 s (248->239 K); 1.99-3.54 s (232->201 K); 3.54-5.34 s (201->161 K)
+  fig39a (15b SD17): 0.30-1.06 s (246->232 K); 2.56-3.65 s (180->141 K)
+  fig39b (15b SD18): 0.31-1.54 s (246->235 K); 2.42-3.63 s (215->183 K)
+  fig41a (6b SD17): 0.46-1.45 s (249->244 K); 1.45-2.88 s (244->223 K); 3.35-5.42 s (214->170 K)
+  fig41b (6b SD18): 0.43-2.13 s (249->243 K); 2.13-3.25 s (243->234 K); 3.25-4.33 s (234->222 K); 4.33-5.43 s (222->206 K)
+  fig43a (8b SD17): 1.39-2.43 s (214->163 K); 2.43-3.62 s (163->110 K)
+  fig43b (8b SD18): 1.23-2.44 s (234->196 K); 2.44-3.63 s (196->152 K); 3.63-5.32 s (152->94 K)
+
+== LeClair 2025 vector traces ==
+('16b', 'SD17'): 43 polyline vertices, t -0.02-29.82 s, T0 239.4 K, Tend 25.7 K; 16 markers; tick-label fit residual x 0.00136 s, y 0.138 K; median vertex spacing 0.714 s
+('16b', 'SD18'): 43 polyline vertices, t -0.02-29.82 s, T0 246.3 K, Tend 28.2 K; 16 markers; tick-label fit residual x 0.00136 s, y 0.209 K; median vertex spacing 0.714 s
+('15b', 'SD17'): 29 polyline vertices, t -0.01-19.88 s, T0 248.5 K, Tend 27.4 K; 18 markers; tick-label fit residual x 0.00108 s, y 0.209 K; median vertex spacing 0.714 s
+('15b', 'SD18'): 29 polyline vertices, t -0.01-19.88 s, T0 247.2 K, Tend 30.0 K; 18 markers; tick-label fit residual x 0.00108 s, y 0.209 K; median vertex spacing 0.714 s
+
+== Cross-checks ==
+Sakowski Fig33 (1b) vs Fig45 ('16b') SD17: rms 0.44 K, max 1.77 K, mean -0.06 K over 39.5 s
+Sakowski Fig33 (1b) vs Fig45 ('16b') SD18: rms 0.23 K, max 1.10 K, mean +0.07 K over 31.7 s
+LeClair 16b SD17 vs Sakowski fig45a (16b): shift 0 -> rms 51.2 K (max 82.9); best shift -3.00 s -> rms 27.22 K, max 52.89 K, bias -21.64 K
+LeClair 16b SD18 vs Sakowski fig45b (16b): shift 0 -> rms 51.2 K (max 87.9); best shift -3.00 s -> rms 28.76 K, max 59.58 K, bias -21.92 K
+LeClair 15b SD17 vs Sakowski fig39a (15b): shift 0 -> rms 0.8 K (max 4.1); best shift -0.00 s -> rms 0.80 K, max 4.11 K, bias +0.05 K
+LeClair 15b SD18 vs Sakowski fig39b (15b): shift 0 -> rms 0.6 K (max 2.4); best shift -0.00 s -> rms 0.65 K, max 2.40 K, bias -0.13 K
+LeClair slide-15 chilldown time ('dT/dt<1 K/s for >=10% of elapsed time') vs the same rule (leclair_tcd) applied to
+  (a) the digitized curve decimated to LeClair's 0.7107 s sample spacing (mean +/- sd over 8 sampling phases),
+  (b) the full-resolution digitized curve, (c) LeClair's own vector trace (15b, 16b); knee = first time within 3 K of the final plateau.
+  test sensor  table[s]  (a)decimated      (b)full   (c)LeClair  knee[s] plateau[K]  source curve
+  1b   SD17    31.27    31.44 +/- 0.42    32.27      nan     27.21   25.2   Sakowski fig33a (record ends 39.4 s)
+  1b   SD18    33.40      nan +/-  nan      nan      nan     29.56   26.1   Sakowski fig33b (record ends 31.6 s)
+  3b   SD17    14.22    14.17 +/- 0.35    14.37      nan     11.18   26.5   Sakowski fig29a (record ends 21.5 s)
+  3b   SD18    16.36    15.95 +/- 0.04    15.87      nan     13.46   27.1   Sakowski fig29b (record ends 21.5 s)
+  6b   SD17    12.80    13.37 +/- 0.12    14.25      nan     11.37   26.0   Sakowski fig41a (record ends 32.1 s)
+  6b   SD18    16.35    16.75 +/- 0.46    22.37      nan     14.22   26.0   Sakowski fig41b (record ends 32.2 s)
+  7b   SD17    12.08    11.64 +/- 0.47    14.98      nan      9.56   26.1   Sakowski fig35a (record ends 32.3 s)
+  7b   SD18    14.22    14.79 +/- 0.39    17.67      nan     12.39   25.9   Sakowski fig35b (record ends 32.3 s)
+  8b   SD17     7.11     7.27 +/- 0.23     7.61      nan      5.75   27.1   Sakowski fig43a (record ends 26.0 s)
+  8b   SD18     9.25     9.46 +/- 0.69    11.52      nan      7.47   27.3   Sakowski fig43b (record ends 26.2 s)
+  12b  SD17    17.77    17.86 +/- 0.08    17.73      nan     15.37   25.8   Sakowski fig37a (record ends 32.3 s)
+  12b  SD18    20.62    21.09 +/- 0.08    20.95      nan     18.29   25.9   Sakowski fig37b (record ends 32.2 s)
+  15b  SD17     9.25     9.23 +/- 0.18     9.27     8.94      7.61   26.5   Sakowski fig39a (record ends 32.2 s)
+  15b  SD18    10.67    11.18 +/- 0.12    11.03    10.64     11.31   28.4   Sakowski fig39b (record ends 32.2 s)
+  16b  SD17    20.60    20.32 +/- 0.13    20.13    20.13     17.57   25.7   LeClair2025 vector (record ends 29.8 s)
+  16b  SD18    24.15    24.29 +/- 0.19    24.02    24.02     21.18   28.6   LeClair2025 vector (record ends 29.8 s)
+  1b SD18 from the Fig 45b copy (same data, longer record): (a) 33.78 +/- 0.10 s vs table 33.40 s
+  Fig 45a ('16b' caption) SD17: (a) 31.15 s -> matches table 1b (31.27 s), not 16b (20.60 s)
+  (a)-table over 15 sensors: mean +0.14 s, rms 0.35 s, max |0.57| s  (table resolution 0.71 s)
+Fig 30: slide-28 raster vs paper raster (independent digitization of the same plot):
+  mdot  rms 2.374e-05, max 0.0001133, mean -8.55e-06
+  PT3   rms 0.1787, max 0.6533, mean -0.0699
+  PT5   rms 0.1635, max 0.5131, mean -0.0498
+  PT4   rms 0.3396, max 1.029, mean +0.000924

@@ -12,6 +12,7 @@ import pandas as pd
 
 from common import D, OUT, Z, load, md_table
 from a08_film_laws import load_fb, darr
+from fb_models import TAU_G
 
 TAUS = np.arange(0.0, 5.01, 0.25)
 LAMS = np.exp(np.linspace(np.log(0.01), np.log(3.0), 61))
@@ -134,7 +135,7 @@ def main():
         res = {}
         for law in ("L3x", "L0", "Darr", "F2"):
             res[law] = loto(F, law)                  # nested tau
-            res[law + " tau=2.5"] = loto(F, law, 2.5)
+            res[law + f" tau={TAU_G:g}"] = loto(F, law, TAU_G)
             res[law + " tau=0"] = loto(F, law, 0.0)
         for k, v in res.items():
             sp = pd.DataFrame(v["folds"]).T
@@ -142,7 +143,7 @@ def main():
                                tau_folds=f"{sp.tau.min():.2f}-{sp.tau.max():.2f}", C_folds=f"{sp.C.min():.3g}-{sp.C.max():.3g}",
                                Lam_folds=(f"{sp.Lambda.min():.3g}-{sp.Lambda.max():.3g}" if sp.Lambda.notna().all() else "-"),
                                rms_in=v["rms_in"], loto=v["loto"]))
-        fl = {f"tau={t}": free_law(df, G[t]) for t in (0.0, 2.5)}
+        fl = {f"tau={t}": free_law(df, G[t]) for t in (0.0, TAU_G)}
         bd = boot_diff(res, [("L3x", "L0"), ("L3x", "Darr"), ("L3x", "F2"), ("L0", "Darr"), ("L0", "F2"), ("Darr", "F2")])
         out[flux] = dict(res=res, free=fl, boot=bd, df=df)
     tab = pd.DataFrame(tables)

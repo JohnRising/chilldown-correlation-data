@@ -1,7 +1,8 @@
 """A-priori constants for the film-boiling options of the unified boiling closure.
 
 Uses the analysis agent's vetted film-boiling dataset (analysis/apriori/fb_models.dataset:
-energy-consistent h_ec, G lag-corrected by 2.5 s, 4422 samples / 20 case-stations) and the
+energy-consistent h_ec, G lag-corrected by fb_models.TAU_G = UF_G_DELAY_S; fb_constants.json was generated with
+2.5 s, 4422 samples / 20 case-stations) and the
 same fit (least squares in ln h, every case-station weighted equally).
 
   .venv/bin/python -m ofchill.fit_fb       -> ofchill/fb_constants.json
@@ -55,7 +56,7 @@ def main():
     n = df.groupby(["case", "st"]).t.transform("size").values
     sw = np.sqrt(1.0 / n)
     U = _units(df, G, D)
-    res = {"source": "analysis/apriori fb_models.dataset (h_ec, G(t+2.5 s)), ln-LSQ, equal case-station weights",
+    res = {"source": f"analysis/apriori fb_models.dataset (h_ec, G(t+{fm.TAU_G:g} s)), ln-LSQ, equal case-station weights",
            "n_samples": int(len(df))}
 
     def stats(pred):

@@ -9,17 +9,19 @@ import functools
 import numpy as np
 import pandas as pd
 
-from common import (CASES, DT, MW_A, STATIONS, TC_OF, load, smooth, ss_cp, station_P)
+from common import (CASES, DT, MW_A, STATIONS, TC_OF, load, smooth, ss_cp, station_P, window_end)
 
 
 def t_valid_end(d: pd.DataFrame) -> float:
     """end of the usable record: first time (t>3 s) at which the smoothed inlet pressure P1
-    falls below 70 % of its median (flow shut-off / vent; cases 2, 4, 10) minus 0.3 s."""
+    falls below 70 % of its median (flow shut-off / vent; cases 2, 4, 10) minus 0.3 s, and at most the end of the
+    low-g window (common.window_end). The meter flow is read past it (meter delay)."""
     t = d.t_s.values
     P = smooth(d.P1_kPa.values, 15, 1)
     m = np.median(P[t > 3])
     bad = np.where((t > 3) & (P < 0.7 * m))[0]
-    return (t[bad[0]] - 0.3) if len(bad) else t[-1]
+    tend = (t[bad[0]] - 0.3) if len(bad) else t[-1]
+    return min(tend, window_end(d.attrs["case"])) if "case" in d.attrs else tend
 
 
 def lumped_q(T, win=5):

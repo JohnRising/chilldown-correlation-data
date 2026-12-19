@@ -1,0 +1,5 @@
+dataset,tier,case,station,z,scored,local,tcd_scored,rms_K,bias_K,tcd_d,tcd_m,tcd_err_s,tcd_err_rel,outcome,w_q,tq_d,tq_m,tq_err_s,Tknee_d,Tknee_m,knee_err_K,t_end_data,t_end_model
+NBS-LH2,1,fig02,s1,6.1,True,True,True,27.657,18.841,26.143,20.764,-5.3796,-0.20577,hit,1,,,,,,,27.94,128
+NBS-LH2,1,fig02,s2,24.4,True,True,True,27.241,17.827,42.941,42.983,0.042307,0.00098525,hit,1,35.5,39.25,3.75,122.63,123.99,1.3636,44.82,128
+NBS-LH2,1,fig02,s3,43,True,True,True,18.168,-16.938,65.564,58.349,-7.2142,-0.11003,hit,1,58.5,57.5,-1,130.63,115.41,-15.219,65.84,128
+NBS-LH2,1,fig02,s4,60.35,True,True,True,40.7,-37.944,65.852,64.296,-1.5557,-0.023624,hit,1,64.5,64,-0.5,195.02,154.12,-40.894,79.96,128

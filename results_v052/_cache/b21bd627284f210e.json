@@ -1,0 +1,42 @@
+{
+ "run_id": "GRC-H2sm__8b__devH",
+ "hash": "b21bd627284f210e",
+ "spec": {
+  "dataset": "GRC-H2sm",
+  "case": "8b",
+  "tier": 2,
+  "variant": "db_vapor",
+  "res": "devH",
+  "N": 30,
+  "dt": 0.05,
+  "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 26494,
+ "solve_s": 5.269842863082886,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 679,
+ "t_end": 33.95,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 5.237387370305753e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 56284.68366246144,
+  "wallEnergyRemovedJ": 55898.58774659514,
+  "fluidEnthalpyGainJ": 56284.94715093489,
+  "massInKg": 0.4485971788193286,
+  "massOutKg": 0.4388450840697579,
+  "fluidInventoryChangeKg": 0.009752076656777228,
+  "wallHeat_over_wallEnergy_m1": 0.006907078182665005,
+  "fluidGain_over_wallEnergy_m1": 0.006911791870149342,
+  "mass_imbalance_kg": 1.8092793444002275e-08
+ },
+ "h_at_floor_frac": 0.0,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 6,
+ "last_sim_t": 32.7,
+ "wall_s": 5.357227087020874
+}

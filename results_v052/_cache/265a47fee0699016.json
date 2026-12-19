@@ -1,0 +1,40 @@
+{
+ "run_id": "KAIST__LOX_case12__coarseH",
+ "hash": "265a47fee0699016",
+ "spec": {
+  "dataset": "KAIST",
+  "case": "LOX_case12",
+  "tier": 2,
+  "variant": "c15:C_r=0.27",
+  "res": "coarseH",
+  "N": 14,
+  "dt": 0.25,
+  "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 27526,
+ "solve_s": 14.6651771068573,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 2361,
+ "t_end": 590.25,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 1.3848820615829765e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 248242.65073839296,
+  "wallEnergyRemovedJ": null,
+  "fluidEnthalpyGainJ": 248203.45054598447,
+  "massInKg": 1.1816593752693625,
+  "massOutKg": 1.1128440428881738,
+  "fluidInventoryChangeKg": 0.06881528984720996,
+  "mass_imbalance_kg": 4.253397868636544e-08
+ },
+ "h_at_floor_frac": 0.0007620660457239627,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 19,
+ "last_sim_t": 574.75,
+ "wall_s": 14.795681953430176
+}

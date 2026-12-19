@@ -1,0 +1,8 @@
+dataset,tier,case,station,z,scored,local,tcd_scored,rms_K,bias_K,tcd_d,tcd_m,tcd_err_s,tcd_err_rel,outcome,w_q,tq_d,tq_m,tq_err_s,Tknee_d,Tknee_m,knee_err_K,t_end_data,t_end_model
+KAIST,1,LN2_case6,A,1,True,True,True,10.924,-5.883,131.43,118.94,-12.489,-0.095021,hit,2,129,119,-10,127.42,125.38,-2.0488,224,291.25
+KAIST,1,LN2_case6,B,6.5,True,True,True,18.552,14.507,218.86,235.27,16.418,0.075017,hit,2,217,184,-33,133.37,213.27,79.902,224,291.25
+KAIST,1,LAr_case12,A,1,True,True,True,19.041,11.675,125,154.46,29.458,0.23567,hit,2,117,142,25,151.44,153.84,2.3933,258,338
+KAIST,1,LAr_case12,B,6.5,True,True,True,21.078,14.683,249.37,273.47,24.103,0.096655,hit,2,234,,,153.79,,,258,338
+KAIST,1,LOX_case1,A,1,True,True,True,13.789,-5.0958,81.435,88.828,7.3933,0.090788,hit,2,76,88,12,168.01,156.77,-11.243,118,209.25
+KAIST,1,LOX_case1,C2,5,True,True,True,22.471,16.688,130.49,141.46,10.974,0.084097,hit,2,129,141,12,161,157.97,-3.0268,159,209.25
+KAIST,1,LOX_case1,B,6.5,True,True,True,24.138,20.554,152.79,154.67,1.8868,0.012349,hit,2,150,153.5,3.5,162.86,159.77,-3.091,159,209.25

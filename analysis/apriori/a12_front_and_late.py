@@ -48,6 +48,8 @@ def reset_test():
     for c in (3, 6, 7, 8, 9, 10):
         up = TR[(TR.case == c) & (TR.st == "up") & (TR.trace != "Ti")]
         t_up = up.t_mfb.min()                      # first upstream TC leaves film boiling
+        if not np.isfinite(t_up):                  # no upstream rewet inside the low-g window
+            continue
         dn = TR[(TR.case == c) & (TR.st == "dn") & (TR.trace != "Ti")]
         t_dn = dn.t_mfb.min() if len(dn) else 1e9
         s = ratio_series(c, "dn")
@@ -73,6 +75,8 @@ def front_budget():
     mw_per_len = RHO_SS * np.pi / 4 * (DO**2 - D**2)
     A = np.pi * D**2 / 4
     for c in (6, 7, 8, 9, 10):
+        if not (((ST.case == c) & (ST.st == "up")).any() and ((ST.case == c) & (ST.st == "dn")).any()):
+            continue                               # a station does not rewet inside the low-g window
         u, d_ = ST[(ST.case == c) & (ST.st == "up")].iloc[0], ST[(ST.case == c) & (ST.st == "dn")].iloc[0]
         dt = d_.t_mfb - u.t_mfb
         U = 0.252 / dt * 1e3
@@ -136,6 +140,9 @@ def main():
     # figure
     fig, axs = plt.subplots(2, 3, figsize=(16, 8))
     for a, c in zip(axs.ravel(), (3, 6, 7, 8, 9, 10)):
+        if not (rt.case == c).any():
+            a.set_axis_off()
+            continue
         s = ratio_series(c, "dn")
         r = rt[rt.case == c].iloc[0]
         w = (s.t > r.t_up_onset - 6) & (s.t < (r.t_dn_onset if np.isfinite(r.t_dn_onset) else s.t.max()))

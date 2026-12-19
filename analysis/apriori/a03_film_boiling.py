@@ -249,7 +249,7 @@ def main():
     h = df[hcol].values
     names = list(candidates().keys())
     parity_plot(df, preds, h, names, f"{FIG}/fig08_fb_parity.png",
-                "Film boiling a-priori parity (energy-consistent h, lag-corrected G, tau=2.5 s)")
+                f"Film boiling a-priori parity (energy-consistent h, lag-corrected G, tau={fm.TAU_G:g} s)")
     best = ["Bromley, C fit (film props)", "Penetration, C fit", "Pe_l power law: C (k_v/D) Pe_l^n",
             "Darr 2016 low-g (x_eq)", "Dittus-Boelter vapour (sat), C fit"]
     residual_plot(df, preds, h, best, f"{FIG}/fig09_fb_residuals.png")

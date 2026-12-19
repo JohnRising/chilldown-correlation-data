@@ -3,7 +3,7 @@
   .venv/bin/python -m ofchill.final run --part uf sens num nbs
   .venv/bin/python -m ofchill.final report
 
-uf    UF 10 cases, G(t + 2.5 s), N = 20, dt = 0.05: miropolskii (also N = 10, dt = 0.1), db_vapor,
+uf    UF 10 cases, G(t + LAG), LAG = 2.75 s, N = 20, dt = 0.05: miropolskii (also N = 10, dt = 0.1), db_vapor,
       darr2016 published (ds) and x1.19 (d119s) [film law; spec rewet/transition/NB/CHF], spec, spec10
 sens  spec10 boundary-condition / closure-constant sensitivities on all 10 cases
 num   spec10 N = 10/20/40 (dt 0.05) and dt = 0.1/0.05/0.025 (N 20) on cases 3, 7, 10
@@ -20,11 +20,12 @@ import pandas as pd
 
 from .builder import build_uf_case
 from .closures import N2_TC, boiling_variant, get_closure
+from .constants import UF_G_DELAY_S
 from .metrics import compare, cross
 from .phase2 import variant_for_case
 from .runner import RESULTS, load_index, load_run, make_job, run_jobs
 
-LAG = 2.5
+LAG = UF_G_DELAY_S
 PAR = (98.6, 2.2, 293.0)
 CASES = list(range(1, 11))
 

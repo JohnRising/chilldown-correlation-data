@@ -1,0 +1,42 @@
+{
+ "run_id": "NBS-LN2__fig11__devH",
+ "hash": "142b2db2a6dfaad1",
+ "spec": {
+  "dataset": "NBS-LN2",
+  "case": "fig11",
+  "tier": 1,
+  "variant": "jin2019",
+  "res": "devH",
+  "N": 30,
+  "dt": 2.0,
+  "notes": "nbs6: K=2, P_out 83.08 kPa, end 384.0; saturated LN2"
+ },
+ "openflume": "0.5.2",
+ "pid": 26625,
+ "solve_s": 10.686750888824463,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 192,
+ "t_end": 384.0,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 9.861994845432956e-10,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 3481300.711405233,
+  "wallEnergyRemovedJ": 3419322.834392522,
+  "fluidEnthalpyGainJ": 3354391.5071603,
+  "massInKg": 57.954399629029766,
+  "massOutKg": 53.86780907490953,
+  "fluidInventoryChangeKg": 4.086590554120373,
+  "wallHeat_over_wallEnergy_m1": 0.018125775194234306,
+  "fluidGain_over_wallEnergy_m1": -0.018989528154266244,
+  "mass_imbalance_kg": -1.376676550535194e-13
+ },
+ "h_at_floor_frac": 0.0008357011532675915,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 131,
+ "last_sim_t": 376.0,
+ "wall_s": 10.726354122161865
+}

@@ -1,0 +1,40 @@
+{
+ "run_id": "KAIST__LOX_case5__devH",
+ "hash": "bd110d3aaeee7d75",
+ "spec": {
+  "dataset": "KAIST",
+  "case": "LOX_case5",
+  "tier": 2,
+  "variant": "darrHartwig",
+  "res": "devH",
+  "N": 28,
+  "dt": 0.25,
+  "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 26522,
+ "solve_s": 13.866078853607178,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 1550,
+ "t_end": 387.5,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 9.994734051632141e-10,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 103994.59136182435,
+  "wallEnergyRemovedJ": null,
+  "fluidEnthalpyGainJ": 104184.6800706241,
+  "massInKg": 1.3172107377083133,
+  "massOutKg": 1.2049220517190766,
+  "fluidInventoryChangeKg": 0.11228868601306416,
+  "mass_imbalance_kg": -2.382746777662703e-11
+ },
+ "h_at_floor_frac": 0.46828519975988797,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 6,
+ "last_sim_t": 385.0,
+ "wall_s": 14.071410894393921
+}

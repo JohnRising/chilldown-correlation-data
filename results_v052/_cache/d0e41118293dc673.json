@@ -1,0 +1,42 @@
+{
+ "run_id": "UF__c9__coarseH",
+ "hash": "d0e41118293dc673",
+ "spec": {
+  "dataset": "UF",
+  "case": "c9",
+  "tier": 1,
+  "variant": "c16n3:C_r=0.25,K0=10",
+  "res": "coarseH",
+  "N": 20,
+  "dt": 0.1,
+  "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+ },
+ "openflume": "0.5.2",
+ "pid": 27859,
+ "solve_s": 4.168237924575806,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 283,
+ "t_end": 28.3,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 1.4229131164535395e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 7176.870695984112,
+  "wallEnergyRemovedJ": 7175.34740564864,
+  "fluidEnthalpyGainJ": 7170.881681468116,
+  "massInKg": 1.0567631206666013,
+  "massOutKg": 1.019728994139192,
+  "fluidInventoryChangeKg": 0.03703412551541891,
+  "wallHeat_over_wallEnergy_m1": 0.00021229499414521236,
+  "fluidGain_over_wallEnergy_m1": -0.0006223704481553849,
+  "mass_imbalance_kg": 1.011990317933975e-09
+ },
+ "h_at_floor_frac": 0.0,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 18,
+ "last_sim_t": 24.900000000000002,
+ "wall_s": 4.222712278366089
+}

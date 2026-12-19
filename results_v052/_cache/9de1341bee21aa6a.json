@@ -1,0 +1,42 @@
+{
+ "run_id": "GRC-H2__6b__coarse",
+ "hash": "9de1341bee21aa6a",
+ "spec": {
+  "dataset": "GRC-H2",
+  "case": "6b",
+  "tier": 2,
+  "variant": "c15",
+  "res": "coarse",
+  "N": 12,
+  "dt": 0.1,
+  "notes": "constant mdot from Re (D2)"
+ },
+ "openflume": "0.5.2",
+ "pid": 27997,
+ "solve_s": 2.864560842514038,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 321,
+ "t_end": 32.1,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 4.957136370750653e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 56551.38863583421,
+  "wallEnergyRemovedJ": 56179.11707690272,
+  "fluidEnthalpyGainJ": 56555.35273774447,
+  "massInKg": 0.234651,
+  "massOutKg": 0.22520862307099498,
+  "fluidInventoryChangeKg": 0.009442364037141274,
+  "wallHeat_over_wallEnergy_m1": 0.006626511385394274,
+  "fluidGain_over_wallEnergy_m1": 0.00669707322610158,
+  "mass_imbalance_kg": 1.28918637397335e-08
+ },
+ "h_at_floor_frac": 0.0,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 71,
+ "last_sim_t": 23.0,
+ "wall_s": 2.8939208984375
+}

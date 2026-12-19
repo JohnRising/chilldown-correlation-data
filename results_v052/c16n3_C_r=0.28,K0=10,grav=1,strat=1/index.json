@@ -1,0 +1,262 @@
+{
+ "KAIST__LN2_case6__devH": {
+  "hash": "f748a57257cfd805",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case6",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case12__devH": {
+  "hash": "40d27669fc4130d0",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case12",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case1__devH": {
+  "hash": "74c32ff5798b7bc0",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case1",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LN2_case4__devH": {
+  "hash": "be9840e9decac308",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case4",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LN2_case13__devH": {
+  "hash": "798089d9e61c1aef",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case13",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case4__devH": {
+  "hash": "11f586a3d955002e",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case4",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case10__devH": {
+  "hash": "891bc300fe31927f",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case10",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case5__devH": {
+  "hash": "02c847476db43103",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case5",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case12__devH": {
+  "hash": "9d2c8719d3fee3c0",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case12",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "NBS-LN2__fig10__devH": {
+  "hash": "d69f31a541f42c91",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig10",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 400.0; saturated LN2"
+  }
+ },
+ "NBS-LN2__fig11__devH": {
+  "hash": "ff9424efa7e22229",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig11",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 384.0; saturated LN2"
+  }
+ },
+ "NBS-LN2__fig12__devH": {
+  "hash": "c3a013ae3033ce53",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig12",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 208.0; saturated LN2"
+  }
+ },
+ "NBS-LH2__fig02__devH": {
+  "hash": "d211e54073510e16",
+  "spec": {
+   "dataset": "NBS-LH2",
+   "case": "fig02",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 128.0; saturated LH2"
+  }
+ },
+ "NBS-LH2sub__fig03__devH": {
+  "hash": "30a7a90a4912c04c",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig03",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end None; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig04__devH": {
+  "hash": "71cdd1d782ab568c",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig04",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 120.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig05__devH": {
+  "hash": "e8d46c834dec63ed",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig05",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 104.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig06__devH": {
+  "hash": "dd6957075fd2ecd1",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig06",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 70.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__devH": {
+  "hash": "83185538531d4b1e",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "GRC-CH4O2__T10_LCH4_in__devH": {
+  "hash": "196f81166d219a45",
+  "spec": {
+   "dataset": "GRC-CH4O2",
+   "case": "T10_LCH4_in",
+   "tier": 1,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "Table 6 G, P_inlet; files 20170310_LCH4_in_st2.csv;20170310_LCH4_in_st4.csv; outlet 455.4 kPa = median plotted-Tsat line pressure"
+  }
+ },
+ "F2__F2__devH": {
+  "hash": "8b4dad3a8eda102b",
+  "spec": {
+   "dataset": "F2",
+   "case": "F2",
+   "tier": 2,
+   "variant": "c16n3:C_r=0.28,K0=10,grav=1,strat=1",
+   "res": "devH",
+   "N": null,
+   "dt": 0.05,
+   "notes": "final11 val: L 0.676 m, 0.05 g"
+  }
+ }
+}

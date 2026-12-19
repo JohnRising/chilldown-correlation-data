@@ -1,0 +1,26 @@
+# SOURCE: Chung, J.N., Dong, J., Wang, H., Darr, S.R., Hartwig, J.W., 'An advance in transfer line chilldown heat transfer of cryogenic propellants
+#   in microgravity using microfilm coating for enabling deep space exploration', npj Microgravity 7, 21 (2021), doi:10.1038/s41526-021-00149-5, CC BY 4.0.
+#   PDF lit/raw/found/chung2021_npj.pdf. Data availability: 'available within the paper'; the only supplement (MOESM1) is the Nature Reporting Summary, no data.
+# Table 2 (PDF p.10) transcribed by text extraction from the PDF, plus Table 1 (PDF p.7) eta_CD and M_coolant ('*' = authors' estimate). Derived columns:
+#   Pin_kPa_abs_if_101.325 = psig*6.894757 + 101.325 (cabin pressure not reported); Tsat_at_Pin_K_coolprop (CoolProp 7.2.0, N2); Tsat_quoted_fig5_K = authors' value printed in Fig. 5;
+#   subcooling = Tsat_quoted - T_in; Re_check = G_ave*D/mu_l(sat, Pin) with D = 11.68 mm, the authors' stated definition; it does NOT reproduce their Re_in (differences up to 12 %).
+#   The 101.325 kPa reference reproduces the authors' quoted Tsat at 100/80/40/30 psig to 0.01 K (60 psig: 94.37 vs quoted 94.73 K).
+case,coating,Pin_psig,Re_in,G_ave_kgm2s,t_end_s,T_in_K,Pin_kPa_abs_if_101.325,Tsat_at_Pin_K_coolprop,Tsat_quoted_fig5_K,subcooling_vs_quoted_Tsat_K,Re_check_G_D_over_mu_l,eta_CD_pct_table1,M_coolant_kg_table1,published_wall_histories,blind_set_2
+1,No coating,100.0,63030.0,455.0,21.0,95.95,790.8,100.23,100.23,4.28,70632.0,25.57,1.1269,"Fig3a TC1-6; Fig3b TC1-3; Fig5a,5d TC1; Fig2a inner TC3",yes
+2,No coating,80.0,58909.0,436.0,21.5,89.82,652.91,97.53,97.53,7.71,62448.0,24.38,1.1497,Fig5b TC1; Fig2c inner TC3,yes
+3,No coating,60.0,35073.0,300.0,21.55,90.96,515.01,94.37,94.73,3.77,39064.0,27.21,0.8938,Fig5d TC1; Fig2e inner TC3,yes
+4,1L coating,100.0,,,10.6,,790.8,100.23,100.23,,,NA,NA,"Fig4a TC1-3 (not digitized); Fig5a,5d TC1",no (coated; database only)
+5,1L coating,80.0,62901.0,454.0,11.5,96.07,652.91,97.53,97.53,1.46,65027.0,35.90,0.7673,Fig5b TC1,no (coated; database only)
+6,1L coating,60.0,44827.0,365.0,13.0,92.43,515.01,94.37,94.73,2.3,47528.0,36.23,0.7419,Fig5d TC1; Fig5e TC1 (differ),no (coated; database only)
+7,1L coating,40.0,26763.0,249.0,15.05,88.8,377.12,90.53,90.53,1.73,28769.0,42.77,0.6146,Fig5c TC1,no (coated; database only)
+8,1L coating,30.0,16061.0,168.0,19.05,85.65,308.17,88.21,88.21,2.56,18010.0,46.42,0.5642,Fig5e TC1,no (coated; database only)
+9,3L coating,100.0,58704.0,422.0,9.7,96.26,790.8,100.23,100.23,3.97,65509.0,55.17,0.5206,"Fig4b TC1-3,5,6 (not digitized); Fig5a TC1",no (coated; database only)
+10,3L coating,80.0,55149.0,413.0,10.35,94.53,652.91,97.53,97.53,3.0,59154.0,45.07,0.6147,Fig5b TC1,no (coated; database only)
+11,3L coating,60.0,44326.0,355.0,11.45,92.56,515.01,94.37,94.73,2.17,46226.0,48.88,0.5525,none,no (coated; database only)
+12,3L coating,40.0,25480.0,232.0,13.0,89.24,377.12,90.53,90.53,1.29,26805.0,62.89,0.4192,Fig5c TC1,no (coated; database only)
+13,3L coating,30.0,19455.0,195.0,15.75,86.54,308.17,88.21,88.21,1.67,20904.0,59.77,0.4376,none,no (coated; database only)
+14,4L coating,100.0,77968.0,538.0,9.2,93.65,790.8,100.23,100.23,6.58,83517.0,45.14,0.6316,"Fig4c TC1-3 (not digitized); Fig5a,5d TC1",no (coated; database only)
+15,4L coating,80.0,63406.0,459.0,9.6,92.19,652.91,97.53,97.53,5.34,65743.0,42.20,0.6555,Fig5b TC1,no (coated; database only)
+16,4L coating,60.0,36657.0,302.0,11.55,90.86,515.01,94.37,94.73,3.87,39324.0,45.75,0.5964,Fig5d TC1; Fig5e TC1 (differ),no (coated; database only)
+17,4L coating,40.0,26792.0,249.0,12.0,89.21,377.12,90.53,90.53,1.32,28769.0,70.87,0.3714,Fig5c TC1,no (coated; database only)
+18,4L coating,30.0,17203.0,188.0,15.55,83.86,308.17,88.21,88.21,4.35,20154.0,50.50,0.5185,Fig5e TC1,no (coated; database only)

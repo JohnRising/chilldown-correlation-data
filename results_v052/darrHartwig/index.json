@@ -1,0 +1,522 @@
+{
+ "KAIST__LN2_case6__devH": {
+  "hash": "bbc1d5176ce732fc",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case6",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case12__devH": {
+  "hash": "aa0207bf6e82750e",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case12",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case1__devH": {
+  "hash": "586fbcaac8ec3f82",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case1",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LN2_case4__devH": {
+  "hash": "366a8e746be39fda",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case4",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LN2_case13__devH": {
+  "hash": "28b8c4e6458de11c",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LN2_case13",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case4__devH": {
+  "hash": "0a4525f0a462a8f2",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case4",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LAr_case10__devH": {
+  "hash": "cb980987f3ca1f71",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LAr_case10",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case5__devH": {
+  "hash": "bd110d3aaeee7d75",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case5",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "KAIST__LOX_case12__devH": {
+  "hash": "30ec0730c139a3da",
+  "spec": {
+   "dataset": "KAIST",
+   "case": "LOX_case12",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 28,
+   "dt": 0.25,
+   "notes": "Fig. 4-4 raster; table-average G; table-average P_in; model horizon 1.3 x record"
+  }
+ },
+ "NBS-LN2__fig10__devH": {
+  "hash": "ce8e69b1352e198d",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig10",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 400.0; saturated LN2"
+  }
+ },
+ "NBS-LN2__fig11__devH": {
+  "hash": "7a0aaf170f3d35d4",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig11",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 384.0; saturated LN2"
+  }
+ },
+ "NBS-LN2__fig12__devH": {
+  "hash": "72963b9d6f5a7377",
+  "spec": {
+   "dataset": "NBS-LN2",
+   "case": "fig12",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 2.0,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 208.0; saturated LN2"
+  }
+ },
+ "NBS-LH2__fig02__devH": {
+  "hash": "dc5a8a8157b721a6",
+  "spec": {
+   "dataset": "NBS-LH2",
+   "case": "fig02",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 128.0; saturated LH2"
+  }
+ },
+ "NBS-LH2sub__fig03__devH": {
+  "hash": "c763b807d9046866",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig03",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end None; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig04__devH": {
+  "hash": "7ff856c8c8f36415",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig04",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 120.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig05__devH": {
+  "hash": "4183a9d7db5a1df9",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig05",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 104.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig06__devH": {
+  "hash": "ae4b43b30112aa37",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig06",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 70.0; subcooled LH2"
+  }
+ },
+ "NBS-LH2sub__fig07__devH": {
+  "hash": "bbfa169835d1c016",
+  "spec": {
+   "dataset": "NBS-LH2sub",
+   "case": "fig07",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.5,
+   "notes": "nbs6: K=2, P_out 83.08 kPa, end 45.0; subcooled LH2"
+  }
+ },
+ "GRC-CH4O2__T10_LCH4_in__devH": {
+  "hash": "88160208dce359a1",
+  "spec": {
+   "dataset": "GRC-CH4O2",
+   "case": "T10_LCH4_in",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "Table 6 G, P_inlet; files 20170310_LCH4_in_st2.csv;20170310_LCH4_in_st4.csv; outlet 455.4 kPa = median plotted-Tsat line pressure"
+  }
+ },
+ "UF__c1__devH": {
+  "hash": "08090489e621fe41",
+  "spec": {
+   "dataset": "UF",
+   "case": "c1",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c2__devH": {
+  "hash": "269182efb133f9f7",
+  "spec": {
+   "dataset": "UF",
+   "case": "c2",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c3__devH": {
+  "hash": "63175d8cbcbb38ee",
+  "spec": {
+   "dataset": "UF",
+   "case": "c3",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c4__devH": {
+  "hash": "3b69daf4ac27d332",
+  "spec": {
+   "dataset": "UF",
+   "case": "c4",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c5__devH": {
+  "hash": "1d0239e32df8861d",
+  "spec": {
+   "dataset": "UF",
+   "case": "c5",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c6__devH": {
+  "hash": "6c6a4837f021673c",
+  "spec": {
+   "dataset": "UF",
+   "case": "c6",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c7__devH": {
+  "hash": "2650c738722c090f",
+  "spec": {
+   "dataset": "UF",
+   "case": "c7",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c8__devH": {
+  "hash": "0fcfef3cb25f3c78",
+  "spec": {
+   "dataset": "UF",
+   "case": "c8",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c9__devH": {
+  "hash": "e24ed0e81d1639c9",
+  "spec": {
+   "dataset": "UF",
+   "case": "c9",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "UF__c10__devH": {
+  "hash": "edd043d75bbf5cdd",
+  "spec": {
+   "dataset": "UF",
+   "case": "c10",
+   "tier": 1,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 uf: G(t+2.75 s), N20 dt0.05"
+  }
+ },
+ "F2__F2__devH": {
+  "hash": "57ba871d60b8ae5a",
+  "spec": {
+   "dataset": "F2",
+   "case": "F2",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": null,
+   "dt": 0.05,
+   "notes": "final11 val: L 0.676 m, 0.05 g"
+  }
+ },
+ "Darr__t31__devH": {
+  "hash": "fc289c9ef774a354",
+  "spec": {
+   "dataset": "Darr",
+   "case": "t31",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 val, 1 g upflow"
+  }
+ },
+ "Darr__t40__devH": {
+  "hash": "077a584933cf8e34",
+  "spec": {
+   "dataset": "Darr",
+   "case": "t40",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 20,
+   "dt": 0.05,
+   "notes": "final11 val, 1 g upflow"
+  }
+ },
+ "GRC-H2sm__1b__devH": {
+  "hash": "c2a82f5bc3695f27",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "1b",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__3b__devH": {
+  "hash": "defaecc33a1834fc",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "3b",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed measured 3b flow (isotonic + Gaussian 0.5 s), measured PT3, PT4; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__6b__devH": {
+  "hash": "44fddf8da192ecec",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "6b",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__7b__devH": {
+  "hash": "c29ee7aac1d24477",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "7b",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__8b__devH": {
+  "hash": "f309931f4426a29f",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "8b",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__12b__devH": {
+  "hash": "f6281141fa742c69",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "12b",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__15b__devH": {
+  "hash": "bbb1c38084da4542",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "15b",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ },
+ "GRC-H2sm__16b__devH": {
+  "hash": "3fa890f2bfd70245",
+  "spec": {
+   "dataset": "GRC-H2sm",
+   "case": "16b",
+   "tier": 2,
+   "variant": "darrHartwig",
+   "res": "devH",
+   "N": 30,
+   "dt": 0.05,
+   "notes": "smoothed 3b flow shape, time-scaled to the record, scaled to the Re-derived flow at its end; model horizon 1.3 x record"
+  }
+ }
+}

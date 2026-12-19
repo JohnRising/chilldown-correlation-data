@@ -1,0 +1,42 @@
+{
+ "run_id": "KAIST__LAr_case12__coarseH",
+ "hash": "f9287175f2d6e1a0",
+ "spec": {
+  "dataset": "KAIST",
+  "case": "LAr_case12",
+  "tier": 1,
+  "variant": "c15:C_r=0.25",
+  "res": "coarseH",
+  "N": 14,
+  "dt": 0.25,
+  "notes": "wall/fluid T histories (vector extraction); constant table-average G and P_in as in Jin's simulations; model horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 27493,
+ "solve_s": 11.476078033447266,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 1352,
+ "t_end": 338.0,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 1.3900878738296468e-09,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 199825.51153330645,
+  "wallEnergyRemovedJ": 188419.59432728236,
+  "fluidEnthalpyGainJ": 199776.51617532034,
+  "massInKg": 1.657136089374974,
+  "massOutKg": 1.3976233105704488,
+  "fluidInventoryChangeKg": 0.25951277057116573,
+  "wallHeat_over_wallEnergy_m1": 0.06053466597647028,
+  "fluidGain_over_wallEnergy_m1": 0.06027463273438083,
+  "mass_imbalance_kg": 8.233359549691954e-09
+ },
+ "h_at_floor_frac": 0.0011825572801182557,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 21,
+ "last_sim_t": 331.5,
+ "wall_s": 11.564462661743164
+}

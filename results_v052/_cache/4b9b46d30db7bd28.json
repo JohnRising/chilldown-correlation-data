@@ -1,0 +1,42 @@
+{
+ "run_id": "GRC-CH4O2__T10_LCH4_in__devH",
+ "hash": "4b9b46d30db7bd28",
+ "spec": {
+  "dataset": "GRC-CH4O2",
+  "case": "T10_LCH4_in",
+  "tier": 1,
+  "variant": "miropolskii",
+  "res": "devH",
+  "N": 30,
+  "dt": 0.05,
+  "notes": "Table 6 G, P_inlet; files 20170310_LCH4_in_st2.csv;20170310_LCH4_in_st4.csv; outlet 455.4 kPa = median plotted-Tsat line pressure"
+ },
+ "openflume": "0.5.2",
+ "pid": 26455,
+ "solve_s": 33.231760025024414,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 3000,
+ "t_end": 150.0,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 9.995337962782031e-10,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 156018.08655178852,
+  "wallEnergyRemovedJ": 147597.4016631879,
+  "fluidEnthalpyGainJ": 156021.41456490153,
+  "massInKg": 8.7,
+  "massOutKg": 8.155472237420412,
+  "fluidInventoryChangeKg": 0.544527762585351,
+  "wallHeat_over_wallEnergy_m1": 0.057051714960513644,
+  "fluidGain_over_wallEnergy_m1": 0.05707426287176065,
+  "mass_imbalance_kg": -5.763500787736575e-12
+ },
+ "h_at_floor_frac": 0.0021283228171254743,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 4,
+ "last_sim_t": 150.0,
+ "wall_s": 33.57263994216919
+}

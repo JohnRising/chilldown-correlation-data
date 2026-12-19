@@ -1,0 +1,1221 @@
+tag,run_id,dataset,a_after,identical,arrays_differ,max_dTw_K
+blind2,NBS-LEN__LN2_150ft_sub_01__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_150ft_sub_01__halfN,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_150ft_sub_01__twoN,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_150ft_sub_02__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_150ft_sub_03__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_150ft_sub_04__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_150ft_sub_05__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_150ft_sub_06__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_25ft_sub_01__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_25ft_sub_02__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_25ft_sub_03__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_82ft_sub_01__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_82ft_sub_02__dev,NBS-LEN,True,True,,
+blind2,NBS-LEN__LN2_82ft_sub_03__dev,NBS-LEN,True,True,,
+blind2,NBS9__fig09__dev,NBS9,True,True,,
+blind2,NBS9__fig09__halfN,NBS9,True,True,,
+blind2,NBS9__fig09__twoN,NBS9,True,True,,
+blind2,UF-2017__case1__dev,UF-2017,True,True,,
+blind2,UF-2017__case1__halfN,UF-2017,True,True,,
+blind2,UF-2017__case1__twoN,UF-2017,True,True,,
+blind2,UF-2017__case2__dev,UF-2017,True,True,,
+blind2,UF-2017__case3__dev,UF-2017,True,True,,
+c15,Darr__t31__coarseH,Darr,True,True,,
+c15,Darr__t40__coarseH,Darr,True,True,,
+c15,F2__F2__coarseH,F2,True,True,,
+c15,GRC-H2__12b__coarse,GRC-H2,True,True,,
+c15,GRC-H2__15b__coarse,GRC-H2,True,True,,
+c15,GRC-H2__16b__coarse,GRC-H2,True,True,,
+c15,GRC-H2__1b__coarse,GRC-H2,True,True,,
+c15,GRC-H2__3b__coarse,GRC-H2,True,True,,
+c15,GRC-H2__6b__coarse,GRC-H2,True,True,,
+c15,GRC-H2__7b__coarse,GRC-H2,True,True,,
+c15,GRC-H2__8b__coarse,GRC-H2,True,True,,
+c15,KAIST__LAr_case10__coarseH,KAIST,True,True,,
+c15,KAIST__LAr_case12__coarseH,KAIST,True,True,,
+c15,KAIST__LAr_case4__coarseH,KAIST,True,True,,
+c15,KAIST__LN2_case13__coarseH,KAIST,True,True,,
+c15,KAIST__LN2_case4__coarseH,KAIST,True,True,,
+c15,KAIST__LN2_case6__coarseH,KAIST,True,True,,
+c15,KAIST__LOX_case12__coarseH,KAIST,True,True,,
+c15,KAIST__LOX_case1__coarseH,KAIST,True,True,,
+c15,KAIST__LOX_case5__coarseH,KAIST,True,True,,
+c15,NBS-LH2__fig02__coarse,NBS-LH2,True,True,,
+c15,NBS-LH2sub__fig03__coarse,NBS-LH2sub,True,True,,
+c15,NBS-LH2sub__fig04__coarse,NBS-LH2sub,True,True,,
+c15,NBS-LH2sub__fig05__coarse,NBS-LH2sub,True,True,,
+c15,NBS-LH2sub__fig06__coarse,NBS-LH2sub,True,True,,
+c15,NBS-LH2sub__fig07__coarse,NBS-LH2sub,True,True,,
+c15,NBS-LN2__fig10__coarse,NBS-LN2,True,True,,
+c15,NBS-LN2__fig11__coarse,NBS-LN2,True,True,,
+c15,NBS-LN2__fig12__coarse,NBS-LN2,True,True,,
+c15,UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.939941508150454
+c15,UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5243518224759214
+c15,UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1373863241580011
+c15,UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.343404756723984
+c15,UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.776918465119735
+c15,UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.8883677908523
+c15,UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,9.531178927533375
+c15,UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,11.032899100687587
+c15,UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.340496016991665
+c15,UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.508995631359056
+c15_C_r=0.22,Darr__t31__coarseH,Darr,True,True,,
+c15_C_r=0.22,Darr__t40__coarseH,Darr,True,True,,
+c15_C_r=0.22,F2__F2__coarseH,F2,True,True,,
+c15_C_r=0.22,KAIST__LAr_case10__coarseH,KAIST,True,True,,
+c15_C_r=0.22,KAIST__LAr_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.22,KAIST__LAr_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.22,KAIST__LN2_case13__coarseH,KAIST,True,True,,
+c15_C_r=0.22,KAIST__LN2_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.22,KAIST__LN2_case6__coarseH,KAIST,True,True,,
+c15_C_r=0.22,KAIST__LOX_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.22,KAIST__LOX_case1__coarseH,KAIST,True,True,,
+c15_C_r=0.22,KAIST__LOX_case5__coarseH,KAIST,True,True,,
+c15_C_r=0.22,UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,9.084698611169344
+c15_C_r=0.22,UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5173689885446038
+c15_C_r=0.22,UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.132901380056012
+c15_C_r=0.22,UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.898836252847332
+c15_C_r=0.22,UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7152992213871698
+c15_C_r=0.22,UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.7201900805369945
+c15_C_r=0.22,UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.426257444825566
+c15_C_r=0.22,UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,10.470235385686152
+c15_C_r=0.22,UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,16.157524589825115
+c15_C_r=0.22,UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.295715523658686
+c15_C_r=0.25,Darr__t31__coarseH,Darr,True,True,,
+c15_C_r=0.25,Darr__t40__coarseH,Darr,True,True,,
+c15_C_r=0.25,F2__F2__coarseH,F2,True,True,,
+c15_C_r=0.25,KAIST__LAr_case10__coarseH,KAIST,True,True,,
+c15_C_r=0.25,KAIST__LAr_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.25,KAIST__LAr_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.25,KAIST__LN2_case13__coarseH,KAIST,True,True,,
+c15_C_r=0.25,KAIST__LN2_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.25,KAIST__LN2_case6__coarseH,KAIST,True,True,,
+c15_C_r=0.25,KAIST__LOX_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.25,KAIST__LOX_case1__coarseH,KAIST,True,True,,
+c15_C_r=0.25,KAIST__LOX_case5__coarseH,KAIST,True,True,,
+c15_C_r=0.25,UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,8.992499771883601
+c15_C_r=0.25,UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5226284993861441
+c15_C_r=0.25,UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1356577516469883
+c15_C_r=0.25,UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.9772820324951965
+c15_C_r=0.25,UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7344776206614938
+c15_C_r=0.25,UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.039788412696197
+c15_C_r=0.25,UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.4270471180388995
+c15_C_r=0.25,UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,11.223532983405107
+c15_C_r=0.25,UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.390668404244849
+c15_C_r=0.25,UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.758150854078863
+c15_C_r=0.27,Darr__t31__coarseH,Darr,True,True,,
+c15_C_r=0.27,Darr__t40__coarseH,Darr,True,True,,
+c15_C_r=0.27,F2__F2__coarseH,F2,True,True,,
+c15_C_r=0.27,KAIST__LAr_case10__coarseH,KAIST,True,True,,
+c15_C_r=0.27,KAIST__LAr_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.27,KAIST__LAr_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.27,KAIST__LN2_case13__coarseH,KAIST,True,True,,
+c15_C_r=0.27,KAIST__LN2_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.27,KAIST__LN2_case6__coarseH,KAIST,True,True,,
+c15_C_r=0.27,KAIST__LOX_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.27,KAIST__LOX_case1__coarseH,KAIST,True,True,,
+c15_C_r=0.27,KAIST__LOX_case5__coarseH,KAIST,True,True,,
+c15_C_r=0.27,UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.39306636168142
+c15_C_r=0.27,UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5260614764089269
+c15_C_r=0.27,UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1456041008146371
+c15_C_r=0.27,UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.8930108353532518
+c15_C_r=0.27,UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7987192898939952
+c15_C_r=0.27,UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.2862456031577665
+c15_C_r=0.27,UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.1002390960222215
+c15_C_r=0.27,UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,10.59150038157729
+c15_C_r=0.27,UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,12.984296446482233
+c15_C_r=0.27,UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.755777961236646
+c15_C_r=0.28,Darr__t31__coarse,Darr,True,True,,
+c15_C_r=0.28,Darr__t31__coarseH,Darr,True,True,,
+c15_C_r=0.28,Darr__t31__dev,Darr,True,True,,
+c15_C_r=0.28,Darr__t31__devH,Darr,True,True,,
+c15_C_r=0.28,Darr__t40__coarse,Darr,True,True,,
+c15_C_r=0.28,Darr__t40__coarseH,Darr,True,True,,
+c15_C_r=0.28,Darr__t40__dev,Darr,True,True,,
+c15_C_r=0.28,Darr__t40__devH,Darr,True,True,,
+c15_C_r=0.28,F2__F2__coarse,F2,True,True,,
+c15_C_r=0.28,F2__F2__coarseH,F2,True,True,,
+c15_C_r=0.28,F2__F2__dev,F2,True,True,,
+c15_C_r=0.28,F2__F2__devH,F2,True,True,,
+c15_C_r=0.28,GRC-CH4O2__T10_LCH4_in__coarse,GRC-CH4O2,True,True,,
+c15_C_r=0.28,GRC-CH4O2__T10_LCH4_in__dev,GRC-CH4O2,True,True,,
+c15_C_r=0.28,GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+c15_C_r=0.28,GRC-H2__12b__coarse,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__12b__dev,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__15b__coarse,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__15b__dev,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__16b__coarse,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__16b__dev,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__1b__coarse,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__1b__dev,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__3b__coarse,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__3b__dev,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__6b__coarse,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__6b__dev,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__7b__coarse,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__7b__dev,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__8b__coarse,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2__8b__dev,GRC-H2,True,True,,
+c15_C_r=0.28,GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+c15_C_r=0.28,GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+c15_C_r=0.28,GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+c15_C_r=0.28,GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+c15_C_r=0.28,GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+c15_C_r=0.28,GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+c15_C_r=0.28,GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+c15_C_r=0.28,GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+c15_C_r=0.28,KAIST__LAr_case10__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case10__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case10__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case10__devH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case12__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case12__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case12__devH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case4__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case4__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LAr_case4__devH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case13__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case13__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case13__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case13__devH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case4__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case4__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case4__devH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case6__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case6__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case6__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LN2_case6__devH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case12__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case12__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case12__devH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case1__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case1__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case1__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case1__devH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case5__coarse,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case5__coarseH,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case5__dev,KAIST,True,True,,
+c15_C_r=0.28,KAIST__LOX_case5__devH,KAIST,True,True,,
+c15_C_r=0.28,NBS-LH2__fig02__coarse,NBS-LH2,True,True,,
+c15_C_r=0.28,NBS-LH2__fig02__dev,NBS-LH2,True,True,,
+c15_C_r=0.28,NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig03__coarse,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig03__dev,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig04__coarse,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig04__dev,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig05__coarse,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig05__dev,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig06__coarse,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig06__dev,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig07__coarse,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig07__dev,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+c15_C_r=0.28,NBS-LN2__fig10__coarse,NBS-LN2,True,True,,
+c15_C_r=0.28,NBS-LN2__fig10__dev,NBS-LN2,True,True,,
+c15_C_r=0.28,NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+c15_C_r=0.28,NBS-LN2__fig11__coarse,NBS-LN2,True,True,,
+c15_C_r=0.28,NBS-LN2__fig11__dev,NBS-LN2,True,True,,
+c15_C_r=0.28,NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+c15_C_r=0.28,NBS-LN2__fig12__coarse,NBS-LN2,True,True,,
+c15_C_r=0.28,NBS-LN2__fig12__dev,NBS-LN2,True,True,,
+c15_C_r=0.28,NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+c15_C_r=0.28,UF__c10__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.224424030296831
+c15_C_r=0.28,UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.224424030296831
+c15_C_r=0.28,UF__c10__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.737848211956589
+c15_C_r=0.28,UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.737848211956589
+c15_C_r=0.28,UF__c1__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.527759394485031
+c15_C_r=0.28,UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.527759394485031
+c15_C_r=0.28,UF__c1__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5682784790670894
+c15_C_r=0.28,UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5682784790670894
+c15_C_r=0.28,UF__c2__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1477615885158343
+c15_C_r=0.28,UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1477615885158343
+c15_C_r=0.28,UF__c2__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7875135132998139
+c15_C_r=0.28,UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7875135132998139
+c15_C_r=0.28,UF__c3__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.189676614119307
+c15_C_r=0.28,UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.189676614119307
+c15_C_r=0.28,UF__c3__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.847193818038008
+c15_C_r=0.28,UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.847193818038008
+c15_C_r=0.28,UF__c4__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8329529720316771
+c15_C_r=0.28,UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8329529720316771
+c15_C_r=0.28,UF__c4__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8428996652929754
+c15_C_r=0.28,UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8428996652929754
+c15_C_r=0.28,UF__c5__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.9689438933035746
+c15_C_r=0.28,UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.9689438933035746
+c15_C_r=0.28,UF__c5__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.255301897942715
+c15_C_r=0.28,UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.884392782737791
+c15_C_r=0.28,UF__c6__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.74448478194698
+c15_C_r=0.28,UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.74448478194698
+c15_C_r=0.28,UF__c6__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.1571130700986174
+c15_C_r=0.28,UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.1571130700986174
+c15_C_r=0.28,UF__c7__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,9.542807083413123
+c15_C_r=0.28,UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,9.542807083413123
+c15_C_r=0.28,UF__c7__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.2309135413738375
+c15_C_r=0.28,UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.2309135413738375
+c15_C_r=0.28,UF__c8__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,12.631362609395438
+c15_C_r=0.28,UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,12.631362609395438
+c15_C_r=0.28,UF__c8__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,8.020595165880678
+c15_C_r=0.28,UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,8.020595165880678
+c15_C_r=0.28,UF__c9__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.732516483506927
+c15_C_r=0.28,UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.732516483506927
+c15_C_r=0.28,UF__c9__dev,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.3269808682599518
+c15_C_r=0.28,UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.3269808682599518
+c15_C_r=0.30,Darr__t31__coarseH,Darr,True,True,,
+c15_C_r=0.30,Darr__t40__coarseH,Darr,True,True,,
+c15_C_r=0.30,F2__F2__coarseH,F2,True,True,,
+c15_C_r=0.30,KAIST__LAr_case10__coarseH,KAIST,True,True,,
+c15_C_r=0.30,KAIST__LAr_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.30,KAIST__LAr_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.30,KAIST__LN2_case13__coarseH,KAIST,True,True,,
+c15_C_r=0.30,KAIST__LN2_case4__coarseH,KAIST,True,True,,
+c15_C_r=0.30,KAIST__LN2_case6__coarseH,KAIST,True,True,,
+c15_C_r=0.30,KAIST__LOX_case12__coarseH,KAIST,True,True,,
+c15_C_r=0.30,KAIST__LOX_case1__coarseH,KAIST,True,True,,
+c15_C_r=0.30,KAIST__LOX_case5__coarseH,KAIST,True,True,,
+c15_C_r=0.30,UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.205475163323229
+c15_C_r=0.30,UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5323458691457859
+c15_C_r=0.30,UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1517592890682522
+c15_C_r=0.30,UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.988962345078278
+c15_C_r=0.30,UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.9067128512486704
+c15_C_r=0.30,UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn,4.990057516323873
+c15_C_r=0.30,UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.3698202313260595
+c15_C_r=0.30,UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,9.216395918372527
+c15_C_r=0.30,UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.779780879719866
+c15_C_r=0.30,UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.061255403418855
+"c16g_C_r=0.23,F_g=1.3",Darr__t31__coarseH,Darr,True,True,,
+"c16g_C_r=0.23,F_g=1.3",Darr__t40__coarseH,Darr,True,True,,
+"c16g_C_r=0.23,F_g=1.3",F2__F2__coarseH,F2,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16g_C_r=0.23,F_g=1.3",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.698800737465476
+"c16g_C_r=0.23,F_g=1.3",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.519138383974223
+"c16g_C_r=0.23,F_g=1.3",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1338684621289303
+"c16g_C_r=0.23,F_g=1.3",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.728006703284464
+"c16g_C_r=0.23,F_g=1.3",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7417316708052795
+"c16g_C_r=0.23,F_g=1.3",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.281637809318184
+"c16g_C_r=0.23,F_g=1.3",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.267789498407097
+"c16g_C_r=0.23,F_g=1.3",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,12.503843374884298
+"c16g_C_r=0.23,F_g=1.3",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,16.10266226592485
+"c16g_C_r=0.23,F_g=1.3",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.708433063140035
+"c16g_C_r=0.24,F_g=1.21",Darr__t31__coarseH,Darr,True,True,,
+"c16g_C_r=0.24,F_g=1.21",Darr__t40__coarseH,Darr,True,True,,
+"c16g_C_r=0.24,F_g=1.21",F2__F2__coarseH,F2,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16g_C_r=0.24,F_g=1.21",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,8.969926682429872
+"c16g_C_r=0.24,F_g=1.21",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5208900349596775
+"c16g_C_r=0.24,F_g=1.21",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.134775941989119
+"c16g_C_r=0.24,F_g=1.21",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.212283346966842
+"c16g_C_r=0.24,F_g=1.21",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7616584650611742
+"c16g_C_r=0.24,F_g=1.21",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.235260217998686
+"c16g_C_r=0.24,F_g=1.21",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.36207108445349
+"c16g_C_r=0.24,F_g=1.21",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,11.358131176124417
+"c16g_C_r=0.24,F_g=1.21",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.624260659003312
+"c16g_C_r=0.24,F_g=1.21",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.793094773441837
+"c16g_C_r=0.25,F_g=1.1",Darr__t31__coarseH,Darr,True,True,,
+"c16g_C_r=0.25,F_g=1.1",Darr__t40__coarseH,Darr,True,True,,
+"c16g_C_r=0.25,F_g=1.1",F2__F2__coarseH,F2,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.1",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,8.992499771883601
+"c16g_C_r=0.25,F_g=1.1",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5226284993861441
+"c16g_C_r=0.25,F_g=1.1",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1356577516469883
+"c16g_C_r=0.25,F_g=1.1",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.9772820324951965
+"c16g_C_r=0.25,F_g=1.1",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7344776206614938
+"c16g_C_r=0.25,F_g=1.1",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.039788412696197
+"c16g_C_r=0.25,F_g=1.1",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.4270471180388995
+"c16g_C_r=0.25,F_g=1.1",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,11.223532983405107
+"c16g_C_r=0.25,F_g=1.1",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.390668404244849
+"c16g_C_r=0.25,F_g=1.1",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.758150854078863
+"c16g_C_r=0.25,F_g=1.21",Darr__t31__coarseH,Darr,True,True,,
+"c16g_C_r=0.25,F_g=1.21",Darr__t40__coarseH,Darr,True,True,,
+"c16g_C_r=0.25,F_g=1.21",F2__F2__coarseH,F2,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16g_C_r=0.25,F_g=1.21",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,8.992499771883601
+"c16g_C_r=0.25,F_g=1.21",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5226284993861441
+"c16g_C_r=0.25,F_g=1.21",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1356577516469883
+"c16g_C_r=0.25,F_g=1.21",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.9772820324951965
+"c16g_C_r=0.25,F_g=1.21",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7344776206614938
+"c16g_C_r=0.25,F_g=1.21",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.039788412696197
+"c16g_C_r=0.25,F_g=1.21",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.4270471180388995
+"c16g_C_r=0.25,F_g=1.21",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,11.223532983405107
+"c16g_C_r=0.25,F_g=1.21",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.390668404244849
+"c16g_C_r=0.25,F_g=1.21",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.758150854078863
+"c16g_C_r=0.26,F_g=1.21",Darr__t31__coarseH,Darr,True,True,,
+"c16g_C_r=0.26,F_g=1.21",Darr__t40__coarseH,Darr,True,True,,
+"c16g_C_r=0.26,F_g=1.21",F2__F2__coarseH,F2,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16g_C_r=0.26,F_g=1.21",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.939941508150454
+"c16g_C_r=0.26,F_g=1.21",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5243518224759214
+"c16g_C_r=0.26,F_g=1.21",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1373863241580011
+"c16g_C_r=0.26,F_g=1.21",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.343404756723984
+"c16g_C_r=0.26,F_g=1.21",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.776918465119735
+"c16g_C_r=0.26,F_g=1.21",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.8883677908523
+"c16g_C_r=0.26,F_g=1.21",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,9.531178927533375
+"c16g_C_r=0.26,F_g=1.21",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,11.032899100687587
+"c16g_C_r=0.26,F_g=1.21",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.340496016991665
+"c16g_C_r=0.26,F_g=1.21",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.508995631359056
+"c16n2_C_r=0.28,K0=10",Darr__t31__coarse,Darr,True,True,,
+"c16n2_C_r=0.28,K0=10",Darr__t40__coarse,Darr,True,True,,
+"c16n2_C_r=0.28,K0=10",F2__F2__coarse,F2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-CH4O2__T10_LCH4_in__coarse,GRC-CH4O2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-H2__12b__coarse,GRC-H2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-H2__15b__coarse,GRC-H2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-H2__16b__coarse,GRC-H2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-H2__1b__coarse,GRC-H2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-H2__3b__coarse,GRC-H2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-H2__6b__coarse,GRC-H2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-H2__7b__coarse,GRC-H2,True,True,,
+"c16n2_C_r=0.28,K0=10",GRC-H2__8b__coarse,GRC-H2,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LAr_case10__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LAr_case12__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LAr_case4__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LN2_case13__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LN2_case4__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LN2_case6__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LOX_case12__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LOX_case1__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",KAIST__LOX_case5__coarse,KAIST,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LH2__fig02__coarse,NBS-LH2,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LH2sub__fig03__coarse,NBS-LH2sub,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LH2sub__fig04__coarse,NBS-LH2sub,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LH2sub__fig05__coarse,NBS-LH2sub,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LH2sub__fig06__coarse,NBS-LH2sub,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LH2sub__fig07__coarse,NBS-LH2sub,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LN2__fig10__coarse,NBS-LN2,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LN2__fig11__coarse,NBS-LN2,True,True,,
+"c16n2_C_r=0.28,K0=10",NBS-LN2__fig12__coarse,NBS-LN2,True,True,,
+"c16n2_C_r=0.28,K0=10",UF__c10__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.225242047853527
+"c16n2_C_r=0.28,K0=10",UF__c1__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5277613083148935
+"c16n2_C_r=0.28,K0=10",UF__c2__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1115367302015784
+"c16n2_C_r=0.28,K0=10",UF__c3__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.1902100907312274
+"c16n2_C_r=0.28,K0=10",UF__c4__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8288125433458617
+"c16n2_C_r=0.28,K0=10",UF__c5__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.9605548766223677
+"c16n2_C_r=0.28,K0=10",UF__c6__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.744371645864746
+"c16n2_C_r=0.28,K0=10",UF__c7__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,9.478397554275261
+"c16n2_C_r=0.28,K0=10",UF__c8__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,12.361315370085606
+"c16n2_C_r=0.28,K0=10",UF__c9__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.772025510235977
+"c16n3_C_r=0.24,K0=10",Darr__t31__coarseH,Darr,True,True,,
+"c16n3_C_r=0.24,K0=10",Darr__t40__coarseH,Darr,True,True,,
+"c16n3_C_r=0.24,K0=10",F2__F2__coarseH,F2,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.24,K0=10",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,8.956010581781584
+"c16n3_C_r=0.24,K0=10",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5176417829863453
+"c16n3_C_r=0.24,K0=10",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1116715574454474
+"c16n3_C_r=0.24,K0=10",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.235728493709345
+"c16n3_C_r=0.24,K0=10",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.765852870280554
+"c16n3_C_r=0.24,K0=10",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.309136996678362
+"c16n3_C_r=0.24,K0=10",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.317696301757081
+"c16n3_C_r=0.24,K0=10",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,10.46522452569242
+"c16n3_C_r=0.24,K0=10",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.603353979786093
+"c16n3_C_r=0.24,K0=10",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.979146120794198
+"c16n3_C_r=0.25,K0=10",Darr__t31__coarseH,Darr,True,True,,
+"c16n3_C_r=0.25,K0=10",Darr__t40__coarseH,Darr,True,True,,
+"c16n3_C_r=0.25,K0=10",F2__F2__coarseH,F2,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.25,K0=10",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,8.961353156487604
+"c16n3_C_r=0.25,K0=10",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5193834882597343
+"c16n3_C_r=0.25,K0=10",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.11362792712265
+"c16n3_C_r=0.25,K0=10",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.990395904104432
+"c16n3_C_r=0.25,K0=10",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7493335759370439
+"c16n3_C_r=0.25,K0=10",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.727136173937879
+"c16n3_C_r=0.25,K0=10",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.417931083449062
+"c16n3_C_r=0.25,K0=10",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,10.986684596982883
+"c16n3_C_r=0.25,K0=10",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.284627134229211
+"c16n3_C_r=0.25,K0=10",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.585505588114671
+"c16n3_C_r=0.26,K0=10",Darr__t31__coarseH,Darr,True,True,,
+"c16n3_C_r=0.26,K0=10",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.26,K0=10",Darr__t40__coarseH,Darr,True,True,,
+"c16n3_C_r=0.26,K0=10",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.26,K0=10",F2__F2__coarseH,F2,True,True,,
+"c16n3_C_r=0.26,K0=10",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.26,K0=10",GRC-H2__12b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=10",GRC-H2__15b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=10",GRC-H2__16b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=10",GRC-H2__1b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=10",GRC-H2__3b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=10",GRC-H2__6b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=10",GRC-H2__7b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=10",GRC-H2__8b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LH2__fig02__coarse,NBS-LH2,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LH2sub__fig03__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LH2sub__fig04__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LH2sub__fig05__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LH2sub__fig06__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LH2sub__fig07__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LN2__fig10__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LN2__fig11__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.26,K0=10",NBS-LN2__fig12__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.26,K0=10",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.885636547959905
+"c16n3_C_r=0.26,K0=10",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.095075695935478
+"c16n3_C_r=0.26,K0=10",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.521108779744452
+"c16n3_C_r=0.26,K0=10",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.47881445360235375
+"c16n3_C_r=0.26,K0=10",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1185092341834206
+"c16n3_C_r=0.26,K0=10",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7781853793676987
+"c16n3_C_r=0.26,K0=10",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.342288080186705
+"c16n3_C_r=0.26,K0=10",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.232061078412457
+"c16n3_C_r=0.26,K0=10",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7646120590145813
+"c16n3_C_r=0.26,K0=10",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7775323147731115
+"c16n3_C_r=0.26,K0=10",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.799771766777326
+"c16n3_C_r=0.26,K0=10",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.7450226278493375
+"c16n3_C_r=0.26,K0=10",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,9.364085667936337
+"c16n3_C_r=0.26,K0=10",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.54414145970199
+"c16n3_C_r=0.26,K0=10",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,11.033642046182337
+"c16n3_C_r=0.26,K0=10",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.989776349311299
+"c16n3_C_r=0.26,K0=10",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.240802405966704
+"c16n3_C_r=0.26,K0=10",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.396225143970398
+"c16n3_C_r=0.26,K0=10",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.098968674064011
+"c16n3_C_r=0.26,K0=10",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1780232794592962
+"c16n3_C_r=0.26,K0=20",GRC-H2__12b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=20",GRC-H2__15b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=20",GRC-H2__16b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=20",GRC-H2__1b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=20",GRC-H2__3b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=20",GRC-H2__6b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=20",GRC-H2__7b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=20",GRC-H2__8b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LH2__fig02__coarse,NBS-LH2,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LH2sub__fig03__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LH2sub__fig04__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LH2sub__fig05__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LH2sub__fig06__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LH2sub__fig07__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LN2__fig10__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LN2__fig11__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.26,K0=20",NBS-LN2__fig12__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.26,K0=5",GRC-H2__12b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=5",GRC-H2__15b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=5",GRC-H2__16b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=5",GRC-H2__1b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=5",GRC-H2__3b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=5",GRC-H2__6b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=5",GRC-H2__7b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=5",GRC-H2__8b__coarse,GRC-H2,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LH2__fig02__coarse,NBS-LH2,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LH2sub__fig03__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LH2sub__fig04__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LH2sub__fig05__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LH2sub__fig06__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LH2sub__fig07__coarse,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LN2__fig10__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LN2__fig11__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.26,K0=5",NBS-LN2__fig12__coarse,NBS-LN2,True,True,,
+"c16n3_C_r=0.27,K0=10",Darr__t31__coarseH,Darr,True,True,,
+"c16n3_C_r=0.27,K0=10",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.27,K0=10",Darr__t40__coarseH,Darr,True,True,,
+"c16n3_C_r=0.27,K0=10",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.27,K0=10",F2__F2__coarseH,F2,True,True,,
+"c16n3_C_r=0.27,K0=10",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.27,K0=10",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.326791046766999
+"c16n3_C_r=0.27,K0=10",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.6859798045948935
+"c16n3_C_r=0.27,K0=10",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5228204614250558
+"c16n3_C_r=0.27,K0=10",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5276539981793462
+"c16n3_C_r=0.27,K0=10",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1260043736066336
+"c16n3_C_r=0.27,K0=10",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7874565033785643
+"c16n3_C_r=0.27,K0=10",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.8709216884206654
+"c16n3_C_r=0.27,K0=10",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.954302666281862
+"c16n3_C_r=0.27,K0=10",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7923148631825541
+"c16n3_C_r=0.27,K0=10",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.819435908907792
+"c16n3_C_r=0.27,K0=10",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.014153673073736
+"c16n3_C_r=0.27,K0=10",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.3585084083943855
+"c16n3_C_r=0.27,K0=10",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.067132377448701
+"c16n3_C_r=0.27,K0=10",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.8391603172882895
+"c16n3_C_r=0.27,K0=10",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,10.549898786301313
+"c16n3_C_r=0.27,K0=10",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.112537711638339
+"c16n3_C_r=0.27,K0=10",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.134362675226868
+"c16n3_C_r=0.27,K0=10",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.089539915619611
+"c16n3_C_r=0.27,K0=10",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.760284543262202
+"c16n3_C_r=0.27,K0=10",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.5369913986987314
+"c16n3_C_r=0.28,K0=10",Darr__t31__N20dt0.025,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10",Darr__t31__N40dt0.05,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10",Darr__t31__coarseH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10",Darr__t40__coarseH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10",F2__F2__coarseH,F2,True,True,,
+"c16n3_C_r=0.28,K0=10",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-CH4O2__T10_LCH4_in__N15dt0.05,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-CH4O2__T10_LCH4_in__N30dt0.025,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-CH4O2__T10_LCH4_in__N60dt0.05,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2__12b__dev,GRC-H2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2__15b__dev,GRC-H2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2__16b__dev,GRC-H2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2__1b__dev,GRC-H2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2__3b__dev,GRC-H2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2__6b__dev,GRC-H2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2__7b__dev,GRC-H2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2__8b__dev,GRC-H2,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__3b__N15dt0.05,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__3b__N30dt0.025,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__3b__N60dt0.05,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LN2_case6__N28dt0.125,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LN2_case6__N56dt0.25,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LOX_case12__devH,KAIST,False,,,
+"c16n3_C_r=0.28,K0=10",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LOX_case1__devH,KAIST,False,,,
+"c16n3_C_r=0.28,K0=10",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10",KAIST__LOX_case5__devH,KAIST,False,,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2__fig02__N15dt0.5,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2__fig02__N30dt0.25,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2__fig02__N60dt0.5,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig04__devH,NBS-LH2sub,False,,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig06__devH,NBS-LH2sub,False,,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__N28dt0.5,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__N29dt0.5,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__N30dt0.45,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__N30dt0.48,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__N30dt0.52,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__N30dt0.55,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__N31dt0.5,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__N32dt0.5,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10",NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.225057657774229
+"c16n3_C_r=0.28,K0=10",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.897544744811427
+"c16n3_C_r=0.28,K0=10",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5245199233897893
+"c16n3_C_r=0.28,K0=10",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5619830173013156
+"c16n3_C_r=0.28,K0=10",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.129113285931851
+"c16n3_C_r=0.28,K0=10",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7907807769600481
+"c16n3_C_r=0.28,K0=10",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.1594562340586236
+"c16n3_C_r=0.28,K0=10",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.7613416517072835
+"c16n3_C_r=0.28,K0=10",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.832776411274267
+"c16n3_C_r=0.28,K0=10",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8463179140169643
+"c16n3_C_r=0.28,K0=10",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn,3.9136675371746463
+"c16n3_C_r=0.28,K0=10",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.8294514344670318
+"c16n3_C_r=0.28,K0=10",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.908198388173375
+"c16n3_C_r=0.28,K0=10",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.533203625924301
+"c16n3_C_r=0.28,K0=10",UF__c7__N20dt0.025,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.0907275845080164
+"c16n3_C_r=0.28,K0=10",UF__c7__N40dt0.05,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.957440298167882
+"c16n3_C_r=0.28,K0=10",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,10.822427164807593
+"c16n3_C_r=0.28,K0=10",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.191905914097063
+"c16n3_C_r=0.28,K0=10",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,12.385786499895417
+"c16n3_C_r=0.28,K0=10",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.679255818433788
+"c16n3_C_r=0.28,K0=10",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.735972722318678
+"c16n3_C_r=0.28,K0=10",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.3355387991606733
+"c16n3_C_r=0.28,K0=10,chf=katto",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,20.220619724217883
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5619830173013156
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7907807769600481
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.946607685299483
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8463179140169643
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.846563562526839
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,14.605771851180634
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,14.023615434783451
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.09830591546411
+"c16n3_C_r=0.28,K0=10,chf=katto",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.775406761965897
+"c16n3_C_r=0.28,K0=10,floorT=1",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.837767797040684
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5603510504752194
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7974891615085085
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.9565233879296926
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8346863003244778
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.3287994123442104
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.436734665155811
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.998247207049147
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.609885142551292
+"c16n3_C_r=0.28,K0=10,floorT=1",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.381474579623287
+"c16n3_C_r=0.28,K0=10,grav=1",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1",NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,grav=1,strat=1",NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,m=1",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.517460428056751
+"c16n3_C_r=0.28,K0=10,m=1",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5619830173013156
+"c16n3_C_r=0.28,K0=10,m=1",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7907807769600481
+"c16n3_C_r=0.28,K0=10,m=1",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.938638605892251
+"c16n3_C_r=0.28,K0=10,m=1",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8463179140169643
+"c16n3_C_r=0.28,K0=10,m=1",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.85345739691968
+"c16n3_C_r=0.28,K0=10,m=1",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.2076229159964527
+"c16n3_C_r=0.28,K0=10,m=1",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.76589436402746
+"c16n3_C_r=0.28,K0=10,m=1",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.278219381119257
+"c16n3_C_r=0.28,K0=10,m=1",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.032400687859024
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__N28dt0.5,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__N29dt0.5,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__N30dt0.45,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__N30dt0.48,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__N30dt0.52,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__N30dt0.55,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__N31dt0.5,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__N32dt0.5,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.741156979081552
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5425401479073457
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8222751423616046
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.8550689689004827
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.83292116330216
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.6130784734893808
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.53299858551523
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.318454627710437
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.965927001049437
+"c16n3_C_r=0.28,K0=10,n_vp0=0,n_vp1=0",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.7961879149368514
+"c16n3_C_r=0.29,K0=10",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.29,K0=10",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.29,K0=10",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.29,K0=10",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.689030845333505
+"c16n3_C_r=0.29,K0=10",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5514167440453548
+"c16n3_C_r=0.29,K0=10",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8270412979534285
+"c16n3_C_r=0.29,K0=10",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.8233798333001943
+"c16n3_C_r=0.29,K0=10",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8544255323145649
+"c16n3_C_r=0.29,K0=10",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.377036294100222
+"c16n3_C_r=0.29,K0=10",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.1785842957721826
+"c16n3_C_r=0.29,K0=10",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.422870714316559
+"c16n3_C_r=0.29,K0=10",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.172236173648258
+"c16n3_C_r=0.29,K0=10",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.6226929981065155
+"c16n3_C_r=0.30,K0=10",Darr__t31__coarseH,Darr,True,True,,
+"c16n3_C_r=0.30,K0=10",Darr__t31__devH,Darr,True,True,,
+"c16n3_C_r=0.30,K0=10",Darr__t40__coarseH,Darr,True,True,,
+"c16n3_C_r=0.30,K0=10",Darr__t40__devH,Darr,True,True,,
+"c16n3_C_r=0.30,K0=10",F2__F2__coarseH,F2,True,True,,
+"c16n3_C_r=0.30,K0=10",F2__F2__devH,F2,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LAr_case10__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LAr_case10__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LAr_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LAr_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LAr_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LAr_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LN2_case13__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LN2_case13__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LN2_case4__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LN2_case4__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LN2_case6__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LN2_case6__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LOX_case12__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LOX_case12__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LOX_case1__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LOX_case1__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LOX_case5__coarseH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",KAIST__LOX_case5__devH,KAIST,True,True,,
+"c16n3_C_r=0.30,K0=10",UF__c10__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.715640722320629
+"c16n3_C_r=0.30,K0=10",UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.866340511706184
+"c16n3_C_r=0.30,K0=10",UF__c1__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5315770580277217
+"c16n3_C_r=0.30,K0=10",UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5571713153181577
+"c16n3_C_r=0.30,K0=10",UF__c2__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.135140172597005
+"c16n3_C_r=0.30,K0=10",UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8331522894113732
+"c16n3_C_r=0.30,K0=10",UF__c3__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.986579973674836
+"c16n3_C_r=0.30,K0=10",UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.7804185198987454
+"c16n3_C_r=0.30,K0=10",UF__c4__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.9061366238313155
+"c16n3_C_r=0.30,K0=10",UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8731369740378057
+"c16n3_C_r=0.30,K0=10",UF__c5__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn,5.561848564539375
+"c16n3_C_r=0.30,K0=10",UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1523609701047235
+"c16n3_C_r=0.30,K0=10",UF__c6__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.350098292804574
+"c16n3_C_r=0.30,K0=10",UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.1936921090685217
+"c16n3_C_r=0.30,K0=10",UF__c7__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,10.542569969101322
+"c16n3_C_r=0.30,K0=10",UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.32836310999312
+"c16n3_C_r=0.30,K0=10",UF__c8__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,13.640125312890945
+"c16n3_C_r=0.30,K0=10",UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.731580086352892
+"c16n3_C_r=0.30,K0=10",UF__c9__coarseH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.061350830270271
+"c16n3_C_r=0.30,K0=10",UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.7453350359964048
+"c16n_C_r=0.28,K0=10",Darr__t31__coarse,Darr,True,True,,
+"c16n_C_r=0.28,K0=10",Darr__t40__coarse,Darr,True,True,,
+"c16n_C_r=0.28,K0=10",F2__F2__coarse,F2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-CH4O2__T10_LCH4_in__coarse,GRC-CH4O2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-H2__12b__coarse,GRC-H2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-H2__15b__coarse,GRC-H2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-H2__16b__coarse,GRC-H2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-H2__1b__coarse,GRC-H2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-H2__3b__coarse,GRC-H2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-H2__6b__coarse,GRC-H2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-H2__7b__coarse,GRC-H2,True,True,,
+"c16n_C_r=0.28,K0=10",GRC-H2__8b__coarse,GRC-H2,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LAr_case10__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LAr_case12__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LAr_case4__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LN2_case13__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LN2_case4__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LN2_case6__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LOX_case12__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LOX_case1__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",KAIST__LOX_case5__coarse,KAIST,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LH2__fig02__coarse,NBS-LH2,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LH2sub__fig03__coarse,NBS-LH2sub,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LH2sub__fig04__coarse,NBS-LH2sub,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LH2sub__fig05__coarse,NBS-LH2sub,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LH2sub__fig06__coarse,NBS-LH2sub,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LH2sub__fig07__coarse,NBS-LH2sub,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LN2__fig10__coarse,NBS-LN2,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LN2__fig11__coarse,NBS-LN2,True,True,,
+"c16n_C_r=0.28,K0=10",NBS-LN2__fig12__coarse,NBS-LN2,True,True,,
+"c16n_C_r=0.28,K0=10",UF__c10__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,6.234799027544383
+"c16n_C_r=0.28,K0=10",UF__c1__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5239526020827725
+"c16n_C_r=0.28,K0=10",UF__c2__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1259011372195005
+"c16n_C_r=0.28,K0=10",UF__c3__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.1571670600763326
+"c16n_C_r=0.28,K0=10",UF__c4__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.8325261422192511
+"c16n_C_r=0.28,K0=10",UF__c5__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn,3.9075210330187957
+"c16n_C_r=0.28,K0=10",UF__c6__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.8784397872089045
+"c16n_C_r=0.28,K0=10",UF__c7__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,10.830047595515694
+"c16n_C_r=0.28,K0=10",UF__c8__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,12.41245535323985
+"c16n_C_r=0.28,K0=10",UF__c9__coarse,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,5.722895155447333
+darrHartwig,Darr__t31__devH,Darr,True,True,,
+darrHartwig,Darr__t40__devH,Darr,True,True,,
+darrHartwig,F2__F2__devH,F2,True,True,,
+darrHartwig,GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+darrHartwig,GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+darrHartwig,GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+darrHartwig,GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+darrHartwig,GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+darrHartwig,GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+darrHartwig,GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+darrHartwig,GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+darrHartwig,GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+darrHartwig,KAIST__LAr_case10__devH,KAIST,True,True,,
+darrHartwig,KAIST__LAr_case12__devH,KAIST,True,True,,
+darrHartwig,KAIST__LAr_case4__devH,KAIST,True,True,,
+darrHartwig,KAIST__LN2_case13__devH,KAIST,True,True,,
+darrHartwig,KAIST__LN2_case4__devH,KAIST,True,True,,
+darrHartwig,KAIST__LN2_case6__devH,KAIST,True,True,,
+darrHartwig,KAIST__LOX_case12__devH,KAIST,True,True,,
+darrHartwig,KAIST__LOX_case1__devH,KAIST,True,True,,
+darrHartwig,KAIST__LOX_case5__devH,KAIST,True,True,,
+darrHartwig,NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+darrHartwig,NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+darrHartwig,NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+darrHartwig,NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+darrHartwig,NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+darrHartwig,NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+darrHartwig,NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+darrHartwig,NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+darrHartwig,NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+darrHartwig,UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.3672055487782586
+darrHartwig,UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1598520861252268
+darrHartwig,UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.4912837613412648
+darrHartwig,UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.2741942767737129
+darrHartwig,UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.3290241729096124
+darrHartwig,UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.4887043534425857
+darrHartwig,UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.093775943505449
+darrHartwig,UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.590739079974952
+darrHartwig,UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.6320046955074474
+darrHartwig,UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.89991637598888
+db_vapor,Darr__t31__devH,Darr,True,True,,
+db_vapor,Darr__t40__devH,Darr,True,True,,
+db_vapor,F2__F2__devH,F2,True,True,,
+db_vapor,GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+db_vapor,GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+db_vapor,GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+db_vapor,GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+db_vapor,GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+db_vapor,GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+db_vapor,GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+db_vapor,GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+db_vapor,GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+db_vapor,KAIST__LAr_case10__devH,KAIST,True,True,,
+db_vapor,KAIST__LAr_case12__devH,KAIST,True,True,,
+db_vapor,KAIST__LAr_case4__devH,KAIST,True,True,,
+db_vapor,KAIST__LN2_case13__devH,KAIST,True,True,,
+db_vapor,KAIST__LN2_case4__devH,KAIST,True,True,,
+db_vapor,KAIST__LN2_case6__devH,KAIST,True,True,,
+db_vapor,KAIST__LOX_case12__devH,KAIST,True,True,,
+db_vapor,KAIST__LOX_case1__devH,KAIST,True,True,,
+db_vapor,KAIST__LOX_case5__devH,KAIST,True,True,,
+db_vapor,NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+db_vapor,NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+db_vapor,NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+db_vapor,NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+db_vapor,NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+db_vapor,NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+db_vapor,NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+db_vapor,NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+db_vapor,NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+db_vapor,UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.344982609897528
+db_vapor,UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.886011465079946
+db_vapor,UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.4500872762338304
+db_vapor,UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.5288624921166445
+db_vapor,UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.288691262556455
+db_vapor,UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.274429822887356
+db_vapor,UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,4.028522954754891
+db_vapor,UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.8080513270145957
+db_vapor,UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.522367385259514
+db_vapor,UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.7771332281525645
+grch2_rig,12b__ref,12b,True,True,,
+grch2_rig,12b__ref__ramp,12b,True,True,,
+grch2_rig,12b__rig_orifice_first,12b,True,True,,
+grch2_rig,12b__rig_orifice_first__ramp,12b,True,True,,
+grch2_rig,12b__shape,12b,True,True,,
+grch2_rig,12b__shape__ramp,12b,True,True,,
+grch2_rig,15b__ref,15b,True,True,,
+grch2_rig,15b__ref__ramp,15b,True,True,,
+grch2_rig,15b__rig_orifice_first,15b,True,True,,
+grch2_rig,15b__rig_orifice_first__ramp,15b,True,True,,
+grch2_rig,15b__shape,15b,True,True,,
+grch2_rig,15b__shape__ramp,15b,True,True,,
+grch2_rig,16b__ref,16b,True,True,,
+grch2_rig,16b__ref__ramp,16b,True,True,,
+grch2_rig,16b__rig_orifice_first,16b,True,True,,
+grch2_rig,16b__rig_orifice_first__ramp,16b,True,True,,
+grch2_rig,16b__shape,16b,True,True,,
+grch2_rig,16b__shape__ramp,16b,True,True,,
+grch2_rig,1b__ref,1b,True,True,,
+grch2_rig,1b__ref__ramp,1b,True,True,,
+grch2_rig,1b__rig_orifice_first,1b,True,True,,
+grch2_rig,1b__rig_orifice_first__ramp,1b,True,True,,
+grch2_rig,1b__shape,1b,True,True,,
+grch2_rig,1b__shape__ramp,1b,True,True,,
+grch2_rig,3b__ref,3b,True,True,,
+grch2_rig,3b__rig_orifice_first,3b,True,True,,
+grch2_rig,3b__rig_u0.25_d0.25,3b,True,True,,
+grch2_rig,3b__rig_u0.5_d0.5,3b,True,True,,
+grch2_rig,3b__rig_u0_d0,3b,True,True,,
+grch2_rig,6b__ref,6b,True,True,,
+grch2_rig,6b__ref__ramp,6b,True,True,,
+grch2_rig,6b__rig_orifice_first,6b,True,True,,
+grch2_rig,6b__rig_orifice_first__ramp,6b,True,True,,
+grch2_rig,6b__shape,6b,True,True,,
+grch2_rig,6b__shape__ramp,6b,True,True,,
+grch2_rig,7b__ref,7b,True,True,,
+grch2_rig,7b__ref__ramp,7b,True,True,,
+grch2_rig,7b__rig_orifice_first,7b,True,True,,
+grch2_rig,7b__rig_orifice_first__ramp,7b,True,True,,
+grch2_rig,7b__shape,7b,True,True,,
+grch2_rig,7b__shape__ramp,7b,True,True,,
+grch2_rig,8b__ref,8b,True,True,,
+grch2_rig,8b__ref__ramp,8b,True,True,,
+grch2_rig,8b__rig_orifice_first,8b,True,True,,
+grch2_rig,8b__rig_orifice_first__ramp,8b,True,True,,
+grch2_rig,8b__shape,8b,True,True,,
+grch2_rig,8b__shape__ramp,8b,True,True,,
+jin2019,Darr__t31__devH,Darr,True,True,,
+jin2019,Darr__t40__devH,Darr,True,True,,
+jin2019,F2__F2__devH,F2,True,True,,
+jin2019,GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+jin2019,GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+jin2019,GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+jin2019,GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+jin2019,GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+jin2019,GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+jin2019,GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+jin2019,GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+jin2019,GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+jin2019,KAIST__LAr_case10__devH,KAIST,True,True,,
+jin2019,KAIST__LAr_case12__devH,KAIST,True,True,,
+jin2019,KAIST__LAr_case4__devH,KAIST,True,True,,
+jin2019,KAIST__LN2_case13__devH,KAIST,True,True,,
+jin2019,KAIST__LN2_case4__devH,KAIST,True,True,,
+jin2019,KAIST__LN2_case6__devH,KAIST,True,True,,
+jin2019,KAIST__LOX_case12__devH,KAIST,True,True,,
+jin2019,KAIST__LOX_case1__devH,KAIST,True,True,,
+jin2019,KAIST__LOX_case5__devH,KAIST,True,True,,
+jin2019,NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+jin2019,NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+jin2019,NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+jin2019,NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+jin2019,NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+jin2019,NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+jin2019,NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+jin2019,NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+jin2019,NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+jin2019,UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5976489019783457
+jin2019,UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.1584398836093328
+jin2019,UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.306187558694603
+jin2019,UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.18957870570883983
+jin2019,UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.2281653731764095
+jin2019,UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.4650892488029399
+jin2019,UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.4230862949268044
+jin2019,UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.5179174467905909
+jin2019,UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.7253755249681149
+jin2019,UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.23722598712288345
+miropolskii,Darr__t31__devH,Darr,True,True,,
+miropolskii,Darr__t40__devH,Darr,True,True,,
+miropolskii,F2__F2__devH,F2,True,True,,
+miropolskii,GRC-CH4O2__T10_LCH4_in__devH,GRC-CH4O2,True,True,,
+miropolskii,GRC-H2sm__12b__devH,GRC-H2sm,True,True,,
+miropolskii,GRC-H2sm__15b__devH,GRC-H2sm,True,True,,
+miropolskii,GRC-H2sm__16b__devH,GRC-H2sm,True,True,,
+miropolskii,GRC-H2sm__1b__devH,GRC-H2sm,True,True,,
+miropolskii,GRC-H2sm__3b__devH,GRC-H2sm,True,True,,
+miropolskii,GRC-H2sm__6b__devH,GRC-H2sm,True,True,,
+miropolskii,GRC-H2sm__7b__devH,GRC-H2sm,True,True,,
+miropolskii,GRC-H2sm__8b__devH,GRC-H2sm,True,True,,
+miropolskii,KAIST__LAr_case10__devH,KAIST,True,True,,
+miropolskii,KAIST__LAr_case12__devH,KAIST,True,True,,
+miropolskii,KAIST__LAr_case4__devH,KAIST,True,True,,
+miropolskii,KAIST__LN2_case13__devH,KAIST,True,True,,
+miropolskii,KAIST__LN2_case4__devH,KAIST,True,True,,
+miropolskii,KAIST__LN2_case6__devH,KAIST,True,True,,
+miropolskii,KAIST__LOX_case12__devH,KAIST,True,True,,
+miropolskii,KAIST__LOX_case1__devH,KAIST,True,True,,
+miropolskii,KAIST__LOX_case5__devH,KAIST,True,True,,
+miropolskii,NBS-LH2__fig02__devH,NBS-LH2,True,True,,
+miropolskii,NBS-LH2sub__fig03__devH,NBS-LH2sub,True,True,,
+miropolskii,NBS-LH2sub__fig04__devH,NBS-LH2sub,True,True,,
+miropolskii,NBS-LH2sub__fig05__devH,NBS-LH2sub,True,True,,
+miropolskii,NBS-LH2sub__fig06__devH,NBS-LH2sub,True,True,,
+miropolskii,NBS-LH2sub__fig07__devH,NBS-LH2sub,True,True,,
+miropolskii,NBS-LN2__fig10__devH,NBS-LN2,True,True,,
+miropolskii,NBS-LN2__fig11__devH,NBS-LN2,True,True,,
+miropolskii,NBS-LN2__fig12__devH,NBS-LN2,True,True,,
+miropolskii,UF__c10__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.1317721781370835
+miropolskii,UF__c1__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.8396051003746834
+miropolskii,UF__c2__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,2.6408015607998436
+miropolskii,UF__c3__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.25296930951734
+miropolskii,UF__c4__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.3077786093960526
+miropolskii,UF__c5__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.9322999468720923
+miropolskii,UF__c6__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,3.300893310338381
+miropolskii,UF__c7__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,0.9583123373568583
+miropolskii,UF__c8__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,1.4372506690294244
+miropolskii,UF__c9__devH,UF,True,False,wall_T h q Q fluid_P fluid_T fluid_x fluid_rho mdot_in mdot_out step_res_scaled T_up T_dn phase_code,7.080586780887302

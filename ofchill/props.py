@@ -30,6 +30,9 @@ FLUID_RANGES = {
     "Nitrogen": dict(Pmin=80e3, Pmax=1500e3, Tmax=320.0),
     "Oxygen": dict(Pmin=50e3, Pmax=2000e3, Tmax=320.0),
     "Hydrogen": dict(Pmin=50e3, Pmax=1100e3, Tmax=320.0),
+    # added for the expansion data sets (pre-registration D7); same fitting method
+    "Argon": dict(Pmin=80e3, Pmax=1500e3, Tmax=320.0),
+    "Methane": dict(Pmin=50e3, Pmax=2000e3, Tmax=320.0),
 }
 SAT_NAMES = ["Tsat", "rho_l", "rho_v", "h_fg", "sigma", "mu_l", "mu_v", "k_l", "k_v", "cp_l", "cp_v"]
 VAP_NAMES = ["k", "mu", "cp", "rho"]

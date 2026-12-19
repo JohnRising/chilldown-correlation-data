@@ -117,7 +117,7 @@ def closure_for(name: str, *, fluid: str, wall: str, P_ref: float, D: float, g: 
 
 # ---------------------------------------------------------------------------- builders
 def build_f2(closure_name: str, L: float = 0.676, g_lag: float = 0.0, inlet_T: float | None = None,
-             dt: float = 0.05, N: int | None = None, g_level: float = 0.05 * 9.81):
+             dt: float = 0.05, N: int | None = None, g_level: float = 0.05 * 9.81, closure=None):
     d = f2_data()
     t = d.t.to_numpy()
     tq = t + g_lag
@@ -128,7 +128,7 @@ def build_f2(closure_name: str, L: float = 0.676, g_lag: float = 0.0, inlet_T: f
     N = N or max(10, int(round(L / 0.0286)))  # ~ UF N=20 spacing
     sched = lambda y: [[float(a), float(b)] for a, b in zip(t, y)]  # noqa: E731
     P_in = 550e3
-    cl = closure_for(closure_name, fluid="Nitrogen", wall="ss304", P_ref=float(np.median(P)), D=UF_D, g=g_level)
+    cl = closure or closure_for(closure_name, fluid="Nitrogen", wall="ss304", P_ref=float(np.median(P)), D=UF_D, g=g_level)
     return build_pipe_chilldown(
         L=L, D=UF_D, OD=UF_OD, wall_rho=UF_RHO, wall_material="stainless-steel-304", closure=cl,
         fluid="Nitrogen", wall_T0=288.0, p_in_schedule=[[0.0, P_in], [float(t[-1]), P_in]],
@@ -137,13 +137,13 @@ def build_f2(closure_name: str, L: float = 0.676, g_lag: float = 0.0, inlet_T: f
         name=f"Hartwig 2022 F2 L={L}")
 
 
-def build_darr(test: int, closure_name: str, dt: float = 0.05, N: int = 20):
+def build_darr(test: int, closure_name: str, dt: float = 0.05, N: int = 20, closure=None):
     bc = DARR_BC[test]
     d = darr_data(test)
     tend = float(d.t.iloc[-1])
     P_in = max(psat(DARR_TSAT_IN), bc["P_out"] + 5e3)
     sub = bc["T_in"] < tsat(P_in) - 0.05
-    cl = closure_for(closure_name, fluid="Nitrogen", wall="ss304", P_ref=P_in, D=UF_D, g=9.81)
+    cl = closure or closure_for(closure_name, fluid="Nitrogen", wall="ss304", P_ref=P_in, D=UF_D, g=9.81)
     return build_pipe_chilldown(
         L=0.572, D=UF_D, OD=UF_OD, wall_rho=UF_RHO, wall_material="stainless-steel-304", closure=cl,
         fluid="Nitrogen", wall_T0=bc["T0"], p_in_schedule=[[0.0, P_in], [tend, P_in]],
@@ -157,7 +157,7 @@ def build_nbs(fig: int, closure_name: str, N: int = 30, dt: float | None = None,
               P_out: float = 101325.0, end_time: float | None = None, force_saturated: bool = False,
               cparams: dict | None = None, inlet_quality: float | None = None, inlet_T: float | None = None,
               static_init: bool = False, ramp_s: float = 0.0, friction_factor: float | None = None,
-              roughness: float = 1.5e-6):
+              roughness: float = 1.5e-6, closure=None):
     m = nbs_meta().set_index("figure").loc[fig]
     fluid = "Nitrogen" if m.fluid == "LN2" else "Hydrogen"
     d = nbs_data(fig)
@@ -174,7 +174,7 @@ def build_nbs(fig: int, closure_name: str, N: int = 30, dt: float | None = None,
         T0.append(float(dd.sort_values("time_s").T_wall_K.iloc[0]))
     wall_T0 = lambda x: float(np.interp(x, xs, T0))  # noqa: E731
     A = math.pi / 4 * NBS_D**2
-    cl = closure_for(closure_name, fluid=fluid, wall="copper", P_ref=P_in, D=NBS_D, g=9.81, cparams=cparams)
+    cl = closure or closure_for(closure_name, fluid=fluid, wall="copper", P_ref=P_in, D=NBS_D, g=9.81, cparams=cparams)
     p_in_sched = [[0.0, P_in], [tend, P_in]]
     if ramp_s > 0:  # valve opening: dewar-side pressure ramps from the line pressure to P_drive
         p_in_sched = [[0.0, P_out], [ramp_s, P_in], [tend, P_in]]

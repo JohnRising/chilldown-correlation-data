@@ -1,0 +1,68 @@
+CALIBRATION: y resid 0.243 K, x resid 0.00556 s; listed tick px vs detected: y 0.5, x 0.0 px; frame top 300.00 K (axis 300), left +0.006 s, right 20.039 s (axis 20); resolution 0.487 K/px, 0.0334 s/px
+REFERENCE COLOURS (legend line median RGB) and nearest other reference (dE76 in CIELAB):
+  TC1  RGB (18, 16, 212)  nearest TC9 dE 89.5
+  TC2  RGB (250, 246, 61)  nearest TC12 dE 14.2
+  TC3  RGB (51, 254, 47)  nearest TC8 dE 61.7
+  TC4  RGB (255, 17, 19)  nearest TC7 dE 46.0
+  TC5  RGB (24, 24, 24)  nearest TC15 dE 32.7
+  TC6  RGB (105, 241, 250)  nearest TC11 dE 36.0
+  TC7  RGB (255, 141, 29)  nearest TC4 dE 46.0
+  TC8  RGB (18, 133, 36)  nearest TC13 dE 42.8
+  TC9  RGB (223, 159, 220)  nearest TC10 dE 50.7
+  TC10 RGB (99, 99, 99)  nearest TC15 dE 10.6
+  TC11 RGB (41, 180, 239)  nearest TC6 dE 36.0
+  TC12 RGB (247, 223, 67)  nearest TC2 dE 14.2
+  TC13 RGB (128, 119, 26)  nearest TC8 dE 42.8
+  TC14 RGB (255, 52, 135)  nearest TC9 dE 53.4
+  TC15 RGB (107, 89, 79)  nearest TC10 dE 10.6
+PIXELS per class (dE < 12.0) and fraction with margin < 5 dE (ambiguous assignment):
+  TC1    459 px, ambiguous (margin<5) 0.00, second-nearest reference most often TC9
+  TC2    945 px, ambiguous (margin<5) 0.13, second-nearest reference most often TC12
+  TC3    764 px, ambiguous (margin<5) 0.00, second-nearest reference most often TC8
+  TC4    558 px, ambiguous (margin<5) 0.00, second-nearest reference most often TC7
+  TC5   1064 px, ambiguous (margin<5) 0.48, second-nearest reference most often TC10
+  TC6   1017 px, ambiguous (margin<5) 0.06, second-nearest reference most often TC11
+  TC7    644 px, ambiguous (margin<5) 0.00, second-nearest reference most often TC12
+  TC8   1208 px, ambiguous (margin<5) 0.00, second-nearest reference most often TC3
+  TC9    277 px, ambiguous (margin<5) 0.17, second-nearest reference most often TC14
+  TC10   558 px, ambiguous (margin<5) 1.00, second-nearest reference most often TC5
+  TC11   600 px, ambiguous (margin<5) 0.01, second-nearest reference most often TC6
+  TC12   487 px, ambiguous (margin<5) 0.27, second-nearest reference most often TC2
+  TC13   898 px, ambiguous (margin<5) 0.00, second-nearest reference most often TC7
+  TC14   619 px, ambiguous (margin<5) 0.01, second-nearest reference most often TC4
+  TC15   643 px, ambiguous (margin<5) 0.78, second-nearest reference most often TC10
+T_SAT REFERENCE: LN2 (CoolProp Nitrogen) at the measured F2 exit pressure P_exit_kPa(t) of F2_bare_continuous_0p05g.csv (Fig 2b), held at end values outside 0.1-19.8 s; T_sat at 13.4 s = 94.68 K
+  existing F2 exit average (Fig 2a) t_cd by the same rule: 13.814 s; Table 1 chilldown time 14.6 s (dT/dt rule)
+CROSS-CHECK station 5 (TC5/TC10/TC15) mean vs data/hartwig2022_F2/F2_bare_continuous_0p05g.csv:
+  vs Twall_exit_avg_K: outside 13-14 s knee rms 1.23 K, max 3.04 K, mean +0.92 K; knee rms 2.59 K (n=186)
+     TC5 alone (not published) vs Twall_exit_avg_K: rms (outside knee) 1.42 K
+     TC10 alone (not published) vs Twall_exit_avg_K: rms (outside knee) 1.52 K
+     TC15 alone (not published) vs Twall_exit_avg_K: rms (outside knee) 1.84 K
+  vs Twall_exit_avg_fig1a_K: outside 13-14 s knee rms 1.44 K, max 3.35 K, mean +1.16 K; knee rms 2.58 K (n=186)
+     TC5 alone (not published) vs Twall_exit_avg_fig1a_K: rms (outside knee) 1.62 K
+     TC10 alone (not published) vs Twall_exit_avg_fig1a_K: rms (outside knee) 1.58 K
+     TC15 alone (not published) vs Twall_exit_avg_fig1a_K: rms (outside knee) 2.07 K
+TRACKED-VALUE SPOT CHECKS at t = 5 s (compare markers read by eye in Fig 1c: TC1 circle ~166 K, TC6 triangle ~173 K, TC7 dot ~182 K, TC2 square ~186 K, TC8 square ~197 K, station 5 ~207 K):
+  TC1 165.0, TC2 186.6, TC3 193.2, TC4 203.5, TC5 205.9, TC6 173.5, TC7 182.1, TC8 197.6, TC9 202.1, TC10 208.5, TC11 164.7, TC12 181.8, TC13 188.9, TC14 203.7, TC15 206.6
+CHILLDOWN METRICS (t_cd = first T < T_sat + 10 K; secondary: 125 K crossing); TC5/TC10/TC15 rows are internal, not published:
+       series  station  z_from_flange_A_m                position  t_cd_Tsat_plus10K_s  secondary_t_cross_125K_s  t_first_s  t_last_s  T_first_K  n_columns  frac_columns_contested  frac_grid_interpolated colour_confusable_with
+          TC1        1             0.1016                  bottom                7.212                     6.634      0.974    14.062     244.28      191.0                   0.681                   0.321                       
+          TC2        2             0.1524                  bottom                8.739                     8.136      0.540    18.169     265.45      250.0                   0.368                   0.369                   TC12
+          TC3        3             0.2032                  bottom               10.206                     9.056      0.339    18.503     273.97      394.0                   0.264                   0.143                       
+          TC4        4             0.4064                  bottom               12.110                    11.569      0.740    19.939     260.10      245.0                   0.551                   0.281                       
+          TC5        5             0.6096                  bottom               13.993                    13.472      0.139    19.772     286.37      370.0                   0.659                   0.173                       
+          TC6        1             0.1016                    side                  NaN                     6.817      0.273    19.805     275.91      394.0                   0.409                   0.122                       
+          TC7        2             0.1524                    side                8.352                     7.763      0.740    16.733     248.17      176.0                   0.574                   0.438                       
+          TC8        3             0.2032                    side               12.270                     9.134      0.239    19.805     275.67      474.0                   0.340                   0.087                       
+          TC9        4             0.4064                    side               12.167                    11.678      0.106    18.336     285.40      135.0                   0.533                   0.445                       
+         TC10        5             0.6096                    side               14.028                    13.457      0.106    18.703     287.83      293.0                   0.768                   0.156                       
+         TC11        1             0.1016                     top                7.327                     6.450      0.173    18.169     281.02      278.0                   0.676                   0.244                       
+         TC12        2             0.1524                     top                8.318                     7.718      0.206    18.169     274.70      257.0                   0.603                   0.235                    TC2
+         TC13        3             0.2032                     top                9.280                     8.780      0.106    18.102     281.02      371.0                   0.315                   0.111                       
+         TC14        4             0.4064                     top               12.018                    11.634      0.106    18.837     284.91      325.0                   0.548                   0.214                       
+         TC15        5             0.6096                     top               13.914                    13.280      0.106    19.872     287.10      376.0                   0.596                   0.137                       
+station1_mean        1             0.1016 mean of bottom/side/top                8.122                     6.652      1.000    14.000     244.86        NaN                     NaN                     NaN                       
+station2_mean        2             0.1524 mean of bottom/side/top                8.586                     7.874      0.800    16.700     252.88        NaN                     NaN                     NaN                       
+station3_mean        3             0.2032 mean of bottom/side/top               10.132                     8.990      0.400    18.100     269.09        NaN                     NaN                     NaN                       
+station4_mean        4             0.4064 mean of bottom/side/top               12.119                    11.625      0.800    18.300     256.37        NaN                     NaN                     NaN                       
+station5_mean        5             0.6096 mean of bottom/side/top               13.979                    13.392      0.200    18.700     284.70        NaN                     NaN                     NaN                       

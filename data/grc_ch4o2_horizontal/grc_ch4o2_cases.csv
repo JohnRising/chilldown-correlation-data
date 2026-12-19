@@ -1,0 +1,26 @@
+# SOURCE: Hartwig, J., Meyerhofer, P., Stiegemeier, B., Morehead, R., 'Liquid methane and liquid oxygen horizontal chilldown experiments of a
+#   2.54 and 11.43 cm transfer line', Applied Thermal Engineering (2022) 118042, doi:10.1016/j.applthermaleng.2022.118042; accepted manuscript
+#   (c) 2022 Elsevier, Elsevier user licence https://www.elsevier.com/open-access/userlicense/1.0/ ; PDF lit/raw/found/hartwig2022_ch4lox_ate_am.pdf
+# DATA AVAILABILITY: no numeric data published; values recovered EXACTLY from the vector figure (PDF drawing objects), not traced from a raster.
+# Table 6 (Test Matrix) transcribed in full (10 tests; LOX tests have an inside 'In' and outdoor 'Out' row). Columns up to Re_avg are the table;
+#   the rest are derived/added here: line geometry as STATED in section 2.1 / Figs 3-5; D_implied_by_Re_G_m = Re*mu_l,sat(P_inlet)/G (CoolProp);
+#   D_flow_used_by_authors_inferred_m = flow diameter the authors evidently used to turn the flow-meter mdot into G (LOX-In 3.5 cm, LOX-Out 11.43 cm
+#   for tests 1-2 and 10.2 cm for tests 3-5; LCH4 not inferable -> stated ID); mdot_recommended_kg_s = G*pi/4*D_used^2 (closes the in-series LOX
+#   leg mass balance to 0-4 %); mdot_G_x_A_statedID_kg_s for comparison; Tsat(P_inlet) and subcooling via CoolProp; digitized-history flags.
+# Table header gives G in 'kg/m^2' (typo for kg/m^2/s). No flow-rate or pressure histories are published for any test.
+test,date,fluid,line,P_inlet_kPa,P_inlet_psia,T_inlet_K,G_kg_m2s,Re_avg,line_OD_m,line_ID_m,line_wall_m,line_length_m,D_implied_by_Re_G_m,D_flow_used_by_authors_inferred_m,mdot_recommended_kg_s,mdot_G_x_A_statedID_kg_s,Tsat_at_Pinlet_K,inlet_subcooling_K,has_wall_history,figures,stations_TC_resolved,stations_avg_only,tsat_history_plotted,files
+1,2017-01-31,LOX,In,220.6,32.0,115,2900,640000.0,0.0254,0.0221,0.00165,5.92,0.035,0.035,2.79,1.112,98.35,-16.7,yes,Fig9a,,1,no,20170131_LOX_in_st1_avg.csv
+1,2017-01-31,LOX,Out,137.9,20.0,92,277,180000.0,0.1143,0.1023,0.00602,5.08,0.1169,0.1143,2.842,2.277,93.24,1.2,no,,,,no,
+2,2017-02-02,LOX,In,255.1,37.0,117,5800,1320000.0,0.0254,0.0221,0.00165,5.92,0.0347,0.035,5.58,2.225,100.05,-16.9,yes,Fig8a,2,,yes,20170202_LOX_in_st2.csv
+2,2017-02-02,LOX,Out,172.4,25.0,93,550,370000.0,0.1143,0.1023,0.00602,5.08,0.1141,0.1143,5.643,4.521,95.6,2.6,yes,Fig8a,2,,yes,20170202_LOX_out_st2.csv
+3,2017-02-14,LOX,In,344.7,50.0,109,1400,350000.0,0.0254,0.0221,0.00165,5.92,0.0349,0.035,1.347,0.537,103.78,-5.2,yes,Fig8b;Fig9a,1,1,yes,20170214_LOX_in_st1.csv;20170214_LOX_in_st1_avg.csv
+3,2017-02-14,LOX,Out,206.8,30.0,92,170,110000.0,0.1143,0.1023,0.00602,5.08,0.1045,0.102,1.389,1.397,97.61,5.6,yes,Fig8b,1,,yes,20170214_LOX_out_st1.csv
+4,2017-02-28,LOX,In,241.3,35.0,115,2900,650000.0,0.0254,0.0221,0.00165,5.92,0.0347,0.035,2.79,1.112,99.39,-15.6,yes,Fig9a,,1,no,20170228_LOX_in_st1_avg.csv
+4,2017-02-28,LOX,Out,172.4,25.0,92,340,210000.0,0.1143,0.1023,0.00602,5.08,0.1047,0.102,2.778,2.795,95.6,3.6,no,,,,no,
+5,2017-03-02,LOX,In,310.3,45.0,111,1790,430000.0,0.0254,0.0221,0.00165,5.92,0.0346,0.035,1.722,0.687,102.45,-8.6,no,,,,no,
+5,2017-03-02,LOX,Out,262.0,38.0,94,210,140000.0,0.1143,0.1023,0.00602,5.08,0.1008,0.102,1.716,1.726,100.37,6.4,yes,Fig7a;Fig7b;Fig7c;Fig7d,1;2;3;4,,yes,20170302_LOX_out_st1.csv;20170302_LOX_out_st2.csv;20170302_LOX_out_st3.csv;20170302_LOX_out_st4.csv
+6,2017-02-03,LCH4,In,186.2,27.0,122,1360,390000.0,0.0254,0.0221,0.00165,4.11,0.0284,0.0221,0.522,0.522,119.61,-2.4,yes,Fig9b,,2,no,20170203_LCH4_in_st2_avg.csv
+7,2017-02-14,LCH4,In,234.4,34.0,122,1350,350000.0,0.0254,0.0221,0.00165,4.11,0.024,0.0221,0.518,0.518,122.93,0.9,no,,,,no,
+8,2017-02-28,LCH4,In,199.9,29.0,125,1900,510000.0,0.0254,0.0221,0.00165,4.11,0.026,0.0221,0.729,0.729,120.61,-4.4,no,,,,no,
+9,2017-03-02,LCH4,In,275.8,40.0,124,1600,410000.0,0.0254,0.0221,0.00165,4.11,0.0227,0.0221,0.614,0.614,125.4,1.4,yes,Fig9b,,2,no,20170302_LCH4_in_st2_avg.csv
+10,2017-03-10,LCH4,In,448.2,65.0,131,150,39000.0,0.0254,0.0221,0.00165,4.11,0.0199,0.0221,0.058,0.058,133.4,2.4,yes,Fig6a;Fig6c;Fig9b,2;4,2,yes,20170310_LCH4_in_st2.csv;20170310_LCH4_in_st4.csv;20170310_LCH4_in_st2_avg.csv

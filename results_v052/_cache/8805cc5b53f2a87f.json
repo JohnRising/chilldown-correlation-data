@@ -1,0 +1,42 @@
+{
+ "run_id": "GRC-H2sm__3b__devH",
+ "hash": "8805cc5b53f2a87f",
+ "spec": {
+  "dataset": "GRC-H2sm",
+  "case": "3b",
+  "tier": 2,
+  "variant": "miropolskii",
+  "res": "devH",
+  "N": 30,
+  "dt": 0.05,
+  "notes": "smoothed measured 3b flow (isotonic + Gaussian 0.5 s), measured PT3, PT4; model horizon 1.3 x record"
+ },
+ "openflume": "0.5.2",
+ "pid": 26457,
+ "solve_s": 7.230275630950928,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 559,
+ "t_end": 27.950000000000003,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 9.983319734614188e-10,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 54938.9063998398,
+  "wallEnergyRemovedJ": 54678.40214429417,
+  "fluidEnthalpyGainJ": 54938.9917319159,
+  "massInKg": 0.1948470275717989,
+  "massOutKg": 0.18903091035650238,
+  "fluidInventoryChangeKg": 0.005816117218015448,
+  "wallHeat_over_wallEnergy_m1": 0.004764298979662351,
+  "fluidGain_over_wallEnergy_m1": 0.004765859597251065,
+  "mass_imbalance_kg": -2.7189353199452704e-12
+ },
+ "h_at_floor_frac": 0.0,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 6,
+ "last_sim_t": 27.700000000000003,
+ "wall_s": 7.301594972610474
+}

@@ -1,8 +1,8 @@
 """Parallel runner with result caching.
 
 A job is (run_id, ChilldownModel, spec_metadata).  The config is built in the
-parent and shipped (as JSON) to a worker process; each worker keeps ONE
-openflume session (the default session) for its lifetime.  Results are cached
+parent and shipped (as JSON) to a worker process, which solves it with the
+in-process OpenFLUME core (>= 0.5).  Results are cached
 by a hash of the full NetworkConfig (+ RESULT_VERSION + openflume version) in
 results/_cache/<hash>.{npz,json}; results/<tag>/index.json maps run ids to
 hashes and spec metadata.
@@ -14,7 +14,6 @@ import hashlib
 import json
 import os
 import sys
-import threading
 import time
 import traceback
 from concurrent.futures import ProcessPoolExecutor, as_completed
@@ -25,7 +24,10 @@ import numpy as np
 
 from .data import ROOT
 
-RESULTS = ROOT / "results"
+# OFCHILL_RESULTS selects the results tree (default "results", the OpenFLUME 0.3.1 runs of the submitted
+# version; "results_dev" for the 0.4.1 runs, "results_v050" for 0.5.0), so runs on one solver version never
+# overwrite the other.
+RESULTS = ROOT / os.environ.get("OFCHILL_RESULTS", "results")
 CACHE = RESULTS / "_cache"
 RESULT_VERSION = "ofchill-result-1"
 STALL_SCALED = 0.01  # stepResidualsScaled above this = stalled step (schema.ts)
@@ -154,159 +156,39 @@ def raw_outlet_from(layout: dict) -> str:
 
 
 # ----------------------------------------------------------------------------
-# segmented solve (workaround for the openflume 0.3.1 CoolProp-wasm exception leak)
-# ----------------------------------------------------------------------------
-def _shift_sched(sched, t0):
-    if not sched:
-        return sched
-    ts = [p[0] for p in sched]
-    vs = [p[1] for p in sched]
-    out = [[0.0, float(np.interp(t0, ts, vs))]] + [[p[0] - t0, p[1]] for p in sched if p[0] > t0]
-    return out
-
-
-def _segment_config(cfg: dict, t0: float, t1: float, state: dict | None) -> dict:
-    c = json.loads(json.dumps(cfg))
-    c["settings"]["endTime"] = t1 - t0
-    for n in c["nodes"]:
-        for k in ("pressureSchedule", "temperatureSchedule"):
-            if k in n:
-                n[k] = _shift_sched(n[k], t0)
-                if k == "pressureSchedule":
-                    n["pressure"] = n[k][0][1]
-        if state and n["type"] == "internal" and n["id"] in state["nodes"]:
-            st = state["nodes"][n["id"]]
-            n["pressure"] = st["P"]
-            n.pop("quality", None)
-            if st.get("x") is not None:
-                n["quality"] = st["x"]
-                n.pop("temperature", None)
-            else:
-                n["temperature"] = st["T"]
-    for sn in c.get("solidNodes") or []:
-        if "temperatureSchedule" in sn:
-            sn["temperatureSchedule"] = _shift_sched(sn["temperatureSchedule"], t0)
-        if state and sn["id"] in state["solids"]:
-            sn["temperature"] = state["solids"][sn["id"]]
-    for b in c["branches"]:
-        comp = b["component"]
-        if "massFlowSchedule" in comp:
-            comp["massFlowSchedule"] = _shift_sched(comp["massFlowSchedule"], t0)
-            comp["massFlow"] = comp["massFlowSchedule"][0][1]
-    return c
-
-
-def _end_state(raw: dict) -> dict:
-    st = {"nodes": {}, "solids": {}}
-    for nid, nd in raw["nodes"].items():
-        x = (nd.get("quality") or [None])[-1]
-        ph = (nd.get("phase") or [None])[-1]
-        st["nodes"][nid] = {"P": nd["pressure"][-1], "T": nd["temperature"][-1],
-                            "x": x if (ph == "twoPhase" and x is not None and 0 < x < 1) else None}
-    for sid, sd in (raw.get("solidNodes") or {}).items():
-        st["solids"][sid] = sd["temperature"][-1]
-    return st
-
-
-def _merge(acc: dict | None, raw: dict, t0: float) -> dict:
-    if acc is None:
-        return raw
-    acc["times"] += [t + t0 for t in raw["times"][1:]]
-    for table in ("nodes", "branches", "solidNodes", "conductors"):
-        for eid, vals in (raw.get(table) or {}).items():
-            for q, series in vals.items():
-                if isinstance(series, list) and q in acc[table][eid]:
-                    acc[table][eid][q] += series[1:]
-    for k in ("stepResiduals", "stepResidualsScaled"):
-        if k in raw and k in acc:
-            acc[k] += raw[k]
-    acc["converged"] = bool(acc.get("converged")) and bool(raw.get("converged"))
-    return acc
-
-
-def solve_segmented(of, cfg: dict, seg: float, sess_factory, log=None) -> tuple[dict, int]:
-    """Solve in segments of length seg, each in a FRESH session; on a core error retry the segment
-    with seg/4 (twice).  Returns (merged raw, number of segments)."""
-    tend = cfg["settings"]["endTime"]
-    t0, acc, state, nseg = 0.0, None, None, 0
-    while t0 < tend - 1e-9:
-        length = seg
-        for attempt in range(3):
-            t1 = min(tend, t0 + length)
-            sess = sess_factory()
-            try:
-                raw = of.Network.from_dict(_segment_config(cfg, t0, t1, state), session=sess).solve().raw
-                break
-            except Exception as e:  # noqa: BLE001
-                if log:
-                    log(f"segment {t0:.1f}-{t1:.1f} failed ({str(e)[:80]}); retry shorter")
-                length /= 4
-                if attempt == 2:
-                    raise
-            finally:
-                try:
-                    sess._kill()
-                except Exception:
-                    pass
-        acc = _merge(acc, raw, t0)
-        state = _end_state(raw)
-        t0 = t1
-        nseg += 1
-    return acc, nseg
-
-
-# ----------------------------------------------------------------------------
 # worker
 # ----------------------------------------------------------------------------
+class _Timeout(Exception):
+    pass
+
+
 def _worker(job: dict) -> dict:
-    """Runs in a worker process.  Never raises: failures are recorded."""
+    """Runs in a worker process.  Never raises: failures are recorded.
+
+    OpenFLUME >= 0.5 solves in-process (native core); the timeout is enforced through the progress callback,
+    whose exception cancels the solve."""
     import openflume as of
-    from openflume._bridge import default_session
 
     rid, h = job["run_id"], job["hash"]
     out_npz, out_json = Path(job["npz"]), Path(job["json"])
     meta = {"run_id": rid, "hash": h, "spec": job["spec"], "openflume": _of_version(), "pid": os.getpid()}
-    sess = default_session()
-    timed_out = threading.Event()
-
-    def _kill():
-        timed_out.set()
-        try:
-            sess._kill()
-        except Exception:
-            pass
-
+    timed_out = False
     t0 = time.time()
     raw = None
+    prog = {"t": 0.0}
     try:
-        sess.start()
+        net = of.Network.from_dict(json.loads(job["config"]))
+        deadline = time.time() + job["timeout"]
+
+        def _prog(p):
+            nonlocal timed_out
+            prog["t"] = p.get("time", prog["t"])
+            if time.time() > deadline:
+                timed_out = True
+                raise _Timeout(f"timeout after {job['timeout']:.0f} s at t={prog['t']}")
+
         t_start = time.time()
-        timer = threading.Timer(job["timeout"], _kill)
-        timer.daemon = True
-        timer.start()
-        try:
-            prog = {"t": 0.0}
-            meta["progress"] = prog
-            if job.get("segment_s"):
-                from openflume._bridge import Session
-
-                raw_m, nseg = solve_segmented(of, json.loads(job["config"]), job["segment_s"], Session)
-                meta["n_segments"] = nseg
-
-                class _R:
-                    raw = raw_m
-
-                res = _R()
-            else:
-                net = of.Network.from_dict(json.loads(job["config"]), session=sess)
-
-                def _prog(p):
-                    prog["t"] = p.get("time", prog["t"])
-
-                res = net.solve(progress=_prog)
-            raw = res.raw
-        finally:
-            timer.cancel()
+        raw = net.solve(progress=_prog).raw
         meta["solve_s"] = time.time() - t_start
         arrs, diag = extract(raw, job["layout"])
         sr = arrs["step_res_scaled"]
@@ -318,23 +200,18 @@ def _worker(job: dict) -> dict:
             max_scaled_residual=float(np.nanmax(sr)) if sr.size else None,
             warnings=list(raw.get("warnings") or [])[:20], diag=diag,
             h_at_floor_frac=float(np.mean(arrs["h"] <= 5.0 + 1e-9)) if arrs["h"].size else None,
+            outer_cap_steps=raw.get("outerCapSteps"),
+            max_outer_iterations=(int(max(raw["stepOuterIterations"])) if raw.get("stepOuterIterations") else None),
         )
         np.savez_compressed(out_npz, **arrs)
     except BaseException as e:  # noqa: BLE001
-        # A CoolProp-wasm abort ("memory access out of bounds", "Aborted") poisons the Node module:
-        # every later solve in this session would fail instantly.  Always restart the session.
-        try:
-            sess._kill()
-        except Exception:
-            pass
         meta.update(
-            status="timeout" if timed_out.is_set() else "failed",
+            status="timeout" if timed_out else "failed",
             error=f"{type(e).__name__}: {e}"[:2000],
             traceback=traceback.format_exc()[-4000:],
             solve_s=time.time() - t0,
         )
-    if isinstance(meta.get("progress"), dict):
-        meta["last_sim_t"] = meta.pop("progress")["t"]
+    meta["last_sim_t"] = prog["t"]
     meta["wall_s"] = time.time() - t0
     out_json.write_text(json.dumps(meta, indent=1, default=float))
     return meta
@@ -344,13 +221,14 @@ def _worker(job: dict) -> dict:
 # driver
 # ----------------------------------------------------------------------------
 def make_job(run_id: str, model, spec: dict, timeout: float = 900.0, segment_s: float | None = None) -> dict:
+    if segment_s:
+        raise ValueError("segmented solves (OpenFLUME 0.3.1 workaround) are not supported on OpenFLUME >= 0.5")
     cfg_json = json.dumps(model.config, sort_keys=True)
-    h = config_hash(model.config) + (f"_seg{segment_s:g}" if segment_s else "")
+    h = config_hash(model.config)
     CACHE.mkdir(parents=True, exist_ok=True)
     return {
         "run_id": run_id, "hash": h, "config": cfg_json, "layout": model.layout(), "spec": spec,
         "timeout": timeout, "npz": str(CACHE / f"{h}.npz"), "json": str(CACHE / f"{h}.json"),
-        "segment_s": segment_s,
     }
 
 
@@ -390,7 +268,7 @@ def run_jobs(jobs: list[dict], tag: str, max_workers: int = 6, force: bool = Fal
                     Path(j["json"]).write_text(json.dumps(m, indent=1))
                 metas[j["run_id"]] = m
                 log(f"[ofchill] {m['run_id']}: {m.get('status')} conv={m.get('converged')} "
-                    f"stalled={m.get('n_stalled')} solve={m.get('solve_s', 0):.1f}s "
+                    f"stalled={m.get('n_stalled')} capped={m.get('outer_cap_steps')} solve={m.get('solve_s', 0):.1f}s "
                     f"{m.get('error', '')[:200]}")
                 sys.stdout.flush()
     for j in jobs:

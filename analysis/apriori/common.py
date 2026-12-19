@@ -46,8 +46,23 @@ TC_N2 = CP.PropsSI("Tcrit", FLUID)
 PC_N2 = CP.PropsSI("pcrit", FLUID)
 
 
+LOWG_WINDOW = os.environ.get("OFCHILL_LOWG_WINDOW", "1") != "0"
+
+
+def window_end(case: int) -> float:
+    """end of the low-g window of the test (notes/lowg_window.md); wall data after it are not used.
+    OFCHILL_LOWG_WINDOW=0: whole record."""
+    if not LOWG_WINDOW:
+        return np.inf
+    import sys
+    sys.path.insert(0, ROOT)
+    from ofchill.lowg_window import window_end as we
+    return we("UF", f"c{case}")
+
+
 def load(case: int) -> pd.DataFrame:
     d = pd.read_csv(os.path.join(DATA, f"case{case}.csv"))
+    d.attrs["case"] = case
     return d
 
 

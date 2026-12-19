@@ -4,7 +4,7 @@ Results under results/final11/<part>/ (same table formats as ofchill.final).
   .venv/bin/python -m ofchill.final11 run --part uf sens num val
   .venv/bin/python -m ofchill.final11 report
 
-uf    UF 10 tests, G(t+2.5 s), N=20, dt=0.05: spec11, specz11 (z-independent Pe^1/3 law + R5),
+uf    UF 10 tests, G(t+LAG), LAG = 2.75 s, N=20, dt=0.05: spec11, specz11 (z-independent Pe^1/3 law + R5),
       ds11 / d119s11 (Darr 2016 published / x1.19 film law + R5).  Old-rewet rows (db_vapor, miropolskii,
       ds, d119s) are in results/final/uf and are merged into the tables by the report.
 sens  spec11 sensitivities (Phase-5a list; C LOTO 14.9-16.4, Lambda 0.081-0.118)
@@ -23,11 +23,12 @@ import pandas as pd
 from . import final as F
 from .builder import build_uf_case
 from .closures import N2_TC, boiling_variant, get_closure
+from .constants import UF_G_DELAY_S
 from .phase2 import variant_for_case
 from .runner import RESULTS, make_job, run_jobs
 
 TAG = "final11"
-LAG = 2.5
+LAG = UF_G_DELAY_S
 CASES = list(range(1, 11))
 
 

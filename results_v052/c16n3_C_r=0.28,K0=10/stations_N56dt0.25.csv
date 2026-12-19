@@ -1,0 +1,3 @@
+dataset,tier,case,station,z,scored,local,tcd_scored,rms_K,bias_K,tcd_d,tcd_m,tcd_err_s,tcd_err_rel,outcome,w_q,tq_d,tq_m,tq_err_s,Tknee_d,Tknee_m,knee_err_K,t_end_data,t_end_model
+KAIST,1,LN2_case6,A,1,True,True,True,14.8,-9.7579,131.43,111.81,-19.618,-0.14926,hit,2,129,111,-18,127.42,126.33,-1.096,224,291.25
+KAIST,1,LN2_case6,B,6.5,True,True,True,11.118,4.9607,218.86,234.82,15.96,0.072926,hit,2,217,,,133.37,,,224,291.25

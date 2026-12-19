@@ -1,0 +1,36 @@
+{
+ "run_id": "16b__ref",
+ "hash": "7c6a25546e8cd15e",
+ "spec": {
+  "test": "16b",
+  "bc": "ref"
+ },
+ "openflume": "0.5.2",
+ "pid": 27290,
+ "solve_s": 22.717308044433594,
+ "status": "ok",
+ "converged": true,
+ "aborted": false,
+ "n_steps": 596,
+ "t_end": 29.8,
+ "stalled_steps": [],
+ "n_stalled": 0,
+ "max_scaled_residual": 3.187582622650227e-08,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 54579.82839993251,
+  "wallEnergyRemovedJ": 54251.31426886352,
+  "fluidEnthalpyGainJ": 54578.457199571,
+  "massInKg": 0.172244,
+  "massOutKg": 0.16328885768240248,
+  "fluidInventoryChangeKg": 0.008955142234065818,
+  "wallHeat_over_wallEnergy_m1": 0.006055413320328107,
+  "fluidGain_over_wallEnergy_m1": 0.006030138349942815,
+  "mass_imbalance_kg": 8.35317127967361e-11
+ },
+ "h_at_floor_frac": 0.00132607481853713,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 41,
+ "last_sim_t": 27.700000000000003,
+ "wall_s": 22.9103000164032
+}

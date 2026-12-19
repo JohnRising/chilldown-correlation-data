@@ -1,0 +1,82 @@
+# SOURCE: Steward, W.G., Smith, R.V., Brennan, J.A., 'Cooldown time for simple cryogenic pipelines', preprint, 10th Midwestern Mechanics
+#   Conference, Fort Collins, Aug 1967; NBS Cryogenics Division; NASA-CR-91256, NTRS 19680009845 (lit/raw/ntrs/19680009845.pdf, image scan).
+#   US Government work (NBS/NASA contract); facts digitized from Figs 6-8 (PDF page 20).
+# RIG (CR-91256 p. 4 + Fig 1; NBS Report 9264): supply dewar (300 L, He/gas-pressurized) -> vacuum-insulated horizontal COPPER line,
+#   0.625 in (1.59 cm) ID x 0.75 in (1.90 cm) OD, 200 ft (61.0 m), discharging to the atmosphere (Boulder ~0.82 atm); 'tests were also
+#   conducted with the line shortened to 150, 82, and 25 ft'. Inlet valve and turbine flowmeter in the dewar (NBS 9264).
+# DEFINITION (p. 10): 'Cooldown time was essentially the time from the first admittance of liquid into the pipe until the discharge measuring
+#   station registered liquid saturation temperature. Actually the stabilization of the inlet flow rate was used as the indication because it
+#   was a more sharply defined point.' Driving pressure = inlet tank pressure, held constant during a run (psig).
+#   saturated = supply liquid warmed to Tsat(P_drive) before cooldown; subcooled = supply liquid close to its atmospheric boiling temperature.
+# COLUMNS: P_drive_psig as plotted; *_assuming_0p82atm = psig + 0.82 atm ambient (NBS 9264); tcd_s = cooldown time [s] as plotted;
+#   T_inlet_K = Tsat(0.82 atm) for subcooled, Tsat(P_drive) for saturated (CoolProp; para-H2 for LH2); x_px,y_px,score = marker in the scan.
+#   in_protocol: the 150/82/25-ft tests are NBS-LEN (t_cd only); 200-ft tests are the NBS 9264 line (fig7 subcooled = fig8 200 ft).
+# DIGITIZATION: analysis/digitize_nbs_cr91256.py; 300-dpi raster, piecewise-linear grid calibration with skew correction, template-matched
+#   markers. Uncertainty ~ +/-0.5 psi, +/-2 s (Figs 7/8) / +/-1 s (Fig 6); overlapping stacks see README.
+test,fig,fluid,line_length_ft,line_length_m,liquid_state,P_drive_psig,P_drive_abs_Pa_assuming_0p82atm,P_drive_abs_atm_assuming_0p82atm,tcd_s,x_px,y_px,score,note,in_protocol,duplicate_of,Tsat_at_P_drive_K,T_inlet_K
+LH2_200ft_sat_01,fig6,LH2,200,60.96,saturated,61.93,510048.0,5.034,67.61,1124.0,909.0,0.795,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,27.22,27.22
+LH2_200ft_sat_02,fig6,LH2,200,60.96,saturated,74.89,599404.0,5.916,65.06,1234.0,917.0,0.871,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,28.11,28.11
+LH2_200ft_sat_03,fig6,LH2,200,60.96,saturated,99.61,769878.0,7.598,43.59,1445.0,988.0,0.751,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,29.59,29.59
+LH2_200ft_sub_01,fig6,LH2,200,60.96,subcooled,24.72,253551.0,2.502,139.42,805.0,671.0,0.933,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,23.81,19.62
+LH2_200ft_sub_02,fig6,LH2,200,60.96,subcooled,24.85,254420.0,2.511,145.25,806.0,652.0,0.937,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,23.82,19.62
+LH2_200ft_sub_03,fig6,LH2,200,60.96,subcooled,49.77,426272.0,4.207,70.72,1020.0,899.0,0.922,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,26.27,19.62
+LH2_200ft_sub_04,fig6,LH2,200,60.96,subcooled,49.79,426344.0,4.208,78.02,1020.0,874.0,0.901,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,26.28,19.62
+LH2_200ft_sub_05,fig6,LH2,200,60.96,subcooled,49.91,427209.0,4.216,84.15,1021.0,853.0,0.922,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,26.29,19.62
+LH2_200ft_sub_06,fig6,LH2,200,60.96,subcooled,74.88,599380.0,5.915,53.31,1234.0,957.0,0.966,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,28.11,19.62
+LH2_200ft_sub_07,fig6,LH2,200,60.96,subcooled,75.0,600205.0,5.924,59.18,1235.0,937.0,0.969,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,28.12,19.62
+LH2_200ft_sub_08,fig6,LH2,200,60.96,subcooled,99.49,769080.0,7.59,38.19,1444.0,1006.0,0.917,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,29.58,19.62
+LH2_200ft_sub_09,fig6,LH2,200,60.96,subcooled,99.84,771486.0,7.614,46.89,1447.0,977.0,0.705,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,29.6,19.62
+LH2_200ft_sub_10,fig6,LH2,200,60.96,subcooled,124.85,943891.0,9.315,32.64,1660.0,1023.0,1.0,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,30.87,19.62
+LH2_200ft_sub_11,fig6,LH2,200,60.96,subcooled,149.7,1115230.0,11.006,25.62,1870.0,1045.0,0.915,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,31.97,19.62
+LH2_200ft_sub_12,fig6,LH2,200,60.96,subcooled,149.83,1116109.0,11.015,33.09,1871.0,1020.0,0.684,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,31.97,19.62
+LH2_200ft_sub_13,fig6,LH2,200,60.96,subcooled,149.83,1116145.0,11.015,37.57,1871.0,1005.0,0.826,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,31.98,19.62
+LN2_200ft_sat_01,fig7,LN2,200,60.96,saturated,24.19,249848.0,2.466,251.31,715.0,1919.0,0.933,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,85.92,85.92
+LN2_200ft_sat_02,fig7,LN2,200,60.96,saturated,37.05,338545.0,3.341,205.55,826.0,2072.0,0.714,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,89.27,89.27
+LN2_200ft_sat_03,fig7,LN2,200,60.96,saturated,49.66,425496.0,4.199,166.29,934.0,2205.0,1.0,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,91.98,91.98
+LN2_200ft_sat_04,fig7,LN2,200,60.96,saturated,62.48,513859.0,5.071,151.76,1043.0,2254.0,0.851,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,94.35,94.35
+LN2_200ft_sat_05,fig7,LN2,200,60.96,saturated,74.77,598615.0,5.908,131.69,1147.0,2321.0,0.808,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,96.35,96.35
+LN2_200ft_sat_06,fig7,LN2,200,60.96,saturated,74.88,599393.0,5.916,127.23,1148.0,2336.0,0.903,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,96.37,96.37
+LN2_200ft_sub_01,fig8,LN2,200,60.96,subcooled,12.2,167204.0,1.65,365.52,1527.0,1528.0,0.935,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,81.87,75.71
+LN2_200ft_sub_02,fig8,LN2,200,60.96,subcooled,12.23,167376.0,1.652,381.92,1527.0,1474.0,0.847,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,81.88,75.71
+LN2_200ft_sub_01,fig7,LN2,200,60.96,subcooled,12.33,168121.0,1.659,365.81,612.0,1535.0,0.94,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,81.92,75.71
+LN2_200ft_sub_02,fig7,LN2,200,60.96,subcooled,12.36,168299.0,1.661,381.21,612.0,1485.0,0.838,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,81.93,75.71
+LN2_200ft_sub_03,fig8,LN2,200,60.96,subcooled,24.24,250208.0,2.469,224.88,1632.0,1999.0,1.0,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,85.94,75.71
+LN2_200ft_sub_04,fig8,LN2,200,60.96,subcooled,24.55,252361.0,2.491,191.92,1635.0,2110.0,0.926,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,86.03,75.71
+LN2_200ft_sub_03,fig7,LN2,200,60.96,subcooled,24.61,252781.0,2.495,224.51,719.0,2009.0,1.0,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,86.04,75.71
+LN2_200ft_sub_04,fig7,LN2,200,60.96,subcooled,24.8,254047.0,2.507,191.87,721.0,2119.0,0.897,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,86.1,75.71
+LN2_200ft_sub_05,fig8,LN2,200,60.96,subcooled,36.87,337283.0,3.329,154.67,1741.0,2235.0,0.856,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,89.23,75.71
+LN2_200ft_sub_06,fig8,LN2,200,60.96,subcooled,36.87,337289.0,3.329,159.42,1741.0,2219.0,0.922,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,89.23,75.71
+LN2_200ft_sub_07,fig8,LN2,200,60.96,subcooled,36.98,338081.0,3.337,149.63,1742.0,2252.0,0.889,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,89.26,75.71
+LN2_200ft_sub_08,fig8,LN2,200,60.96,subcooled,36.99,338105.0,3.337,169.8,1742.0,2184.0,0.964,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,89.26,75.71
+LN2_200ft_sub_05,fig7,LN2,200,60.96,subcooled,37.2,339587.0,3.351,150.33,828.0,2260.0,0.879,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,89.31,75.71
+LN2_200ft_sub_06,fig7,LN2,200,60.96,subcooled,37.21,339638.0,3.352,155.31,828.0,2243.0,0.902,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,89.31,75.71
+LN2_200ft_sub_07,fig7,LN2,200,60.96,subcooled,37.23,339785.0,3.353,169.68,828.0,2194.0,0.942,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,89.32,75.71
+LN2_200ft_sub_09,fig8,LN2,200,60.96,subcooled,37.23,339750.0,3.353,206.6,1744.0,2060.0,0.932,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,89.31,75.71
+LN2_200ft_sub_08,fig7,LN2,200,60.96,subcooled,37.33,340489.0,3.36,160.0,829.0,2227.0,0.913,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,89.34,75.71
+LN2_200ft_sub_10,fig8,LN2,200,60.96,subcooled,49.47,424180.0,4.186,111.26,1848.0,2382.0,0.778,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,91.94,75.71
+LN2_200ft_sub_11,fig8,LN2,200,60.96,subcooled,49.71,425815.0,4.202,115.07,1850.0,2369.0,0.645,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,91.99,75.71
+LN2_200ft_sub_12,fig8,LN2,200,60.96,subcooled,49.71,425820.0,4.203,118.6,1850.0,2357.0,0.804,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,91.99,75.71
+LN2_200ft_sub_13,fig8,LN2,200,60.96,subcooled,49.71,425833.0,4.203,127.71,1850.0,2326.0,0.904,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,91.99,75.71
+LN2_200ft_sub_09,fig7,LN2,200,60.96,subcooled,49.83,426636.0,4.211,111.86,936.0,2389.0,0.791,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,92.01,75.71
+LN2_200ft_sub_10,fig7,LN2,200,60.96,subcooled,49.85,426782.0,4.212,128.49,936.0,2333.0,0.908,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,92.02,75.71
+LN2_200ft_sub_11,fig7,LN2,200,60.96,subcooled,49.95,427512.0,4.219,119.28,937.0,2364.0,0.767,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,92.04,75.71
+LN2_200ft_sub_14,fig8,LN2,200,60.96,subcooled,62.21,511991.0,5.053,104.36,1956.0,2405.0,0.728,circle (62 psig pair 2405/2421) on the calculated 200-ft curve; triangle template scored higher,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,94.3,75.71
+LN2_200ft_sub_15,fig8,LN2,200,60.96,subcooled,62.32,512779.0,5.061,99.36,1957.0,2422.0,0.746,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,94.32,75.71
+LN2_200ft_sub_12,fig7,LN2,200,60.96,subcooled,62.54,514271.0,5.075,99.17,1044.0,2431.0,0.743,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,94.36,75.71
+LN2_200ft_sub_13,fig7,LN2,200,60.96,subcooled,62.66,515122.0,5.084,103.63,1045.0,2416.0,0.8,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,94.38,75.71
+LN2_200ft_sub_16,fig8,LN2,200,60.96,subcooled,74.81,598911.0,5.911,71.89,2064.0,2514.0,0.645,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,96.36,75.71
+LN2_200ft_sub_17,fig8,LN2,200,60.96,subcooled,75.05,600553.0,5.927,77.23,2066.0,2496.0,0.633,circle inside the 75-psig 200-ft stack,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,96.39,75.71
+LN2_200ft_sub_18,fig8,LN2,200,60.96,subcooled,75.06,600593.0,5.927,84.36,2066.0,2472.0,0.641,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,,96.39,75.71
+LN2_200ft_sub_14,fig7,LN2,200,60.96,subcooled,75.07,600655.0,5.928,84.29,1150.0,2480.0,0.664,,no: 200-ft line = NBS Report 9264 set (data/nbs9264); database / cross-check,same tests as fig8 200 ft,96.4,75.71
+LN2_150ft_sub_01,fig8,LN2,150,45.72,subcooled,23.94,248130.0,2.449,163.46,1630.0,2206.0,0.841,,yes (t_cd only),,85.85,75.71
+LN2_150ft_sub_02,fig8,LN2,150,45.72,subcooled,25.11,256185.0,2.528,166.41,1640.0,2196.0,0.883,,yes (t_cd only),,86.19,75.71
+LN2_150ft_sub_03,fig8,LN2,150,45.72,subcooled,49.82,426594.0,4.21,90.91,1851.0,2451.0,0.912,,yes (t_cd only),,92.01,75.71
+LN2_150ft_sub_04,fig8,LN2,150,45.72,subcooled,49.94,427423.0,4.218,100.97,1852.0,2417.0,0.795,,yes (t_cd only),,92.04,75.71
+LN2_150ft_sub_05,fig8,LN2,150,45.72,subcooled,73.76,591630.0,5.839,66.85,2055.0,2531.0,0.754,,yes (t_cd only),,96.19,75.71
+LN2_150ft_sub_06,fig8,LN2,150,45.72,subcooled,75.98,606941.0,5.99,66.82,2074.0,2531.0,0.9,,yes (t_cd only),,96.54,75.71
+LN2_82ft_sub_01,fig8,LN2,82,24.994,subcooled,24.66,253091.0,2.498,75.26,1637.0,2505.0,1.0,,yes (t_cd only),,86.06,75.71
+LN2_82ft_sub_02,fig8,LN2,82,24.994,subcooled,49.69,425717.0,4.201,47.31,1850.0,2598.0,0.869,,yes (t_cd only),,91.99,75.71
+LN2_82ft_sub_03,fig8,LN2,82,24.994,subcooled,74.66,597873.0,5.901,29.94,2063.0,2654.0,0.928,,yes (t_cd only),,96.33,75.71
+LN2_25ft_sub_01,fig8,LN2,25,7.62,subcooled,24.84,254332.0,2.51,24.14,1639.0,2676.0,0.882,,yes (t_cd only),,86.11,75.71
+LN2_25ft_sub_02,fig8,LN2,25,7.62,subcooled,49.92,427303.0,4.217,19.78,1852.0,2689.0,1.0,,yes (t_cd only),,92.03,75.71
+LN2_25ft_sub_03,fig8,LN2,25,7.62,subcooled,74.88,599390.0,5.916,13.0,2065.0,2710.0,0.896,,yes (t_cd only),,96.37,75.71

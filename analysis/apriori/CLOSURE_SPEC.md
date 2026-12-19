@@ -36,7 +36,7 @@ Other quantities:
 
 **Where C comes from.**
 - It is fitted to the consistent wall-energy-balance heat-flux dataset: 20 case-stations, 4422 film-boiling samples.
-- The test-section mass flux is taken as the metered value 2.5 s later: G_ts(t) = G_meter(t + 2.5 s).
+- The test-section mass flux is taken as the metered value 2.75 s later: G_ts(t) = G_meter(t + 2.75 s) (`ofchill.constants.UF_G_DELAY_S`; 2.5 s before the low-g window cut).
 - Leave-one-case-out (LOCO) cross-validation gives C between 8.27 and 8.80 (±3 %).
 
 **Accuracy.**
@@ -169,7 +169,7 @@ One-at-a-time sensitivities:
 
 ## 9. Rig-specific boundary conditions (Darr 2016 rig only, not closure)
 
-- **Mass flux:** G_test-section(t) = G_meter(t + 2.5 s).
+- **Mass flux:** G_test-section(t) = G_meter(t + 2.75 s) (`UF_G_DELAY_S`).
 - **Wall parasitic heat:** q_par = 98.6 + 2.2 (293 − T_w) W/m² per inner area. It is fitted to the authors' inverse model on the self-consistent cases.
 - **Wall properties:** areal mass m''_w = 4.20 kg/m² with NIST 304SS cp(T).
 - **TC comparison:** TCs sit on the outer wall. T_outer − T_inner = q'' · 0.254 mm / k, i.e. ≤ 0.3 K in film boiling and about 2.5 K at the CHF peak.

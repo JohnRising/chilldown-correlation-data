@@ -13,6 +13,9 @@ import pandas as pd
 from scipy.optimize import least_squares
 
 from common import D, FIG, OUT, md_table, sat, vap
+from fb_models import TAU_G
+
+TAU_LAB = f"tau={TAU_G:g} s"
 
 COL = plt.cm.viridis(np.linspace(0, 0.95, 10))
 
@@ -185,7 +188,7 @@ def main():
     print("n samples", len(df), "case-stations", df.groupby(["case", "st"]).ngroups)
     h = df.h_E.values
     allrows, store = [], {}
-    for Gcol, lab in (("G", "tau=2.5 s"), ("G_raw", "tau=0")):
+    for Gcol, lab in (("G", TAU_LAB), ("G_raw", "tau=0")):
         df["Gu"] = df[Gcol]
         G = df[Gcol].values
         U = unit_forms(df, G)
@@ -205,7 +208,7 @@ def main():
     tab = pd.DataFrame(allrows)
     tab.to_csv(f"{OUT}/film_laws_phase2.csv", index=False)
     df["Gu"] = df.G
-    prof = {"tau=2.5": p_profile(df, h, "G"), "tau=0": p_profile(df, h, "G_raw")}
+    prof = {f"tau={TAU_G:g}": p_profile(df, h, "G"), "tau=0": p_profile(df, h, "G_raw")}
     impl = implied_P_exponent(df, df.G.values)
     # entrance factor and quality checks on the chosen law (F2 sat)
     CH = "F3 (k/D) Pe_l^1/3 [film]"
@@ -215,7 +218,7 @@ def main():
     lowx = df.x.values <= 0.05
     o_lowx, _ = eval_one_const(df[lowx].reset_index(drop=True), unit[lowx], h[lowx])
     # station bias of F2 by case
-    C2 = tab[(tab.G == "tau=2.5 s") & (tab.law == CH)].C.values[0]
+    C2 = tab[(tab.G == TAU_LAB) & (tab.law == CH)].C.values[0]
     r = np.log(C2 * unit / h)
     sb = []
     for c in sorted(df.case.unique()):
@@ -247,7 +250,7 @@ def main():
     print(json.dumps({k: {kk: {a: b for a, b in vv.items() if a not in ("ps", "dev")} for kk, vv in v.items()} for k, v in prof.items()}, indent=1))
     print(json.dumps(extra, indent=1))
     # figures: parity of chosen law + residual trends + profile
-    pred = store[("tau=2.5 s", CH)]
+    pred = store[(TAU_LAB, CH)]
     fig, axs = plt.subplots(1, 4, figsize=(21, 5))
     for i, c in enumerate(sorted(df.case.unique())):
         for st, mk in (("up", "."), ("dn", "x")):
@@ -256,12 +259,12 @@ def main():
             axs[1].plot(df.G[m], np.log(pred[m] / h[m]), mk, ms=2, color=COL[i])
             axs[2].plot(df.P[m] / 1e3, np.log(pred[m] / h[m]), mk, ms=2, color=COL[i])
     x = np.array([15, 600]); axs[0].plot(x, x, "k"); axs[0].plot(x, 1.3 * x, "k:"); axs[0].plot(x, x / 1.3, "k:")
-    row = tab[(tab.G == "tau=2.5 s") & (tab.law == CH)].iloc[0]
+    row = tab[(tab.G == TAU_LAB) & (tab.law == CH)].iloc[0]
     axs[0].set_title(f"h = {row.C:.2f} (k_v/D) Pe_l^1/3 [film props]; rms(ln) {row.rms:.2f}, LOCO {row.loco_rms:.2f}", fontsize=9)
     axs[0].set_xlabel("h_E measured (wall energy balance) [W/m2K]"); axs[0].set_ylabel("predicted"); axs[0].legend(fontsize=6, ncol=2)
     for a, lab in ((axs[1], "G lag-corr [kg/m2s]"), (axs[2], "P [kPa]")):
         a.axhline(0, color="k"); a.set_xscale("log"); a.set_ylim(-1, 1); a.set_xlabel(lab); a.set_ylabel("ln(pred/meas)")
-    for k, v in prof["tau=2.5"].items():
+    for k, v in prof[f"tau={TAU_G:g}"].items():
         axs[3].plot(v["ps"], v["dev"], label=f"{k}: p={v['p_hat']:.2f}")
     axs[3].axhline(3.84, color="k", ls=":"); axs[3].set_ylim(0, 20)
     axs[3].set_xlabel("pressure exponent p (G exponent fixed 0.5)"); axs[3].set_ylabel("profile deviance (20 case-stations)")

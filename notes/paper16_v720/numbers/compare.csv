@@ -1,0 +1,94 @@
+variant,label,dataset,n_ok,rms,tcd,tcd_bias,J,misses,false,n_cases
+"c16n3:C_r=0.28,K0=10",this correlation,UF,40,13.191,0.09795,-0.043729,0.65628,0,5,10
+"c16n3:C_r=0.28,K0=10",this correlation,F2,40,11.917,0.0019387,-0.0019387,0.30438,0,0,1
+"c16n3:C_r=0.28,K0=10",this correlation,Darr,40,7.9169,0.024978,0.018797,0.28118,0,0,2
+"c16n3:C_r=0.28,K0=10",this correlation,KAIST,40,14.864,0.067148,0.019258,0.59544,0,0,9
+"c16n3:C_r=0.28,K0=10",this correlation,GRC-H2sm,40,26.032,0.1921,0.1829,1.2911,0,0,8
+"c16n3:C_r=0.28,K0=10",this correlation,GRC-CH4O2,40,17.237,0.30697,0.30697,1.4541,0,0,1
+"c16n3:C_r=0.28,K0=10",this correlation,NBS-LH2,40,25.75,0.015345,-0.015345,0.6949,0,0,1
+"c16n3:C_r=0.28,K0=10",this correlation,NBS-LH2sub,40,29.743,0.059965,0.037468,0.94346,0,0,5
+"c16n3:C_r=0.28,K0=10",this correlation,NBS-LN2,40,,0.059986,0.059986,0.39991,0,0,3
+c15:C_r=0.28,without non-equilibrium,UF,40,13.196,0.097876,-0.043878,0.65616,0,5,10
+c15:C_r=0.28,without non-equilibrium,F2,40,11.946,0.002132,-0.002132,0.30575,0,0,1
+c15:C_r=0.28,without non-equilibrium,Darr,40,7.9267,0.02502,0.01869,0.28157,0,0,2
+c15:C_r=0.28,without non-equilibrium,KAIST,40,15.002,0.065355,0.017724,0.59289,0,0,9
+c15:C_r=0.28,without non-equilibrium,GRC-H2sm,40,24.176,0.16972,0.1377,1.1701,0,0,8
+c15:C_r=0.28,without non-equilibrium,GRC-CH4O2,40,17.223,0.30552,0.30552,1.449,0,0,1
+c15:C_r=0.28,without non-equilibrium,NBS-LH2,40,38.928,0.047328,-0.047328,1.131,0,0,1
+c15:C_r=0.28,without non-equilibrium,NBS-LH2sub,40,26.389,0.046196,0.0030562,0.81372,0,0,5
+c15:C_r=0.28,without non-equilibrium,NBS-LN2,40,,0.056502,0.056502,0.37668,0,0,3
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),UF,40,13.213,0.097727,-0.044005,0.65607,0,5,10
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),F2,40,12.108,0.0048778,-0.0048778,0.31896,0,0,1
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),Darr,40,7.9329,0.024357,0.01772,0.27951,0,0,2
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),KAIST,40,15.493,0.066304,0.0068746,0.60834,0,0,9
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),GRC-H2sm,40,26.965,0.14611,0.049978,1.1611,0,0,8
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),GRC-CH4O2,40,17.176,0.30516,0.30516,1.4466,0,0,1
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),NBS-LH2,40,24.523,0.013151,-0.013151,0.65692,0,0,1
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),NBS-LH2sub,40,34.042,0.072472,0.056624,1.0926,0,0,5
+"c16n3:C_r=0.28,K0=10,n_vp0=0,n_vp1=0",without property ratio factor (vapor nodes),NBS-LN2,40,,0.056413,0.056413,0.37609,0,0,3
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,UF,40,13.178,0.098758,-0.041164,0.65863,0,5,10
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,F2,40,11.399,0.01019,0.01019,0.31895,0,0,1
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,Darr,40,7.834,0.025056,0.018938,0.27937,0,0,2
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,KAIST,40,12.789,0.091078,0.072133,0.62332,0,0,9
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,GRC-H2sm,40,46.492,0.5489,0.57415,2.992,0,0,8
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,GRC-CH4O2,40,18.338,0.34037,0.34037,1.593,0,0,1
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,NBS-LH2,40,25.715,0.01615,-0.01615,0.69671,0,0,1
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,NBS-LH2sub,40,29.587,0.063034,0.041758,0.9498,0,0,5
+"c16n3:C_r=0.28,K0=10,floorT=1",property ratio factor also on dispersed flow,NBS-LN2,40,,0.051787,0.051787,0.34525,0,0,3
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,UF,40,13.894,0.099368,-0.064851,0.67857,0,6,10
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,F2,40,11.902,0.0047615,-0.0047615,0.31343,0,0,1
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,Darr,40,8.1491,0.024341,-0.0049037,0.28487,0,0,2
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,KAIST,40,14.27,0.19811,0.19811,1.0171,0,0,9
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,GRC-H2sm,40,26.027,0.18947,0.17952,1.2822,0,0,8
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,GRC-CH4O2,40,18.564,0.33545,0.33545,1.5822,0,0,1
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,NBS-LH2,40,25.706,0.014779,-0.014779,0.69192,0,0,1
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,NBS-LH2sub,40,29.407,0.059028,0.039813,0.93193,0,0,5
+"c16n3:C_r=0.28,K0=10,chf=katto",Katto--Ohno CHF with heated length,NBS-LN2,40,,0.1096,0.1096,0.73068,0,0,3
+"c16n3:C_r=0.28,K0=10,grav=1","horizontal Bromley term, full perimeter",F2,20,12.752,0.024091,-0.024091,0.39911,0,0,1
+"c16n3:C_r=0.28,K0=10,grav=1","horizontal Bromley term, full perimeter",KAIST,20,32.603,0.088819,-0.077719,1.1111,0,0,9
+"c16n3:C_r=0.28,K0=10,grav=1","horizontal Bromley term, full perimeter",GRC-CH4O2,20,9.9429,0.021608,-0.021608,0.3206,0,0,1
+"c16n3:C_r=0.28,K0=10,grav=1","horizontal Bromley term, full perimeter",NBS-LH2,20,25.766,0.015341,-0.015341,0.69528,0,0,1
+"c16n3:C_r=0.28,K0=10,grav=1","horizontal Bromley term, full perimeter",NBS-LH2sub,20,29.828,0.059732,0.038305,0.94481,0,0,5
+"c16n3:C_r=0.28,K0=10,grav=1","horizontal Bromley term, full perimeter",NBS-LN2,20,,0.053532,0.053532,0.35688,0,0,3
+"c16n3:C_r=0.28,K0=10,grav=1,strat=1",stratified wetted fraction + Bromley,F2,20,12.449,0.018841,-0.018841,0.37402,0,0,1
+"c16n3:C_r=0.28,K0=10,grav=1,strat=1",stratified wetted fraction + Bromley,KAIST,20,18.53,0.055268,-0.017458,0.64748,0,0,9
+"c16n3:C_r=0.28,K0=10,grav=1,strat=1",stratified wetted fraction + Bromley,GRC-CH4O2,20,11.941,0.0025649,-0.0025649,0.30709,0,0,1
+"c16n3:C_r=0.28,K0=10,grav=1,strat=1",stratified wetted fraction + Bromley,NBS-LH2,20,25.719,0.01544,-0.01544,0.69444,0,0,1
+"c16n3:C_r=0.28,K0=10,grav=1,strat=1",stratified wetted fraction + Bromley,NBS-LH2sub,20,28.002,0.054791,0.043517,0.88269,0,0,5
+"c16n3:C_r=0.28,K0=10,grav=1,strat=1",stratified wetted fraction + Bromley,NBS-LN2,20,,0.056462,0.056462,0.37641,0,0,3
+miropolskii,Miropolskii (GFSSP),UF,40,68.321,1,,5.0413,8,0,10
+miropolskii,Miropolskii (GFSSP),F2,40,69.469,1,,5.0701,1,0,1
+miropolskii,Miropolskii (GFSSP),Darr,40,88.607,1,,5.5485,3,0,2
+miropolskii,Miropolskii (GFSSP),KAIST,40,67.153,1,,5.0122,21,0,9
+miropolskii,Miropolskii (GFSSP),GRC-H2sm,40,46.16,0.91198,0.89318,4.1939,4,0,8
+miropolskii,Miropolskii (GFSSP),GRC-CH4O2,40,91.711,1,,5.6261,2,0,1
+miropolskii,Miropolskii (GFSSP),NBS-LH2,40,38.805,0.047672,-0.047672,1.129,0,0,1
+miropolskii,Miropolskii (GFSSP),NBS-LH2sub,40,25.702,0.044384,0.0058366,0.79049,0,0,5
+miropolskii,Miropolskii (GFSSP),NBS-LN2,40,,0.062094,0.062094,0.41396,0,0,3
+db_vapor,"vapor DB, full $G$",UF,40,71.902,0.69391,-0.69391,4.1106,0,8,10
+db_vapor,"vapor DB, full $G$",F2,40,70.475,0.74442,-0.74442,4.2433,0,0,1
+db_vapor,"vapor DB, full $G$",Darr,40,70.536,0.57049,-0.57049,3.665,0,0,2
+db_vapor,"vapor DB, full $G$",KAIST,40,24.392,0.096549,0.096549,0.93164,0,0,9
+db_vapor,"vapor DB, full $G$",GRC-H2sm,40,29.809,0.17899,-0.17294,1.3419,0,0,8
+db_vapor,"vapor DB, full $G$",GRC-CH4O2,40,23.913,0.21218,-0.21218,1.3051,0,0,1
+db_vapor,"vapor DB, full $G$",NBS-LH2,40,38.978,0.048036,-0.048036,1.1346,0,0,1
+db_vapor,"vapor DB, full $G$",NBS-LH2sub,40,25.862,0.043768,0.0024082,0.79244,0,0,5
+db_vapor,"vapor DB, full $G$",NBS-LN2,40,,0.07009,0.07009,0.46727,0,0,3
+darrHartwig,Darr--Hartwig,UF,40,44.062,0.65024,-0.65024,3.269,0,4,10
+darrHartwig,Darr--Hartwig,F2,40,66.723,0.70619,-0.70619,4.0221,0,0,1
+darrHartwig,Darr--Hartwig,Darr,40,60.172,0.5031,-0.5031,3.1813,0,0,2
+darrHartwig,Darr--Hartwig,KAIST,40,69.727,1,,5.0765,21,0,9
+darrHartwig,Darr--Hartwig,GRC-H2sm,40,41.217,0.17161,0.17161,1.6024,0,0,8
+darrHartwig,Darr--Hartwig,GRC-CH4O2,40,18.005,0.19448,-0.19448,1.0984,0,0,1
+darrHartwig,Darr--Hartwig,NBS-LH2,40,36.86,0.010601,-0.010601,0.95683,0,0,1
+darrHartwig,Darr--Hartwig,NBS-LH2sub,40,33.205,0.052988,0.033272,1.0068,0,0,5
+darrHartwig,Darr--Hartwig,NBS-LN2,40,,0.069453,0.069453,0.46302,0,2,3
+jin2019,Jin (2019),UF,40,76.534,1,,5.2467,8,0,10
+jin2019,Jin (2019),F2,40,105.68,1,,5.9753,1,0,1
+jin2019,Jin (2019),Darr,40,117.28,1,,6.2653,4,0,2
+jin2019,Jin (2019),KAIST,40,69.671,1,,5.0751,15,0,9
+jin2019,Jin (2019),GRC-H2sm,40,60.676,1,,4.8502,8,0,8
+jin2019,Jin (2019),GRC-CH4O2,40,30.872,0.52963,-0.52963,2.5372,0,0,1
+jin2019,Jin (2019),NBS-LH2,40,38.259,0.0194,-0.0194,1.0211,0,0,1
+jin2019,Jin (2019),NBS-LH2sub,40,29.726,0.053529,0.030129,0.92159,0,0,5
+jin2019,Jin (2019),NBS-LN2,40,,0.042045,0.042045,0.2803,0,0,3

@@ -15,6 +15,7 @@ reference TypeScript builder OpenFLUME-uf/scripts/uf/ufChilldown.ts):
 from __future__ import annotations
 
 import math
+import os
 from dataclasses import dataclass, field
 from typing import Any, Callable, Sequence
 
@@ -203,6 +204,11 @@ def build_pipe_chilldown(
     }
     if inertia:
         st.update(momentumFlux=True, kineticEnergy=True)
+    # OFCHILL_CLOSURE_STATE=lagged -> OpenFLUME >= 0.4.1 closureFluidState (pre-registration D12), applied to every
+    # network built here so all data sets use the same time treatment of the closure inputs
+    _cs = os.environ.get("OFCHILL_CLOSURE_STATE", "current")
+    if _cs != "current":
+        st["closureFluidState"] = _cs
     if settings:
         st.update(settings)
     config = {

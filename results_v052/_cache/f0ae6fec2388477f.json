@@ -1,0 +1,42 @@
+{
+ "run_id": "12b__rig_orifice_first",
+ "hash": "f0ae6fec2388477f",
+ "spec": {
+  "test": "12b",
+  "bc": "rig_orifice_first",
+  "cda_scale": 1.0,
+  "orifice_first": true,
+  "law": "valve",
+  "ke": true
+ },
+ "openflume": "0.5.2",
+ "pid": 27355,
+ "solve_s": 16.309884786605835,
+ "status": "ok",
+ "converged": false,
+ "aborted": false,
+ "n_steps": 644,
+ "t_end": 32.2,
+ "stalled_steps": [
+  1
+ ],
+ "n_stalled": 1,
+ "max_scaled_residual": 0.03049793586495343,
+ "warnings": [],
+ "diag": {
+  "wallHeatJ": 56551.8549863059,
+  "wallEnergyRemovedJ": 56125.627904675006,
+  "fluidEnthalpyGainJ": 56593.04038852429,
+  "massInKg": 0.13763277861327297,
+  "massOutKg": 0.12894763520700964,
+  "fluidInventoryChangeKg": 0.008685025027285034,
+  "wallHeat_over_wallEnergy_m1": 0.007594161482786577,
+  "fluidGain_over_wallEnergy_m1": 0.008327968902960947,
+  "mass_imbalance_kg": 1.1837897830047073e-07
+ },
+ "h_at_floor_frac": 0.000710594315245478,
+ "outer_cap_steps": 0,
+ "max_outer_iterations": 27,
+ "last_sim_t": 31.5,
+ "wall_s": 16.509684085845947
+}
